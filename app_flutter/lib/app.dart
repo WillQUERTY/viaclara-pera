@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'core/theme/pera_theme.dart';
+import 'data/models/models.dart';
 import 'features/dashboard/dashboard_screen.dart';
 import 'features/graph/graph_explorer_screen.dart';
 import 'features/management/management_screen.dart';
@@ -13,22 +14,15 @@ class PeraApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-    title: 'PERA · Rutas de Colombia',
+    title: 'VíaClara · Peajes y rutas de Colombia',
     debugShowCheckedModeBanner: false,
     theme: buildPeraTheme(),
     home: const HomeShell(),
   );
 }
 
-class HomeShell extends ConsumerStatefulWidget {
+class HomeShell extends ConsumerWidget {
   const HomeShell({super.key});
-
-  @override
-  ConsumerState<HomeShell> createState() => _HomeShellState();
-}
-
-class _HomeShellState extends ConsumerState<HomeShell> {
-  int _index = 0;
 
   static const _pages = [
     PlannerScreen(),
@@ -38,55 +32,70 @@ class _HomeShellState extends ConsumerState<HomeShell> {
   ];
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final ws = ref.watch(peraControllerProvider);
+    final tabIndex = ref.watch(tabIndexProvider);
     final h = ws.health;
 
     return Scaffold(
       appBar: AppBar(
-        toolbarHeight: 54,
+        toolbarHeight: 56,
         titleSpacing: 16,
         title: Row(
           children: [
             Container(
-              width: 32,
-              height: 32,
+              width: 34,
+              height: 34,
               decoration: BoxDecoration(
-                color: PeraColors.teal,
                 borderRadius: BorderRadius.circular(10),
+                boxShadow: [
+                  BoxShadow(
+                    color: PeraColors.ink.withValues(alpha: 0.16),
+                    blurRadius: 6,
+                    offset: const Offset(0, 2),
+                  ),
+                ],
               ),
-              child: const Icon(
-                Icons.route_rounded,
-                color: Colors.white,
-                size: 18,
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(10),
+                child: Image.asset(
+                  'assets/viaclara_logo.png',
+                  fit: BoxFit.cover,
+                ),
               ),
             ),
             const SizedBox(width: 10),
-            const Expanded(
+            Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text(
-                    'PERA',
+                  const Text(
+                    'VíaClara',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      letterSpacing: 2.2,
-                      fontSize: 16,
+                      letterSpacing: -0.3,
+                      fontSize: 17.5,
                       fontWeight: FontWeight.w900,
                       color: PeraColors.ink,
-                      height: 1.0,
+                      height: 1.05,
                     ),
                   ),
                   Text(
-                    'Rutas de Colombia · C++20',
+                    ws.technicalMode
+                        ? 'Modo Técnico · PERA C++20'
+                        : 'Peajes y rutas de Colombia',
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      fontSize: 10,
-                      fontWeight: FontWeight.w500,
-                      color: PeraColors.inkMuted,
+                      fontSize: 10.5,
+                      fontWeight: ws.technicalMode
+                          ? FontWeight.w700
+                          : FontWeight.w500,
+                      color: ws.technicalMode
+                          ? PeraColors.teal
+                          : PeraColors.inkMuted,
                     ),
                   ),
                 ],
@@ -95,7 +104,7 @@ class _HomeShellState extends ConsumerState<HomeShell> {
             const SizedBox(width: 8),
             if (h != null)
               InkWell(
-                onTap: () => setState(() => _index = 3),
+                onTap: () => ref.read(tabIndexProvider.notifier).setTab(3),
                 borderRadius: BorderRadius.circular(20),
                 child: Container(
                   padding: const EdgeInsets.symmetric(
@@ -128,11 +137,7 @@ class _HomeShellState extends ConsumerState<HomeShell> {
                       ),
                       const SizedBox(width: 6),
                       Text(
-                        h.activeNodes == 0
-                            ? 'Vacía · r${h.revisionNumber}'
-                            : (h.activeMunicipalities > 0
-                                  ? '${h.activeNodes} loc. · r${h.revisionNumber}'
-                                  : '${h.roadConnectedCapitals}/${h.activeCapitals} cap. · r${h.revisionNumber}'),
+                        _statusBadgeText(h, ws.technicalMode),
                         style: TextStyle(
                           fontSize: 11,
                           fontWeight: FontWeight.w700,
@@ -148,45 +153,60 @@ class _HomeShellState extends ConsumerState<HomeShell> {
           ],
         ),
       ),
-      body: IndexedStack(index: _index, children: _pages),
+      body: IndexedStack(index: tabIndex, children: _pages),
       bottomNavigationBar: DecoratedBox(
         decoration: const BoxDecoration(
           border: Border(top: BorderSide(color: PeraColors.border)),
         ),
         child: NavigationBar(
           height: 66,
-          selectedIndex: _index,
+          selectedIndex: tabIndex,
           backgroundColor: PeraColors.surface,
           indicatorColor: PeraColors.tealSoft,
           labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
-          onDestinationSelected: (i) => setState(() => _index = i),
+          onDestinationSelected: (i) =>
+              ref.read(tabIndexProvider.notifier).setTab(i),
           destinations: const [
             NavigationDestination(
-              icon: Icon(Icons.map_outlined),
-              selectedIcon: Icon(Icons.map_rounded, color: PeraColors.teal),
-              label: 'Rutas',
+              icon: Icon(Icons.explore_outlined),
+              selectedIcon: Icon(Icons.explore_rounded, color: PeraColors.teal),
+              label: 'Viaje',
             ),
             NavigationDestination(
-              icon: Icon(Icons.hub_outlined),
-              selectedIcon: Icon(Icons.hub_rounded, color: PeraColors.teal),
-              label: 'Grafo',
-            ),
-            NavigationDestination(
-              icon: Icon(Icons.bar_chart_outlined),
+              icon: Icon(Icons.alt_route_outlined),
               selectedIcon: Icon(
-                Icons.bar_chart_rounded,
+                Icons.alt_route_rounded,
                 color: PeraColors.teal,
               ),
-              label: 'Dashboard',
+              label: 'Desvíos',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.toll_outlined),
+              selectedIcon: Icon(Icons.toll_rounded, color: PeraColors.teal),
+              label: 'Peajes',
             ),
             NavigationDestination(
               icon: Icon(Icons.tune_outlined),
               selectedIcon: Icon(Icons.tune_rounded, color: PeraColors.teal),
-              label: 'Gestión',
+              label: 'Ajustes',
             ),
           ],
         ),
       ),
     );
+  }
+
+  static String _statusBadgeText(HealthInfo h, bool technicalMode) {
+    if (h.activeNodes == 0) {
+      return technicalMode ? 'Vacía · r${h.revisionNumber}' : 'Sin red';
+    }
+    if (technicalMode) {
+      return h.activeMunicipalities > 0
+          ? '${h.activeNodes} loc. · r${h.revisionNumber}'
+          : '${h.roadConnectedCapitals}/${h.activeCapitals} cap. · r${h.revisionNumber}';
+    }
+    return h.activeMunicipalities > 0
+        ? '${h.activeNodes} destinos'
+        : '${h.roadConnectedCapitals} capitales';
   }
 }

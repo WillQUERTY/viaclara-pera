@@ -6,7 +6,13 @@ import '../../../data/models/models.dart';
 
 class CoverageHeroCard extends StatelessWidget {
   final DashboardStats stats;
-  const CoverageHeroCard({super.key, required this.stats});
+  final bool technicalMode;
+
+  const CoverageHeroCard({
+    super.key,
+    required this.stats,
+    this.technicalMode = false,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -48,9 +54,11 @@ class CoverageHeroCard extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Text(
-                      'Dashboard estadístico',
-                      style: TextStyle(
+                    Text(
+                      technicalMode
+                          ? 'Dashboard estadístico · PERA'
+                          : 'Peajes de Colombia',
+                      style: const TextStyle(
                         color: Colors.white,
                         fontSize: 20,
                         fontWeight: FontWeight.w900,
@@ -58,8 +66,12 @@ class CoverageHeroCard extends StatelessWidget {
                     ),
                     Text(
                       activeMunis > 0
-                          ? '$activeNodes localidades en $depts deptos · Cálculo descriptivo Python'
-                          : 'Cálculo descriptivo en Python · Red vial nacional',
+                          ? (technicalMode
+                                ? '$activeNodes nodos en $depts deptos · Cálculo Python'
+                                : '$activeNodes destinos en $depts departamentos · Tarifas ANI / INVÍAS')
+                          : (technicalMode
+                                ? 'Cálculo descriptivo en Python · Red vial nacional'
+                                : 'Tarifas oficiales ANI / INVÍAS · Red vial nacional'),
                       style: const TextStyle(
                         color: Color(0xffa7cfc4),
                         fontSize: 11.5,
@@ -102,29 +114,29 @@ class CoverageHeroCard extends StatelessWidget {
           Text(
             activeMunis > 0
                 ? '$connectedCaps de $activeCaps capitales + $activeMunis municipios conectados · $unconnected sin vía terrestre'
-                : '$connectedCaps de $activeCaps capitales conectadas por carretera · $unconnected insulares/sin vía terrestre',
+                : '$connectedCaps de $activeCaps capitales conectadas por carretera · $unconnected sin vía terrestre',
             style: const TextStyle(color: Color(0xffcce3dc), fontSize: 11.5),
           ),
           const SizedBox(height: 12),
           Row(
             children: activeMunis > 0
                 ? [
-                    _HeroMiniStat('$activeNodes', 'Localidades'),
+                    _HeroMiniStat('$activeNodes', 'Destinos'),
                     _HeroMiniStat('$corridors', 'Corredores'),
-                    _HeroMiniStat('$tolls', 'Peajes reales'),
+                    _HeroMiniStat('$tolls', 'Peajes'),
                     _HeroMiniStat(
                       formatCopCompact(stats.tollStats.mean),
-                      'Media Cat. ${stats.category}',
+                      'Prom. ${vehicleCategoryShort(stats.category)}',
                     ),
                   ]
                 : [
                     _HeroMiniStat('$corridors', 'Corredores'),
-                    _HeroMiniStat('$tolls', 'Peajes reales'),
+                    _HeroMiniStat('$tolls', 'Peajes'),
                     _HeroMiniStat(
                       formatCopCompact(stats.tollStats.mean),
-                      'Media Cat. ${stats.category}',
+                      'Prom. ${vehicleCategoryShort(stats.category)}',
                     ),
-                    _HeroMiniStat('${stats.totalQueries}', 'Consultas'),
+                    _HeroMiniStat('${stats.totalQueries}', 'Viajes'),
                   ],
           ),
         ],

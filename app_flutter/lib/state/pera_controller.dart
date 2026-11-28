@@ -19,6 +19,19 @@ final apiUrlProvider = NotifierProvider<ApiUrlNotifier, String>(
   ApiUrlNotifier.new,
 );
 
+/// Override in widget tests to disable live network map tiles.
+final mapTilesDefaultProvider = Provider<bool>((ref) => true);
+
+class TabIndexNotifier extends Notifier<int> {
+  @override
+  int build() => 0;
+  void setTab(int index) => state = index;
+}
+
+final tabIndexProvider = NotifierProvider<TabIndexNotifier, int>(
+  TabIndexNotifier.new,
+);
+
 /// Override in widget tests with a fake [PeraApi] implementation.
 final apiOverrideProvider = Provider<PeraApi?>((ref) => null);
 
@@ -74,6 +87,8 @@ class PeraWorkspaceState {
   final RouteComparison? activeComparison;
   final String selectedCriterion;
   final List<RouteComparison> savedHistory;
+  final bool technicalMode;
+  final bool useMapTiles;
 
   const PeraWorkspaceState({
     this.loading = false,
@@ -88,6 +103,8 @@ class PeraWorkspaceState {
     this.activeComparison,
     this.selectedCriterion = 'total_cost',
     this.savedHistory = const [],
+    this.technicalMode = false,
+    this.useMapTiles = true,
   });
 
   List<CityNode> get capitals =>
@@ -124,6 +141,8 @@ class PeraWorkspaceState {
     bool clearComparison = false,
     String? selectedCriterion,
     List<RouteComparison>? savedHistory,
+    bool? technicalMode,
+    bool? useMapTiles,
   }) => PeraWorkspaceState(
     loading: loading ?? this.loading,
     error: clearError ? null : (error ?? this.error),
@@ -139,6 +158,8 @@ class PeraWorkspaceState {
         : (activeComparison ?? this.activeComparison),
     selectedCriterion: selectedCriterion ?? this.selectedCriterion,
     savedHistory: savedHistory ?? this.savedHistory,
+    technicalMode: technicalMode ?? this.technicalMode,
+    useMapTiles: useMapTiles ?? this.useMapTiles,
   );
 }
 
@@ -147,8 +168,17 @@ class PeraController extends Notifier<PeraWorkspaceState> {
 
   @override
   PeraWorkspaceState build() {
+    final tilesDefault = ref.watch(mapTilesDefaultProvider);
     Future.microtask(refreshAll);
-    return const PeraWorkspaceState(loading: true);
+    return PeraWorkspaceState(loading: true, useMapTiles: tilesDefault);
+  }
+
+  void setTechnicalMode(bool enabled) {
+    state = state.copyWith(technicalMode: enabled);
+  }
+
+  void toggleMapTiles() {
+    state = state.copyWith(useMapTiles: !state.useMapTiles);
   }
 
   PeraApi get _api => ref.read(apiProvider);

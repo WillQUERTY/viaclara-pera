@@ -8,6 +8,11 @@ import '../../../state/pera_controller.dart';
 class SessionOverviewSection extends StatelessWidget {
   final HealthInfo? health;
   final String serverUrl;
+  final bool technicalMode;
+  final bool useMapTiles;
+  final ValueChanged<bool> onTechnicalModeChanged;
+  final VoidCallback onToggleMapTiles;
+  final VoidCallback onOpenPilotOsm;
   final void Function(String mode, String label) onConfirmSessionMode;
   final VoidCallback onExportJson;
   final VoidCallback onImportJson;
@@ -16,6 +21,11 @@ class SessionOverviewSection extends StatelessWidget {
     super.key,
     required this.health,
     required this.serverUrl,
+    required this.technicalMode,
+    required this.useMapTiles,
+    required this.onTechnicalModeChanged,
+    required this.onToggleMapTiles,
+    required this.onOpenPilotOsm,
     required this.onConfirmSessionMode,
     required this.onExportJson,
     required this.onImportJson,
@@ -27,6 +37,7 @@ class SessionOverviewSection extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        // 1. Hero status & coverage card
         Container(
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(
@@ -46,7 +57,7 @@ class SessionOverviewSection extends StatelessWidget {
                     width: 10,
                     height: 10,
                     decoration: BoxDecoration(
-                      color: h?.synchronized == true
+                      color: h?.synchronized == true && (h?.activeNodes ?? 0) > 0
                           ? const Color(0xff2dd4bf)
                           : PeraColors.gold,
                       shape: BoxShape.circle,
@@ -56,10 +67,14 @@ class SessionOverviewSection extends StatelessWidget {
                   Expanded(
                     child: Text(
                       h == null
-                          ? 'Backend desconectado'
-                          : (h.synchronized
-                                ? 'RAM ↔ SQLite sincronizados'
-                                : 'Revisión pendiente'),
+                          ? 'Sin conexión con el servidor'
+                          : (technicalMode
+                                ? (h.synchronized
+                                      ? 'RAM ↔ SQLite sincronizados'
+                                      : 'Revisión pendiente')
+                                : (h.activeNodes == 0
+                                      ? 'Sin red vial cargada'
+                                      : 'Red vial de Colombia activa')),
                       style: const TextStyle(
                         color: Colors.white,
                         fontWeight: FontWeight.w800,
@@ -67,7 +82,7 @@ class SessionOverviewSection extends StatelessWidget {
                       ),
                     ),
                   ),
-                  if (h != null)
+                  if (h != null && technicalMode)
                     Container(
                       padding: const EdgeInsets.symmetric(
                         horizontal: 9,
@@ -91,7 +106,13 @@ class SessionOverviewSection extends StatelessWidget {
               if (h != null) ...[
                 const SizedBox(height: 6),
                 Text(
-                  'Dataset: ${h.datasetId} · Motor ${h.engineVersion}',
+                  technicalMode
+                      ? 'Dataset: ${h.datasetId} · Motor ${h.engineVersion}'
+                      : (h.activeMunicipalities > 0
+                            ? 'Capitales, municipios y tarifas oficiales ANI / INVÍAS'
+                            : (h.activeNodes > 0
+                                  ? '32 capitales departamentales · Tarifas ANI / INVÍAS'
+                                  : 'Carga una red debajo para comenzar a planear viajes')),
                   style: const TextStyle(
                     color: Color(0xffb8d4cb),
                     fontSize: 12,
@@ -100,7 +121,7 @@ class SessionOverviewSection extends StatelessWidget {
                 const SizedBox(height: 12),
                 Row(
                   children: [
-                    _HealthBadge('${h.activeNodes}', 'Nodos'),
+                    _HealthBadge('${h.activeNodes}', 'Destinos'),
                     _HealthBadge('${h.activeEdges}', 'Tramos'),
                     _HealthBadge('${h.uniqueTollStations}', 'Peajes'),
                   ],
@@ -110,6 +131,33 @@ class SessionOverviewSection extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 12),
+
+        // 2. Map display preference
+        Card(
+          child: SwitchListTile(
+            secondary: Icon(
+              useMapTiles ? Icons.map_rounded : Icons.layers_outlined,
+              color: PeraColors.teal,
+            ),
+            title: const Text(
+              'Mapa detallado en línea',
+              style: TextStyle(
+                fontWeight: FontWeight.w700,
+                fontSize: 14,
+                color: PeraColors.ink,
+              ),
+            ),
+            subtitle: const Text(
+              'Muestra calles, ciudades y relieve real. Desactívalo para usar el mapa vectorial sin conexión.',
+              style: TextStyle(fontSize: 11.5, color: PeraColors.inkSoft),
+            ),
+            value: useMapTiles,
+            onChanged: (_) => onToggleMapTiles(),
+          ),
+        ),
+        const SizedBox(height: 10),
+
+        // 3. Coverage & backups grid
         GridView.count(
           crossAxisCount: 2,
           shrinkWrap: true,
@@ -125,72 +173,142 @@ class SessionOverviewSection extends StatelessWidget {
               subtitle: '32 capitales + 299 municipios',
               onTap: () => onConfirmSessionMode(
                 'national_municipal',
-                'Cargar Colombia completa (capitales + municipios)',
+                'Cargar Colombia completa',
               ),
             ),
             _SessionActionCard(
               icon: Icons.account_balance_outlined,
               color: PeraColors.ink,
-              title: 'Solo 32 Capitales',
-              subtitle: 'Red base Parcial 3 (103 peajes)',
+              title: 'Principales Capitales',
+              subtitle: '32 capitales y 103 peajes',
               onTap: () => onConfirmSessionMode(
                 'national_default',
-                'Cargar red base de 32 capitales',
+                'Cargar 32 capitales de Colombia',
               ),
             ),
             _SessionActionCard(
               icon: Icons.download_rounded,
               color: PeraColors.ink,
-              title: 'Exportar JSON',
-              subtitle: 'Copia archivo canónico v1.0',
+              title: 'Exportar respaldo',
+              subtitle: 'Copia tus datos en JSON',
               onTap: onExportJson,
             ),
             _SessionActionCard(
               icon: Icons.upload_file_rounded,
               color: PeraColors.ink,
-              title: 'Importar JSON',
-              subtitle: 'Vista previa y commit atómico',
+              title: 'Importar archivo',
+              subtitle: 'Carga un respaldo JSON',
               onTap: onImportJson,
             ),
           ],
         ),
-        const SizedBox(height: 10),
-        OutlinedButton.icon(
-          style: OutlinedButton.styleFrom(
-            foregroundColor: PeraColors.gold,
-            side: BorderSide(color: PeraColors.gold.withValues(alpha: 0.45)),
-            backgroundColor: PeraColors.surface,
-            padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 14),
-          ),
-          onPressed: () =>
-              onConfirmSessionMode('empty', 'Iniciar sesión vacía'),
-          icon: const Icon(Icons.delete_sweep_rounded, size: 18),
-          label: const Text(
-            'Iniciar vacío (sin datos precargados)',
-            style: TextStyle(fontWeight: FontWeight.w700),
-          ),
-        ),
         const SizedBox(height: 12),
+
+        // 4. Discreet Technical Mode (PERA · Parcial 3) drawer
         Card(
           clipBehavior: Clip.antiAlias,
           child: ExpansionTile(
-            leading: const Icon(Icons.dns_outlined, color: PeraColors.teal),
+            initiallyExpanded: technicalMode,
+            leading: Icon(
+              Icons.science_outlined,
+              color: technicalMode ? PeraColors.teal : PeraColors.inkMuted,
+            ),
             title: const Text(
-              'Conexión backend Python',
+              'Modo Técnico · PERA (Parcial 3)',
               style: TextStyle(
-                fontWeight: FontWeight.w700,
+                fontWeight: FontWeight.w800,
                 fontSize: 14,
                 color: PeraColors.ink,
               ),
             ),
             subtitle: Text(
-              serverUrl,
-              style: const TextStyle(fontSize: 12, color: PeraColors.inkMuted),
+              technicalMode
+                  ? 'Activo · Dijkstra paso a paso, Piloto OSM y diagnósticos'
+                  : 'Herramientas académicas, trazas C++20 y conexión',
+              style: const TextStyle(fontSize: 11.5, color: PeraColors.inkMuted),
             ),
             children: [
+              SwitchListTile(
+                dense: true,
+                title: const Text(
+                  'Mostrar controles técnicos en toda la app',
+                  style: TextStyle(
+                    fontWeight: FontWeight.w700,
+                    fontSize: 13,
+                    color: PeraColors.ink,
+                  ),
+                ),
+                subtitle: const Text(
+                  'Activa indicadores C++20, revisiones SQLite, Piloto OSM y reproducción Dijkstra abierta.',
+                  style: TextStyle(fontSize: 11.5),
+                ),
+                value: technicalMode,
+                onChanged: onTechnicalModeChanged,
+              ),
+              const Divider(height: 1),
               Padding(
-                padding: const EdgeInsets.fromLTRB(14, 0, 14, 14),
-                child: _ServerUrlEditor(initialUrl: serverUrl),
+                padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    if (h != null) ...[
+                      Container(
+                        padding: const EdgeInsets.all(10),
+                        decoration: BoxDecoration(
+                          color: PeraColors.sage,
+                          borderRadius: BorderRadius.circular(10),
+                        ),
+                        child: Text(
+                          'Motor: ${h.engineVersion} · Rev. #${h.revisionNumber}\n'
+                          'Dataset: ${h.datasetId}\n'
+                          'RAM ↔ SQLite: ${h.synchronized ? "Sincronizado" : "Pendiente"} · '
+                          '${h.roadConnectedCapitals}/${h.activeCapitals} capitales conectadas',
+                          style: const TextStyle(
+                            fontSize: 11.5,
+                            color: PeraColors.inkSoft,
+                            height: 1.4,
+                          ),
+                        ),
+                      ),
+                      const SizedBox(height: 10),
+                    ],
+                    OutlinedButton.icon(
+                      onPressed: onOpenPilotOsm,
+                      icon: const Icon(Icons.verified_outlined, size: 18),
+                      label: const Text(
+                        'Piloto OSM Forense · La Cordialidad',
+                        style: TextStyle(fontWeight: FontWeight.w700),
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    OutlinedButton.icon(
+                      style: OutlinedButton.styleFrom(
+                        foregroundColor: PeraColors.gold,
+                        side: BorderSide(
+                          color: PeraColors.gold.withValues(alpha: 0.45),
+                        ),
+                      ),
+                      onPressed: () =>
+                          onConfirmSessionMode('empty', 'Iniciar sesión vacía'),
+                      icon: const Icon(Icons.delete_sweep_rounded, size: 18),
+                      label: const Text(
+                        'Iniciar vacío (sin datos precargados)',
+                        style: TextStyle(fontWeight: FontWeight.w700),
+                      ),
+                    ),
+                    const SizedBox(height: 12),
+                    const Text(
+                      'Servidor local / LAN',
+                      style: TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w700,
+                        color: PeraColors.inkSoft,
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    _ServerUrlEditor(initialUrl: serverUrl),
+                  ],
+                ),
               ),
             ],
           ),

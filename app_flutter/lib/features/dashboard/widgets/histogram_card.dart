@@ -11,6 +11,8 @@ class HistogramCard extends StatelessWidget {
   final Color barColor;
   final String Function(double?) formatVal;
   final String Function(String) formatTick;
+  final bool technicalMode;
+  final String? consumerSubtitle;
 
   const HistogramCard({
     super.key,
@@ -20,6 +22,8 @@ class HistogramCard extends StatelessWidget {
     required this.barColor,
     required this.formatVal,
     required this.formatTick,
+    this.technicalMode = false,
+    this.consumerSubtitle,
   });
 
   @override
@@ -55,14 +59,16 @@ class HistogramCard extends StatelessWidget {
             ),
             const SizedBox(height: 2),
             Text(
-              '${dist.population} · n=${dist.count} · excluidos null=${dist.excludedNull}',
+              technicalMode
+                  ? '${dist.population} · n=${dist.count} · excluidos null=${dist.excludedNull}'
+                  : (consumerSubtitle ?? '${dist.count} registros analizados'),
               style: const TextStyle(fontSize: 11, color: PeraColors.inkMuted),
             ),
             const SizedBox(height: 10),
             Row(
               children: [
                 _StatPill('Mín', formatVal(dist.min)),
-                _StatPill('Media', formatVal(dist.mean)),
+                _StatPill('Promedio', formatVal(dist.mean)),
                 _StatPill('Mediana', formatVal(dist.median)),
                 _StatPill('Máx', formatVal(dist.max)),
               ],
@@ -71,7 +77,7 @@ class HistogramCard extends StatelessWidget {
             if (dist.histogram.isEmpty)
               const Padding(
                 padding: EdgeInsets.symmetric(vertical: 16),
-                child: Text('Sin observaciones en la revisión activa.'),
+                child: Text('Sin observaciones en la red activa.'),
               )
             else
               SizedBox(

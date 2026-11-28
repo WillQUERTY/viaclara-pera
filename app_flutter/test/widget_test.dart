@@ -351,45 +351,78 @@ class FakePeraApi implements PeraApi {
 }
 
 void main() {
-  testWidgets('Navega por Rutas, Grafo, Dashboard y Gestión con datos reales simulados', (
-    tester,
-  ) async {
-    tester.view.physicalSize = const Size(1080, 2400);
-    tester.view.devicePixelRatio = 2.5;
-    addTearDown(tester.view.resetPhysicalSize);
-    addTearDown(tester.view.resetDevicePixelRatio);
+  testWidgets(
+    'Navega por Viaje, Desvíos, Peajes y Ajustes en VíaClara y activa Modo Técnico',
+    (tester) async {
+      tester.view.physicalSize = const Size(1080, 2400);
+      tester.view.devicePixelRatio = 2.5;
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
 
-    final fake = FakePeraApi();
-    await tester.pumpWidget(
-      ProviderScope(
-        overrides: [apiOverrideProvider.overrideWithValue(fake)],
-        child: const PeraApp(),
-      ),
-    );
-    await tester.pumpAndSettle();
+      final fake = FakePeraApi();
+      await tester.pumpWidget(
+        ProviderScope(
+          overrides: [
+            apiOverrideProvider.overrideWithValue(fake),
+            mapTilesDefaultProvider.overrideWithValue(false),
+          ],
+          child: const PeraApp(),
+        ),
+      );
+      await tester.pumpAndSettle();
 
-    expect(find.text('Valledupar'), findsWidgets);
-    expect(find.textContaining('162.215,04'), findsWidgets);
+      // Brand & default consumer mode
+      expect(find.text('VíaClara'), findsOneWidget);
+      expect(find.text('Valledupar'), findsWidgets);
+      expect(find.textContaining('162.215,04'), findsWidgets);
+      expect(find.text('Piloto OSM'), findsNothing);
 
-    // Switch to Graph & Dijkstra tab
-    await tester.tap(find.text('Grafo'));
-    await tester.pumpAndSettle();
-    expect(find.textContaining('MinHeap Dijkstra'), findsOneWidget);
-    expect(find.textContaining('Paso 2 de 2'), findsOneWidget);
+      // Switch to Desvíos tab (road closures first, Dijkstra collapsed)
+      await tester.tap(find.text('Desvíos'));
+      await tester.pumpAndSettle();
+      expect(find.text('Cierres y desvíos viales'), findsOneWidget);
+      expect(find.text('Red vial de Colombia'), findsOneWidget);
 
-    // Switch to Dashboard tab
-    await tester.tap(find.text('Dashboard'));
-    await tester.pumpAndSettle();
-    expect(find.text('Dashboard estadístico'), findsOneWidget);
-    expect(find.textContaining('27 de 32 capitales'), findsOneWidget);
+      // Switch to Peajes tab
+      await tester.tap(find.text('Peajes'));
+      await tester.pumpAndSettle();
+      expect(find.text('Peajes de Colombia'), findsOneWidget);
+      expect(find.textContaining('27 de 32 capitales'), findsOneWidget);
 
-    // Switch to Management tab
-    await tester.tap(find.text('Gestión'));
-    await tester.pumpAndSettle();
-    expect(find.text('Gestión y persistencia'), findsOneWidget);
-    expect(find.text('Colombia Completa'), findsOneWidget);
-    expect(find.textContaining('Iniciar vacío'), findsOneWidget);
-  });
+      // Switch to Ajustes tab
+      await tester.tap(find.text('Ajustes'));
+      await tester.pumpAndSettle();
+      expect(find.text('Ajustes y red vial'), findsOneWidget);
+      expect(find.text('Colombia Completa'), findsOneWidget);
+
+      // Expand Modo Técnico · PERA (Parcial 3) and toggle ON
+      final techHeader = find.text('Modo Técnico · PERA (Parcial 3)');
+      await tester.ensureVisible(techHeader);
+      await tester.pumpAndSettle();
+      await tester.tap(techHeader);
+      await tester.pumpAndSettle();
+      final techToggle = find.text('Mostrar controles técnicos en toda la app');
+      await tester.ensureVisible(techToggle);
+      await tester.pumpAndSettle();
+      await tester.tap(techToggle);
+      await tester.pumpAndSettle();
+      final emptyBtn = find.textContaining('Iniciar vacío');
+      await tester.ensureVisible(emptyBtn);
+      await tester.pumpAndSettle();
+      expect(emptyBtn, findsOneWidget);
+
+      // Verify Desvíos now displays Dijkstra MinHeap expanded
+      await tester.tap(find.text('Desvíos'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('MinHeap Dijkstra'), findsOneWidget);
+      expect(find.textContaining('Paso 2 de 2'), findsOneWidget);
+
+      // Verify Viaje now shows Piloto OSM pill
+      await tester.tap(find.text('Viaje'));
+      await tester.pumpAndSettle();
+      expect(find.text('Piloto OSM'), findsOneWidget);
+    },
+  );
 
   testWidgets('Sesión vacía muestra estado sin carga automática (T18)', (
     tester,
@@ -397,14 +430,17 @@ void main() {
     final fake = FakePeraApi(emptyMode: true);
     await tester.pumpWidget(
       ProviderScope(
-        overrides: [apiOverrideProvider.overrideWithValue(fake)],
+        overrides: [
+          apiOverrideProvider.overrideWithValue(fake),
+          mapTilesDefaultProvider.overrideWithValue(false),
+        ],
         child: const PeraApp(),
       ),
     );
     await tester.pumpAndSettle();
 
     expect(find.textContaining('Sesión iniciada vacía'), findsOneWidget);
-    expect(find.text('Cargar red Colombia (32 capitales)'), findsOneWidget);
+    expect(find.text('Cargar red de Colombia'), findsOneWidget);
   });
 
   testWidgets(
@@ -418,7 +454,10 @@ void main() {
       final fake = FakePeraApi();
       await tester.pumpWidget(
         ProviderScope(
-          overrides: [apiOverrideProvider.overrideWithValue(fake)],
+          overrides: [
+            apiOverrideProvider.overrideWithValue(fake),
+            mapTilesDefaultProvider.overrideWithValue(false),
+          ],
           child: const PeraApp(),
         ),
       );
@@ -449,39 +488,56 @@ void main() {
       await tester.tapAt(const Offset(50, 50));
       await tester.pumpAndSettle();
 
-      // 3. Open Piloto OSM modal, switch direction, dismiss
-      await tester.tap(find.text('Piloto OSM'));
+      // 3. Open Ajustes -> Modo Técnico -> Piloto OSM modal, switch direction, dismiss
+      await tester.tap(find.text('Ajustes'));
+      await tester.pumpAndSettle();
+      final techHeader = find.text('Modo Técnico · PERA (Parcial 3)');
+      await tester.ensureVisible(techHeader);
+      await tester.pumpAndSettle();
+      await tester.tap(techHeader);
+      await tester.pumpAndSettle();
+      final pilotBtn = find.text('Piloto OSM Forense · La Cordialidad');
+      await tester.ensureVisible(pilotBtn);
+      await tester.pumpAndSettle();
+      await tester.tap(pilotBtn);
       await tester.pumpAndSettle();
       await tester.tap(find.text('B/quilla → Cartagena'));
       await tester.pumpAndSettle();
       await tester.tapAt(const Offset(50, 50));
       await tester.pumpAndSettle();
 
-      // 4. Open & close Management Import JSON and New City dialogs
-      await tester.tap(find.text('Gestión'));
+      // 4. Open & close Import JSON and New City dialogs
+      final importCard = find.text('Importar archivo');
+      await tester.ensureVisible(importCard);
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Importar JSON'));
+      await tester.tap(importCard);
       await tester.pumpAndSettle();
       await tester.tap(find.text('Cerrar'));
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 100));
       await tester.pumpAndSettle();
 
-      await tester.tap(find.text('Ciudades'));
+      await tester.dragFrom(const Offset(216, 400), const Offset(0, 800));
+      await tester.pumpAndSettle();
+      final destinosTab = find.descendant(
+        of: find.byType(SegmentedButton<int>),
+        matching: find.text('Destinos'),
+      );
+      await tester.tap(destinosTab);
       await tester.pumpAndSettle();
       await tester.tap(find.text('Nuevo'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Cancelar'));
       await tester.pumpAndSettle();
 
-      // 5. Return to Rutas and simulate transient 0x0 viewport resize and recovery
-      await tester.tap(find.text('Rutas'));
+      // 5. Return to Viaje and simulate transient 0x0 viewport resize and recovery
+      await tester.tap(find.text('Viaje'));
       await tester.pumpAndSettle();
       tester.view.physicalSize = Size.zero;
       await tester.pump();
       tester.view.physicalSize = const Size(1080, 2400);
       await tester.pumpAndSettle();
-      expect(find.text('PERA'), findsOneWidget);
+      expect(find.text('VíaClara'), findsOneWidget);
     },
   );
 }

@@ -73,11 +73,45 @@ String criterionLabel(String key) {
     case 'total_cost':
       return 'Más económica';
     case 'fuel':
-      return 'Combustible';
+      return 'Menor gasolina';
     case 'tolls':
       return 'Menos peajes';
     default:
       return key;
+  }
+}
+
+String vehicleCategoryShort(String cat) {
+  switch (cat) {
+    case 'I':
+      return 'Auto';
+    case 'II':
+      return 'Bus / 2E';
+    case 'III':
+      return '3–4 Ejes';
+    case 'IV':
+      return '5 Ejes';
+    case 'V':
+      return '6+ Ejes';
+    default:
+      return 'Cat. $cat';
+  }
+}
+
+String vehicleCategoryFull(String cat) {
+  switch (cat) {
+    case 'I':
+      return 'Automóvil / Campero (Cat. I)';
+    case 'II':
+      return 'Bus / Camión 2 ejes (Cat. II)';
+    case 'III':
+      return 'Camión 3 y 4 ejes (Cat. III)';
+    case 'IV':
+      return 'Camión 5 ejes (Cat. IV)';
+    case 'V':
+      return 'Tractocamión 6+ ejes (Cat. V)';
+    default:
+      return 'Categoría $cat';
   }
 }
 

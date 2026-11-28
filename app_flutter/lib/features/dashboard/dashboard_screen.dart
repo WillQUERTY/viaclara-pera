@@ -26,6 +26,7 @@ class DashboardScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final ws = ref.watch(peraControllerProvider);
     final stats = ws.stats;
+    final tech = ws.technicalMode;
 
     return RefreshIndicator(
       onRefresh: () => ref.read(peraControllerProvider.notifier).refreshAll(),
@@ -40,7 +41,7 @@ class DashboardScreen extends ConsumerWidget {
               ),
             )
           else ...[
-            CoverageHeroCard(stats: stats),
+            CoverageHeroCard(stats: stats, technicalMode: tech),
             const SizedBox(height: 10),
             Card(
               child: Padding(
@@ -53,12 +54,14 @@ class DashboardScreen extends ConsumerWidget {
                   children: [
                     Row(
                       children: [
-                        const Expanded(
+                        Expanded(
                           child: Text(
-                            'Categoría tarifaria (estadísticas Python)',
+                            tech
+                                ? 'Categoría tarifaria (estadísticas Python)'
+                                : 'Tarifas por tipo de vehículo',
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            style: TextStyle(
+                            style: const TextStyle(
                               fontSize: 12,
                               fontWeight: FontWeight.w700,
                               color: PeraColors.inkSoft,
@@ -67,7 +70,9 @@ class DashboardScreen extends ConsumerWidget {
                         ),
                         const SizedBox(width: 8),
                         Text(
-                          'Rev. #${stats.revisionNumber}',
+                          tech
+                              ? 'Rev. #${stats.revisionNumber}'
+                              : 'Cat. ${stats.category}',
                           style: const TextStyle(
                             fontSize: 11,
                             fontWeight: FontWeight.w700,
@@ -82,11 +87,11 @@ class DashboardScreen extends ConsumerWidget {
                       child: SegmentedButton<String>(
                         showSelectedIcon: false,
                         segments: const [
-                          ButtonSegment(value: 'I', label: Text('Cat. I')),
-                          ButtonSegment(value: 'II', label: Text('II')),
-                          ButtonSegment(value: 'III', label: Text('III')),
-                          ButtonSegment(value: 'IV', label: Text('IV')),
-                          ButtonSegment(value: 'V', label: Text('V')),
+                          ButtonSegment(value: 'I', label: Text('Auto')),
+                          ButtonSegment(value: 'II', label: Text('2E')),
+                          ButtonSegment(value: 'III', label: Text('3–4E')),
+                          ButtonSegment(value: 'IV', label: Text('5E')),
+                          ButtonSegment(value: 'V', label: Text('6+E')),
                         ],
                         selected: {ws.statsCategory},
                         onSelectionChanged: (s) => ref
@@ -94,83 +99,30 @@ class DashboardScreen extends ConsumerWidget {
                             .refreshStatistics(s.first),
                       ),
                     ),
-                  ],
-                ),
-              ),
-            ),
-            const SizedBox(height: 12),
-            HistogramCard(
-              icon: Icons.straighten_rounded,
-              title: 'Distribución de distancias por corredor',
-              dist: stats.distanceStats,
-              barColor: PeraColors.teal,
-              formatVal: (v) =>
-                  v == null ? 'N/D' : '${v.toStringAsFixed(1)} km',
-              formatTick: (lbl) => lbl,
-            ),
-            const SizedBox(height: 12),
-            HistogramCard(
-              icon: Icons.toll_rounded,
-              title: 'Distribución de tarifas de peajes · Cat. ${stats.category}',
-              dist: stats.tollStats,
-              barColor: PeraColors.gold,
-              formatVal: formatCopCompact,
-              formatTick: _compactCopRange,
-            ),
-            const SizedBox(height: 12),
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.all(14),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Row(
-                      children: [
-                        Icon(
-                          Icons.location_city_rounded,
-                          size: 18,
-                          color: PeraColors.teal,
-                        ),
-                        SizedBox(width: 8),
-                        Expanded(
-                          child: Text(
-                            'Peajes por departamento / administrador',
-                            style: TextStyle(
-                              fontWeight: FontWeight.w800,
-                              fontSize: 15,
-                              color: PeraColors.ink,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-                    const SizedBox(height: 2),
+                    const SizedBox(height: 4),
                     Text(
-                      stats.deptPopulation,
+                      vehicleCategoryFull(ws.statsCategory),
                       style: const TextStyle(
                         fontSize: 11,
                         color: PeraColors.inkMuted,
                       ),
                     ),
-                    const SizedBox(height: 12),
-                    if (stats.tollsByDepartment.isEmpty)
-                      const Text('Sin estaciones registradas en esta revisión.')
-                    else
-                      for (final entry in stats.tollsByDepartment.indexed)
-                        RankedBarRow(
-                          rank: entry.$1 + 1,
-                          label: entry.$2.label,
-                          valueText: '${entry.$2.count}',
-                          fraction:
-                              entry.$2.count /
-                              (stats.tollsByDepartment.first.count == 0
-                                  ? 1
-                                  : stats.tollsByDepartment.first.count),
-                          color: PeraColors.teal,
-                        ),
                   ],
                 ),
               ),
+            ),
+            const SizedBox(height: 12),
+            HistogramCard(
+              icon: Icons.toll_rounded,
+              title:
+                  'Tarifas de peajes · ${vehicleCategoryShort(stats.category)}',
+              dist: stats.tollStats,
+              barColor: PeraColors.gold,
+              formatVal: formatCopCompact,
+              formatTick: _compactCopRange,
+              technicalMode: tech,
+              consumerSubtitle:
+                  '${stats.tollStats.count} estaciones con tarifa oficial vigente',
             ),
             const SizedBox(height: 12),
             Card(
@@ -189,7 +141,7 @@ class DashboardScreen extends ConsumerWidget {
                         const SizedBox(width: 8),
                         Expanded(
                           child: Text(
-                            'Corredores con mayor cobro · Cat. ${stats.category}',
+                            'Corredores con peajes más costosos · ${vehicleCategoryShort(stats.category)}',
                             style: const TextStyle(
                               fontWeight: FontWeight.w800,
                               fontSize: 15,
@@ -201,7 +153,9 @@ class DashboardScreen extends ConsumerWidget {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      stats.costliestPopulation,
+                      tech
+                          ? stats.costliestPopulation
+                          : 'Rutas con mayor suma de peajes en un solo sentido',
                       style: const TextStyle(
                         fontSize: 11,
                         color: PeraColors.inkMuted,
@@ -209,7 +163,7 @@ class DashboardScreen extends ConsumerWidget {
                     ),
                     const SizedBox(height: 12),
                     if (stats.costliestCorridors.isEmpty)
-                      const Text('Sin corredores con peajes verificados.')
+                      const Text('Sin corredores con peajes registrados.')
                     else
                       for (final entry in stats.costliestCorridors.indexed)
                         RankedBarRow(
@@ -227,6 +181,76 @@ class DashboardScreen extends ConsumerWidget {
                   ],
                 ),
               ),
+            ),
+            const SizedBox(height: 12),
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(14),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Row(
+                      children: [
+                        Icon(
+                          Icons.location_city_rounded,
+                          size: 18,
+                          color: PeraColors.teal,
+                        ),
+                        SizedBox(width: 8),
+                        Expanded(
+                          child: Text(
+                            'Peajes por departamento',
+                            style: TextStyle(
+                              fontWeight: FontWeight.w800,
+                              fontSize: 15,
+                              color: PeraColors.ink,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      tech
+                          ? stats.deptPopulation
+                          : 'Departamentos con mayor número de estaciones activas',
+                      style: const TextStyle(
+                        fontSize: 11,
+                        color: PeraColors.inkMuted,
+                      ),
+                    ),
+                    const SizedBox(height: 12),
+                    if (stats.tollsByDepartment.isEmpty)
+                      const Text('Sin estaciones registradas en esta red.')
+                    else
+                      for (final entry in stats.tollsByDepartment.indexed)
+                        RankedBarRow(
+                          rank: entry.$1 + 1,
+                          label: entry.$2.label,
+                          valueText: '${entry.$2.count}',
+                          fraction:
+                              entry.$2.count /
+                              (stats.tollsByDepartment.first.count == 0
+                                  ? 1
+                                  : stats.tollsByDepartment.first.count),
+                          color: PeraColors.teal,
+                        ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 12),
+            HistogramCard(
+              icon: Icons.straighten_rounded,
+              title: 'Distancias entre destinos',
+              dist: stats.distanceStats,
+              barColor: PeraColors.teal,
+              formatVal: (v) =>
+                  v == null ? 'N/D' : '${v.toStringAsFixed(1)} km',
+              formatTick: (lbl) => lbl,
+              technicalMode: tech,
+              consumerSubtitle:
+                  '${stats.distanceStats.count} tramos viales analizados',
             ),
           ],
         ],

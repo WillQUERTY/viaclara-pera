@@ -173,11 +173,13 @@ class NoRouteBanner extends StatelessWidget {
 class RouteKpiHeroCard extends StatelessWidget {
   final RouteComparison comparison;
   final RouteOutcome outcome;
+  final VoidCallback? onSimulateDetour;
 
   const RouteKpiHeroCard({
     super.key,
     required this.comparison,
     required this.outcome,
+    this.onSimulateDetour,
   });
 
   @override
@@ -203,7 +205,7 @@ class RouteKpiHeroCard extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '${criterionLabel(outcome.criterion)} · Cat. ${comparison.vehicleCategory}',
+                      '${criterionLabel(outcome.criterion)} · ${vehicleCategoryShort(comparison.vehicleCategory)} (Cat. ${comparison.vehicleCategory})',
                       overflow: TextOverflow.ellipsis,
                       style: const TextStyle(
                         color: Color(0xffa7cfc4),
@@ -269,7 +271,7 @@ class RouteKpiHeroCard extends StatelessWidget {
                   child: _InlineMetric(
                     icon: Icons.local_gas_station_rounded,
                     label:
-                        'Combustible (${outcome.fuelLiters?.toStringAsFixed(1).replaceAll('.', ',') ?? '-'} L)',
+                        'Gasolina (${outcome.fuelLiters?.toStringAsFixed(1).replaceAll('.', ',') ?? '-'} L)',
                     value: formatCop(outcome.fuelCostCent),
                   ),
                 ),
@@ -290,6 +292,46 @@ class RouteKpiHeroCard extends StatelessWidget {
               ],
             ),
           ),
+          if (onSimulateDetour != null) ...[
+            const SizedBox(height: 10),
+            InkWell(
+              onTap: onSimulateDetour,
+              borderRadius: BorderRadius.circular(10),
+              child: Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 10,
+                  vertical: 7,
+                ),
+                decoration: BoxDecoration(
+                  color: Colors.white.withValues(alpha: 0.10),
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: const Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Icon(
+                      Icons.alt_route_rounded,
+                      size: 15,
+                      color: Color(0xff5eead4),
+                    ),
+                    SizedBox(width: 6),
+                    Flexible(
+                      child: Text(
+                        '¿Cierre en la vía? Simular desvío',
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          color: Color(0xffd7efe8),
+                          fontSize: 11.5,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ],
         ],
       ),
     );

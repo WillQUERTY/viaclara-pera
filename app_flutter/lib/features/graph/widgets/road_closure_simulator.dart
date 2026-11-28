@@ -9,11 +9,15 @@ import '../../../state/pera_controller.dart';
 class RoadClosureSimulatorCard extends ConsumerWidget {
   final RouteOutcome outcome;
   final List<RoadEdge> allEdges;
+  final bool technicalMode;
+  final VoidCallback? onViewOnMap;
 
   const RoadClosureSimulatorCard({
     super.key,
     required this.outcome,
     required this.allEdges,
+    this.technicalMode = false,
+    this.onViewOnMap,
   });
 
   @override
@@ -23,13 +27,17 @@ class RoadClosureSimulatorCard extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Row(
+          Row(
             children: [
-              Icon(Icons.construction_rounded, size: 18, color: PeraColors.gold),
-              SizedBox(width: 8),
-              Expanded(
+              const Icon(
+                Icons.construction_rounded,
+                size: 18,
+                color: PeraColors.gold,
+              ),
+              const SizedBox(width: 8),
+              const Expanded(
                 child: Text(
-                  'Simulador de cierre vial (en vivo)',
+                  'Cierres y desvíos viales',
                   style: TextStyle(
                     fontWeight: FontWeight.w800,
                     fontSize: 15,
@@ -37,12 +45,22 @@ class RoadClosureSimulatorCard extends ConsumerWidget {
                   ),
                 ),
               ),
+              if (onViewOnMap != null)
+                TextButton(
+                  onPressed: onViewOnMap,
+                  style: TextButton.styleFrom(
+                    visualDensity: VisualDensity.compact,
+                  ),
+                  child: const Text('Ver mapa'),
+                ),
             ],
           ),
           const SizedBox(height: 2),
-          const Text(
-            'Desactiva un tramo de esta ruta y C++ recalculará un desvío real al instante.',
-            style: TextStyle(fontSize: 12, color: PeraColors.inkSoft),
+          Text(
+            technicalMode
+                ? 'Desactiva una arista de la ruta actual para recalcular el desvío en C++20 al instante.'
+                : '¿Derrumbe o cierre en tu ruta? Marca un tramo como cerrado para ver el mejor desvío al instante.',
+            style: const TextStyle(fontSize: 12, color: PeraColors.inkSoft),
           ),
           const SizedBox(height: 8),
           for (final seg in outcome.edges)
@@ -119,7 +137,7 @@ class RoadClosureSimulatorCard extends ConsumerWidget {
                             ).showSnackBar(SnackBar(content: Text(err)));
                           }
                         },
-                        child: Text(edgeObj.active ? 'Cerrar' : 'Reabrir'),
+                        child: Text(edgeObj.active ? 'Cerrar vía' : 'Reabrir'),
                       ),
                     ],
                   ),
@@ -134,7 +152,13 @@ class RoadClosureSimulatorCard extends ConsumerWidget {
 
 class ClosedEdgesCard extends ConsumerWidget {
   final List<RoadEdge> closedEdges;
-  const ClosedEdgesCard({super.key, required this.closedEdges});
+  final Map<String, String> nodeNames;
+
+  const ClosedEdgesCard({
+    super.key,
+    required this.closedEdges,
+    this.nodeNames = const {},
+  });
 
   @override
   Widget build(BuildContext context, WidgetRef ref) => Card(
@@ -144,25 +168,34 @@ class ClosedEdgesCard extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text(
-            'Tramos cerrados actualmente',
-            style: TextStyle(
-              fontWeight: FontWeight.w800,
-              color: PeraColors.danger,
-            ),
+          const Row(
+            children: [
+              Icon(Icons.warning_amber_rounded, size: 18, color: PeraColors.danger),
+              SizedBox(width: 6),
+              Text(
+                'Vías cerradas actualmente',
+                style: TextStyle(
+                  fontWeight: FontWeight.w800,
+                  color: PeraColors.danger,
+                ),
+              ),
+            ],
           ),
           const SizedBox(height: 6),
           for (final e in closedEdges)
             ListTile(
               dense: true,
               contentPadding: EdgeInsets.zero,
-              title: Text(e.name),
-              subtitle: Text('${e.from} → ${e.to}'),
+              title: Text(
+                '${nodeNames[e.from] ?? e.from} → ${nodeNames[e.to] ?? e.to}',
+                style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13),
+              ),
+              subtitle: Text(e.name, maxLines: 1, overflow: TextOverflow.ellipsis),
               trailing: FilledButton(
                 onPressed: () => ref
                     .read(peraControllerProvider.notifier)
                     .toggleEdgeActive(e, recalculate: true),
-                child: const Text('Reactivar'),
+                child: const Text('Reabrir'),
               ),
             ),
         ],

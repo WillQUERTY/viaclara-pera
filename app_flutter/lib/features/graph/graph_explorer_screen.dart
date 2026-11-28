@@ -97,10 +97,71 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
         ? outcome.nodeIds.toSet()
         : <String>{};
     final closedEdges = ws.edges.where((e) => !e.active).toList();
+    final nodeNames = {for (final n in ws.nodes) n.id: n.name};
+
+    final playbackCard = DijkstraPlaybackCard(
+      currentStep: _currentStep,
+      totalSteps: trace.length,
+      playing: _playing,
+      fastSpeed: _fastSpeed,
+      latestStep: visibleSteps.isEmpty ? null : visibleSteps.last,
+      onSpeedChanged: (v) {
+        setState(() => _fastSpeed = v);
+        if (_playing) {
+          _stop();
+          _togglePlay(trace.length);
+        }
+      },
+      onSeek: (step) {
+        _stop();
+        setState(() => _currentStep = step);
+      },
+      onReset: () {
+        _stop();
+        setState(() => _currentStep = 0);
+      },
+      onPrev: _currentStep > 0
+          ? () {
+              _stop();
+              setState(() => _currentStep -= 1);
+            }
+          : null,
+      onTogglePlay: () => _togglePlay(trace.length),
+      onNext: _currentStep < trace.length
+          ? () {
+              _stop();
+              setState(() => _currentStep += 1);
+            }
+          : null,
+    );
 
     return ListView(
       padding: const EdgeInsets.fromLTRB(14, 6, 14, 28),
       children: [
+        if (closedEdges.isNotEmpty) ...[
+          ClosedEdgesCard(closedEdges: closedEdges, nodeNames: nodeNames),
+          const SizedBox(height: 10),
+        ],
+        if (outcome != null && outcome.edges.isNotEmpty) ...[
+          RoadClosureSimulatorCard(
+            outcome: outcome,
+            allEdges: ws.edges,
+            technicalMode: ws.technicalMode,
+            onViewOnMap: () => ref.read(tabIndexProvider.notifier).setTab(0),
+          ),
+          const SizedBox(height: 10),
+        ] else ...[
+          const Card(
+            child: Padding(
+              padding: EdgeInsets.all(14),
+              child: Text(
+                'Calcula un viaje en la pestaña Viaje para simular cierres viales y ver rutas alternas al instante.',
+                style: TextStyle(fontSize: 13, color: PeraColors.inkSoft),
+              ),
+            ),
+          ),
+          const SizedBox(height: 10),
+        ],
         Card(
           clipBehavior: Clip.antiAlias,
           child: Column(
@@ -111,19 +172,21 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                 padding: const EdgeInsets.fromLTRB(14, 12, 14, 6),
                 child: Row(
                   children: [
-                    const Expanded(
+                    Expanded(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'Grafo dirigido · MinHeap Dijkstra',
-                            style: TextStyle(
+                            ws.technicalMode
+                                ? 'Grafo dirigido · MinHeap Dijkstra'
+                                : 'Red vial de Colombia',
+                            style: const TextStyle(
                               color: Colors.white,
                               fontWeight: FontWeight.w800,
                               fontSize: 15,
                             ),
                           ),
-                          Text(
+                          const Text(
                             'Pellizca para hacer zoom sobre los corredores',
                             style: TextStyle(
                               color: Color(0xff94b4ae),
@@ -156,13 +219,13 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                 ),
               ),
               SizedBox(
-                height: 330,
+                height: 310,
                 child: Container(
                   color: PeraColors.graphBg,
                   child: ws.nodes.isEmpty
                       ? const Center(
                           child: Text(
-                            'Sin nodos en el grafo activo',
+                            'Sin destinos activos en la red vial',
                             style: TextStyle(color: Colors.white70),
                           ),
                         )
@@ -187,17 +250,27 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                         ),
                 ),
               ),
-              const Padding(
-                padding: EdgeInsets.symmetric(horizontal: 12, vertical: 9),
+              Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 9,
+                ),
                 child: Wrap(
                   spacing: 12,
                   runSpacing: 6,
-                  children: [
-                    _LegendDot(Color(0xff2dd4bf), 'Ruta óptima'),
-                    _LegendDot(Color(0xfff59e0b), 'Arista relajada'),
-                    _LegendDot(Color(0xff38bdf8), 'Nodo evaluado'),
-                    _LegendDot(Color(0xffef4444), 'Tramo cerrado'),
-                  ],
+                  children: ws.technicalMode
+                      ? const [
+                          _LegendDot(Color(0xff2dd4bf), 'Ruta óptima'),
+                          _LegendDot(Color(0xfff59e0b), 'Arista relajada'),
+                          _LegendDot(Color(0xff38bdf8), 'Nodo evaluado'),
+                          _LegendDot(Color(0xffef4444), 'Tramo cerrado'),
+                        ]
+                      : const [
+                          _LegendDot(Color(0xff2dd4bf), 'Ruta elegida'),
+                          _LegendDot(Color(0xfff59e0b), 'Alternativas'),
+                          _LegendDot(Color(0xff38bdf8), 'Destinos evaluados'),
+                          _LegendDot(Color(0xffef4444), 'Vía cerrada'),
+                        ],
                 ),
               ),
             ],
@@ -205,58 +278,38 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
         ),
         const SizedBox(height: 10),
         if (trace.isNotEmpty)
-          DijkstraPlaybackCard(
-            currentStep: _currentStep,
-            totalSteps: trace.length,
-            playing: _playing,
-            fastSpeed: _fastSpeed,
-            latestStep: visibleSteps.isEmpty ? null : visibleSteps.last,
-            onSpeedChanged: (v) {
-              setState(() => _fastSpeed = v);
-              if (_playing) {
-                _stop();
-                _togglePlay(trace.length);
-              }
-            },
-            onSeek: (step) {
-              _stop();
-              setState(() => _currentStep = step);
-            },
-            onReset: () {
-              _stop();
-              setState(() => _currentStep = 0);
-            },
-            onPrev: _currentStep > 0
-                ? () {
-                    _stop();
-                    setState(() => _currentStep -= 1);
-                  }
-                : null,
-            onTogglePlay: () => _togglePlay(trace.length),
-            onNext: _currentStep < trace.length
-                ? () {
-                    _stop();
-                    setState(() => _currentStep += 1);
-                  }
-                : null,
-          )
-        else
-          const Card(
-            child: Padding(
-              padding: EdgeInsets.all(14),
-              child: Text(
-                'Calcula una ruta en la pestaña Rutas para reproducir aquí la exploración paso a paso de Dijkstra.',
-              ),
-            ),
-          ),
-        if (outcome != null && outcome.edges.isNotEmpty) ...[
-          const SizedBox(height: 10),
-          RoadClosureSimulatorCard(outcome: outcome, allEdges: ws.edges),
-        ],
-        if (closedEdges.isNotEmpty) ...[
-          const SizedBox(height: 10),
-          ClosedEdgesCard(closedEdges: closedEdges),
-        ],
+          ws.technicalMode
+              ? playbackCard
+              : Card(
+                  clipBehavior: Clip.antiAlias,
+                  child: ExpansionTile(
+                    leading: const Icon(
+                      Icons.science_outlined,
+                      color: PeraColors.teal,
+                    ),
+                    title: const Text(
+                      'Exploración paso a paso (Dijkstra)',
+                      style: TextStyle(
+                        fontWeight: FontWeight.w700,
+                        fontSize: 13.5,
+                        color: PeraColors.ink,
+                      ),
+                    ),
+                    subtitle: Text(
+                      'Modo técnico · ${trace.length} pasos del algoritmo MinHeap',
+                      style: const TextStyle(
+                        fontSize: 11.5,
+                        color: PeraColors.inkMuted,
+                      ),
+                    ),
+                    children: [
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(6, 0, 6, 6),
+                        child: playbackCard,
+                      ),
+                    ],
+                  ),
+                ),
       ],
     );
   }

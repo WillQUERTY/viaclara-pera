@@ -10,12 +10,16 @@ class RouteMapView extends StatefulWidget {
   final Future<List<Polyline>> backgroundRoads;
   final RouteComparison comparison;
   final RouteOutcome activeOutcome;
+  final bool useMapTiles;
+  final VoidCallback onToggleMapTiles;
 
   const RouteMapView({
     super.key,
     required this.backgroundRoads,
     required this.comparison,
     required this.activeOutcome,
+    required this.useMapTiles,
+    required this.onToggleMapTiles,
   });
 
   @override
@@ -24,6 +28,9 @@ class RouteMapView extends StatefulWidget {
 
 class _RouteMapViewState extends State<RouteMapView> {
   final _mapController = MapController();
+  final _tileProvider = NetworkTileProvider(
+    headers: <String, String>{'User-Agent': 'ViaClara/1.0 (co.pera.pera_rutas)'},
+  );
   bool _mapReady = false;
 
   String get _routeSignature =>
@@ -51,7 +58,7 @@ class _RouteMapViewState extends State<RouteMapView> {
       _mapController.fitCamera(
         CameraFit.bounds(
           bounds: bounds,
-          padding: const EdgeInsets.all(36),
+          padding: const EdgeInsets.all(38),
           maxZoom: 13.0,
           minZoom: 4.5,
         ),
@@ -72,6 +79,7 @@ class _RouteMapViewState extends State<RouteMapView> {
 
   @override
   void dispose() {
+    _tileProvider.dispose();
     _mapController.dispose();
     super.dispose();
   }
@@ -86,111 +94,235 @@ class _RouteMapViewState extends State<RouteMapView> {
 
     return FutureBuilder<List<Polyline>>(
       future: widget.backgroundRoads,
-      builder: (context, bg) => FlutterMap(
-        mapController: _mapController,
-        options: MapOptions(
-          backgroundColor: PeraColors.mapBg,
-          initialCenter: initialCenter,
-          initialZoom: 6.2,
-          initialCameraFit: initialBounds.southWest == initialBounds.northEast
-              ? null
-              : CameraFit.bounds(
-                  bounds: initialBounds,
-                  padding: const EdgeInsets.all(36),
-                  maxZoom: 13.0,
-                  minZoom: 4.5,
-                ),
-          onMapReady: () {
-            _mapReady = true;
-            _fitCameraToRoute();
-          },
-          interactionOptions: const InteractionOptions(
-            flags:
-                InteractiveFlag.drag |
-                InteractiveFlag.pinchZoom |
-                InteractiveFlag.doubleTapZoom,
-          ),
-        ),
+      builder: (context, bg) => Stack(
         children: [
-          if (bg.hasData) PolylineLayer(polylines: bg.requireData),
-          PolylineLayer(
-            polylines: [
-              for (final alt in widget.comparison.results)
-                if (alt.hasPath &&
-                    alt.criterion != widget.activeOutcome.criterion &&
-                    alt.coordinates.length >= 2)
-                  Polyline(
-                    points: alt.coordinates,
-                    color: PeraColors.gold.withValues(alpha: 0.45),
-                    strokeWidth: 3.0,
-                  ),
-              if (pts.length >= 2)
-                Polyline(
-                  points: pts,
-                  color: PeraColors.teal,
-                  strokeWidth: 4.8,
-                  borderColor: Colors.white,
-                  borderStrokeWidth: 1.8,
+          FlutterMap(
+            mapController: _mapController,
+            options: MapOptions(
+              backgroundColor: PeraColors.mapBg,
+              initialCenter: initialCenter,
+              initialZoom: 6.2,
+              initialCameraFit:
+                  initialBounds.southWest == initialBounds.northEast
+                  ? null
+                  : CameraFit.bounds(
+                      bounds: initialBounds,
+                      padding: const EdgeInsets.all(38),
+                      maxZoom: 13.0,
+                      minZoom: 4.5,
+                    ),
+              onMapReady: () {
+                _mapReady = true;
+              },
+              interactionOptions: const InteractionOptions(
+                flags:
+                    InteractiveFlag.drag |
+                    InteractiveFlag.pinchZoom |
+                    InteractiveFlag.doubleTapZoom,
+              ),
+            ),
+            children: [
+              // Offline fallback Colombian road network always renders cleanly under tiles
+              if (bg.hasData) PolylineLayer(polylines: bg.requireData),
+              if (widget.useMapTiles)
+                TileLayer(
+                  urlTemplate:
+                      'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
+                  maxNativeZoom: 17,
+                  tileProvider: _tileProvider,
+                  evictErrorTileStrategy:
+                      EvictErrorTileStrategy.notVisibleRespectMargin,
                 ),
-            ],
-          ),
-          MarkerLayer(
-            markers: [
-              for (final entry in widget.activeOutcome.chargedTolls.indexed)
-                if (entry.$2.lat != null && entry.$2.lon != null)
-                  Marker(
-                    point: LatLng(entry.$2.lat!, entry.$2.lon!),
-                    width: 24,
-                    height: 24,
-                    child: Tooltip(
-                      message:
-                          '${entry.$2.name} (${formatCop(entry.$2.amountCopCent)})',
-                      child: CircleAvatar(
-                        backgroundColor: PeraColors.gold,
-                        child: Text(
-                          '${entry.$1 + 1}',
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontSize: 11,
-                            fontWeight: FontWeight.w800,
+              PolylineLayer(
+                polylines: [
+                  for (final alt in widget.comparison.results)
+                    if (alt.hasPath &&
+                        alt.criterion != widget.activeOutcome.criterion &&
+                        alt.coordinates.length >= 2)
+                      Polyline(
+                        points: alt.coordinates,
+                        color: PeraColors.gold.withValues(alpha: 0.55),
+                        strokeWidth: 3.4,
+                      ),
+                  if (pts.length >= 2)
+                    Polyline(
+                      points: pts,
+                      color: PeraColors.teal,
+                      strokeWidth: 5.0,
+                      borderColor: Colors.white,
+                      borderStrokeWidth: 2.0,
+                    ),
+                ],
+              ),
+              MarkerLayer(
+                markers: [
+                  for (final entry in widget.activeOutcome.chargedTolls.indexed)
+                    if (entry.$2.lat != null && entry.$2.lon != null)
+                      Marker(
+                        point: LatLng(entry.$2.lat!, entry.$2.lon!),
+                        width: 26,
+                        height: 26,
+                        child: Tooltip(
+                          message:
+                              'Peaje ${entry.$2.name} · ${formatCop(entry.$2.amountCopCent)}',
+                          child: Container(
+                            decoration: BoxDecoration(
+                              color: PeraColors.gold,
+                              shape: BoxShape.circle,
+                              border: Border.all(
+                                color: Colors.white,
+                                width: 1.8,
+                              ),
+                              boxShadow: const [
+                                BoxShadow(
+                                  color: Color(0x33000000),
+                                  blurRadius: 4,
+                                  offset: Offset(0, 1),
+                                ),
+                              ],
+                            ),
+                            alignment: Alignment.center,
+                            child: Text(
+                              '${entry.$1 + 1}',
+                              style: const TextStyle(
+                                color: Colors.white,
+                                fontSize: 10.5,
+                                fontWeight: FontWeight.w800,
+                              ),
+                            ),
                           ),
+                        ),
+                      ),
+                  Marker(
+                    point: pts.first,
+                    width: 26,
+                    height: 26,
+                    child: Container(
+                      decoration: BoxDecoration(
+                        color: Colors.white,
+                        shape: BoxShape.circle,
+                        border: Border.all(color: PeraColors.teal, width: 2.5),
+                        boxShadow: const [
+                          BoxShadow(color: Color(0x33000000), blurRadius: 4),
+                        ],
+                      ),
+                      child: const Icon(
+                        Icons.trip_origin,
+                        color: PeraColors.teal,
+                        size: 14,
+                      ),
+                    ),
+                  ),
+                  Marker(
+                    point: pts.last,
+                    width: 28,
+                    height: 28,
+                    child: Container(
+                      decoration: BoxDecoration(
+                        color: PeraColors.ink,
+                        shape: BoxShape.circle,
+                        border: Border.all(color: Colors.white, width: 2.0),
+                        boxShadow: const [
+                          BoxShadow(color: Color(0x33000000), blurRadius: 4),
+                        ],
+                      ),
+                      child: const Icon(
+                        Icons.flag_rounded,
+                        color: Colors.white,
+                        size: 14,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+              Align(
+                alignment: Alignment.bottomLeft,
+                child: Padding(
+                  padding: const EdgeInsets.only(left: 8, bottom: 6),
+                  child: DecoratedBox(
+                    decoration: BoxDecoration(
+                      color: Colors.white.withValues(alpha: 0.85),
+                      borderRadius: BorderRadius.circular(6),
+                    ),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 6,
+                        vertical: 2,
+                      ),
+                      child: Text(
+                        widget.useMapTiles
+                            ? '© Esri · ANI · INVÍAS · VíaClara'
+                            : 'Mapa sin conexión · VíaClara',
+                        style: const TextStyle(
+                          fontSize: 9.5,
+                          color: PeraColors.inkSoft,
                         ),
                       ),
                     ),
                   ),
-              Marker(
-                point: pts.first,
-                width: 24,
-                height: 24,
-                child: const CircleAvatar(
-                  backgroundColor: Colors.white,
-                  child: Icon(
-                    Icons.trip_origin,
-                    color: PeraColors.teal,
-                    size: 16,
-                  ),
-                ),
-              ),
-              Marker(
-                point: pts.last,
-                width: 26,
-                height: 26,
-                child: const CircleAvatar(
-                  backgroundColor: PeraColors.ink,
-                  child: Icon(Icons.flag, color: Colors.white, size: 15),
                 ),
               ),
             ],
           ),
-          Align(
-            alignment: Alignment.bottomRight,
-            child: ColoredBox(
-              color: const Color(0xdfffffff),
-              child: Text(
-                widget.activeOutcome.schematic
-                    ? ' Vista esquemática · Red PERA '
-                    : ' © OpenStreetMap · ANI · INVÍAS ',
-                style: const TextStyle(fontSize: 10),
+          // Floating map mode toggle + recenter controls
+          Positioned(
+            top: 10,
+            right: 10,
+            child: Material(
+              color: Colors.white.withValues(alpha: 0.94),
+              borderRadius: BorderRadius.circular(20),
+              elevation: 1.5,
+              child: InkWell(
+                onTap: widget.onToggleMapTiles,
+                borderRadius: BorderRadius.circular(20),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 10,
+                    vertical: 6,
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Icon(
+                        widget.useMapTiles
+                            ? Icons.layers_rounded
+                            : Icons.cloud_off_rounded,
+                        size: 14,
+                        color: PeraColors.ink,
+                      ),
+                      const SizedBox(width: 5),
+                      Text(
+                        widget.useMapTiles ? 'Mapa' : 'Offline',
+                        style: const TextStyle(
+                          fontSize: 11,
+                          fontWeight: FontWeight.w700,
+                          color: PeraColors.ink,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ),
+          Positioned(
+            bottom: 10,
+            right: 10,
+            child: Material(
+              color: Colors.white.withValues(alpha: 0.94),
+              shape: const CircleBorder(),
+              elevation: 1.5,
+              child: InkWell(
+                onTap: _fitCameraToRoute,
+                customBorder: const CircleBorder(),
+                child: const Padding(
+                  padding: EdgeInsets.all(8),
+                  child: Icon(
+                    Icons.center_focus_strong_rounded,
+                    size: 18,
+                    color: PeraColors.ink,
+                  ),
+                ),
               ),
             ),
           ),

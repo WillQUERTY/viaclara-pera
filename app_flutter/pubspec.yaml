@@ -1,5 +1,5 @@
 name: pera_rutas
-description: PERA · Programa Estadístico de Rutas de Automóviles (Colombia)
+description: VíaClara · Peajes, gasolina y rutas reales en Colombia (motor PERA)
 publish_to: none
 version: 1.0.0+1
 environment:
@@ -21,3 +21,4 @@ flutter:
   assets:
     - assets/vias.json
     - assets/colombia_network.json
+    - assets/viaclara_logo.png

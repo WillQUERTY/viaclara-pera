@@ -190,7 +190,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                         const SizedBox(width: 8),
                         Expanded(
                           child: Text(
-                            'Cat. ${trip.vehicleCategory} · $effLabel km/L · ${formatCop(trip.priceCentPerL)}/L',
+                            '${vehicleCategoryShort(trip.vehicleCategory)} (Cat. ${trip.vehicleCategory}) · $effLabel km/L · ${formatCop(trip.priceCentPerL)}/L',
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: const TextStyle(
@@ -223,18 +223,19 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
         ),
         const SizedBox(height: 8),
 
-        // 2. Quick preset corridors & forensic OSM pilot pill
+        // 2. Popular Colombia routes strip (technical pilot only appears when Technical Mode is ON)
         SizedBox(
           height: 36,
           child: ListView(
             scrollDirection: Axis.horizontal,
             children: [
-              _MiniActionPill(
-                icon: Icons.verified_outlined,
-                label: 'Piloto OSM',
-                accent: true,
-                onTap: _openPilotOsmModal,
-              ),
+              if (ws.technicalMode)
+                _MiniActionPill(
+                  icon: Icons.verified_outlined,
+                  label: 'Piloto OSM',
+                  accent: true,
+                  onTap: _openPilotOsmModal,
+                ),
               for (final p in _presets)
                 if (locations.any((c) => c.id == p.from) &&
                     locations.any((c) => c.id == p.to))
@@ -284,7 +285,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
             Stack(
               children: [
                 SizedBox(
-                  height: 270,
+                  height: 295,
                   child: ClipRRect(
                     borderRadius: BorderRadius.circular(18),
                     child: DecoratedBox(
@@ -296,6 +297,8 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                         backgroundRoads: _nationalRoads,
                         comparison: cmp,
                         activeOutcome: activeOutcome,
+                        useMapTiles: ws.useMapTiles,
+                        onToggleMapTiles: ctrl.toggleMapTiles,
                       ),
                     ),
                   ),
@@ -315,16 +318,22 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                     child: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        const Icon(
-                          Icons.memory_rounded,
+                        Icon(
+                          ws.technicalMode
+                              ? Icons.memory_rounded
+                              : Icons.route_rounded,
                           size: 13,
-                          color: Color(0xff5eead4),
+                          color: const Color(0xff5eead4),
                         ),
                         const SizedBox(width: 5),
                         Text(
-                          cmp.distinctRouteCount > 1
-                              ? '${cmp.distinctRouteCount} rutas halladas · C++ (${activeOutcome.settledStates} est.)'
-                              : 'C++ · ${activeOutcome.settledStates} estados',
+                          ws.technicalMode
+                              ? (cmp.distinctRouteCount > 1
+                                    ? '${cmp.distinctRouteCount} rutas · C++ (${activeOutcome.settledStates} est.)'
+                                    : 'C++ · ${activeOutcome.settledStates} estados')
+                              : (cmp.distinctRouteCount > 1
+                                    ? '${cmp.distinctRouteCount} opciones de ruta'
+                                    : 'Ruta óptima'),
                           style: const TextStyle(
                             color: Colors.white,
                             fontSize: 11,
@@ -337,8 +346,8 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                 ),
                 if (ws.loading)
                   const Positioned(
-                    top: 10,
-                    right: 10,
+                    bottom: 10,
+                    left: 10,
                     child: CircleAvatar(
                       radius: 14,
                       backgroundColor: Colors.white,
@@ -374,7 +383,9 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Text(
-                  'Resultado guardado · Rev. ${cmp.revisionNumber} · ${cmp.calculatedAt.substring(0, 16).replaceAll('T', ' ')} UTC',
+                  ws.technicalMode
+                      ? 'Resultado guardado · Rev. ${cmp.revisionNumber} · ${cmp.calculatedAt.substring(0, 16).replaceAll('T', ' ')} UTC'
+                      : 'Viaje reciente · ${cmp.origin.name} → ${cmp.destination.name}',
                   style: const TextStyle(
                     fontSize: 11,
                     fontWeight: FontWeight.w700,
@@ -382,7 +393,12 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                   ),
                 ),
               ),
-            RouteKpiHeroCard(comparison: cmp, outcome: activeOutcome),
+            RouteKpiHeroCard(
+              comparison: cmp,
+              outcome: activeOutcome,
+              onSimulateDetour: () =>
+                  ref.read(tabIndexProvider.notifier).setTab(1),
+            ),
             const SizedBox(height: 12),
             RouteTimelineCard(outcome: activeOutcome),
           ],
@@ -396,7 +412,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
         if (ws.savedHistory.length > 1) ...[
           const SizedBox(height: 14),
           const Text(
-            'Consultas guardadas',
+            'Viajes recientes',
             style: TextStyle(
               fontWeight: FontWeight.w700,
               fontSize: 13,
@@ -414,7 +430,9 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                     padding: const EdgeInsets.only(right: 8),
                     child: ActionChip(
                       label: Text(
-                        '${item.origin.name} → ${item.destination.name} (r${item.revisionNumber})',
+                        ws.technicalMode
+                            ? '${item.origin.name} → ${item.destination.name} (r${item.revisionNumber})'
+                            : '${item.origin.name} → ${item.destination.name}',
                         style: const TextStyle(fontSize: 11),
                       ),
                       onPressed: () => ctrl.openSavedComparison(item),
@@ -481,7 +499,7 @@ class _EmptySessionCard extends StatelessWidget {
               ),
               const SizedBox(height: 6),
               const Text(
-                'No se precargó ningún dataset automáticamente. Carga la red completa de Colombia o crea tus propias rutas en Gestión.',
+                'No se precargó ningún mapa automáticamente. Carga la red vial de Colombia o configura tus destinos en Ajustes.',
                 textAlign: TextAlign.center,
                 style: TextStyle(color: PeraColors.inkSoft, fontSize: 13),
               ),
@@ -489,7 +507,7 @@ class _EmptySessionCard extends StatelessWidget {
               FilledButton.icon(
                 onPressed: onLoadColombia,
                 icon: const Icon(Icons.public),
-                label: const Text('Cargar red Colombia (32 capitales)'),
+                label: const Text('Cargar red de Colombia'),
               ),
             ],
           ),

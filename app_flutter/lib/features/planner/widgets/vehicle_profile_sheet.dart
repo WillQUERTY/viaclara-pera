@@ -70,7 +70,7 @@ class _VehicleProfileSheetState extends State<VehicleProfileSheet> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               const Text(
-                'Perfil del vehículo y combustible',
+                'Tu vehículo y combustible',
                 style: TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.w800,
@@ -79,7 +79,7 @@ class _VehicleProfileSheetState extends State<VehicleProfileSheet> {
               ),
               const SizedBox(height: 4),
               const Text(
-                'C++ calcula combustible por arista con redondeo entero exacto al centavo.',
+                'Personaliza consumo y categoría para calcular tu costo real de gasolina y peajes.',
                 style: TextStyle(fontSize: 12, color: PeraColors.inkSoft),
               ),
               const SizedBox(height: 14),
@@ -122,7 +122,7 @@ class _VehicleProfileSheetState extends State<VehicleProfileSheet> {
               ),
               const SizedBox(height: 12),
               const Text(
-                'Categoría tarifaria de peaje',
+                'Tipo de vehículo (categoría de peaje)',
                 style: TextStyle(
                   fontSize: 12,
                   fontWeight: FontWeight.w700,
@@ -133,14 +133,23 @@ class _VehicleProfileSheetState extends State<VehicleProfileSheet> {
               SegmentedButton<String>(
                 showSelectedIcon: false,
                 segments: const [
-                  ButtonSegment(value: 'I', label: Text('I')),
-                  ButtonSegment(value: 'II', label: Text('II')),
-                  ButtonSegment(value: 'III', label: Text('III')),
-                  ButtonSegment(value: 'IV', label: Text('IV')),
-                  ButtonSegment(value: 'V', label: Text('V')),
+                  ButtonSegment(value: 'I', label: Text('Auto')),
+                  ButtonSegment(value: 'II', label: Text('2E')),
+                  ButtonSegment(value: 'III', label: Text('3–4E')),
+                  ButtonSegment(value: 'IV', label: Text('5E')),
+                  ButtonSegment(value: 'V', label: Text('6+E')),
                 ],
                 selected: {_category},
                 onSelectionChanged: (s) => setState(() => _category = s.first),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                vehicleCategoryFull(_category),
+                style: const TextStyle(
+                  fontSize: 11.5,
+                  color: PeraColors.teal,
+                  fontWeight: FontWeight.w600,
+                ),
               ),
               const SizedBox(height: 16),
               FilledButton.icon(
