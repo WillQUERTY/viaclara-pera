@@ -1,0 +1,28 @@
+{
+  "institucion": "Universidad Popular del Cesar",
+  "facultad": "Facultad de Ingenierías y Tecnológicas",
+  "programa": "Ingeniería de Sistemas",
+  "asignatura": "Estructura de Datos",
+  "evaluacion": "Parcial 3",
+  "periodo": "2026-2",
+  "docente_correo": "adithperez@unicesar.edu.co",
+  "grupo": null,
+  "iniciales_archivos": "DN-WP-EO",
+  "integrantes": [
+    {
+      "nombre": "Donaldo Noriega",
+      "iniciales": "DN",
+      "identificacion": null
+    },
+    {
+      "nombre": "William Peñaranda",
+      "iniciales": "WP",
+      "identificacion": null
+    },
+    {
+      "nombre": "Edinson Olivero",
+      "iniciales": "EO",
+      "identificacion": null
+    }
+  ]
+}
