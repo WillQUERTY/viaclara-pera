@@ -1,0 +1,12 @@
+INSTITUCIÓN : Universidad Popular del Cesar
+FACULTAD    : Facultad de Ingenierías y Tecnológicas
+PROGRAMA    : Ingeniería de Sistemas
+ASIGNATURA  : Estructura de Datos — Parcial 3 (2026-2)
+GRUPO       : [COMPLETAR NÚMERO DE GRUPO]
+ASUNTO MAIL : Estructura de datos Parcial 3 Grupo # 2026-2
+DESTINO     : adithperez@unicesar.edu.co
+
+INTEGRANTES:
+  1. Donaldo Noriega (DN) — ID: [COMPLETAR DOCUMENTO / CÓDIGO]
+  2. William Peñaranda (WP) — ID: [COMPLETAR DOCUMENTO / CÓDIGO]
+  3. Edinson Olivero (EO) — ID: [COMPLETAR DOCUMENTO / CÓDIGO]

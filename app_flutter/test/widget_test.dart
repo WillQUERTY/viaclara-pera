@@ -1,77 +1,406 @@
-import 'package:flutter/material.dart';
+import 'dart:ui';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:pera_rutas/data/pera_api.dart';
 import 'package:pera_rutas/main.dart';
+import 'package:pera_rutas/models/pera_models.dart';
+import 'package:pera_rutas/state/pera_state.dart';
+
+class FakePeraApi implements PeraApi {
+  bool emptyMode;
+  FakePeraApi({this.emptyMode = false});
+
+  final _nodes = const [
+    CityNode(
+      id: 'valledupar',
+      name: 'Valledupar',
+      department: 'Cesar',
+      divipolaCode: '20001',
+      kind: 'city',
+      lon: -73.2594,
+      lat: 10.4605,
+      isCapital: true,
+      active: true,
+      roadConnected: true,
+    ),
+    CityNode(
+      id: 'barranquilla',
+      name: 'Barranquilla',
+      department: 'Atlántico',
+      divipolaCode: '08001',
+      kind: 'city',
+      lon: -74.8155,
+      lat: 10.9780,
+      isCapital: true,
+      active: true,
+      roadConnected: true,
+    ),
+    CityNode(
+      id: 'leticia',
+      name: 'Leticia',
+      department: 'Amazonas',
+      divipolaCode: '91001',
+      kind: 'city',
+      lon: -69.9417,
+      lat: -4.1989,
+      isCapital: true,
+      active: true,
+      roadConnected: false,
+    ),
+  ];
+
+  @override
+  Future<HealthInfo> getHealth() async => HealthInfo(
+    status: 'ok',
+    engineVersion: 'pera-engine/2',
+    sessionMode: emptyMode ? 'empty' : 'national_default',
+    datasetId: emptyMode ? 'pera_empty_session' : 'pera_colombia_capitales_v1',
+    revisionNumber: 1,
+    revisionId: 'rev-1',
+    synchronized: true,
+    activeNodes: emptyMode ? 0 : _nodes.length,
+    activeCapitals: emptyMode ? 0 : _nodes.length,
+    roadConnectedCapitals: emptyMode ? 0 : 2,
+    activeEdges: emptyMode ? 0 : 2,
+    uniqueTollStations: emptyMode ? 0 : 2,
+  );
+
+  @override
+  Future<List<CityNode>> getNodes({bool onlyCapitals = false}) async =>
+      emptyMode ? const [] : _nodes;
+
+  @override
+  Future<List<RoadEdge>> getEdges() async => emptyMode
+      ? const []
+      : const [
+          RoadEdge(
+            id: 'val_baq',
+            from: 'valledupar',
+            to: 'barranquilla',
+            name: 'Ruta 80 – Troncal',
+            corridorCode: '8003',
+            source: 'ANI/INVÍAS',
+            distanceM: 305672,
+            durationS: 15120,
+            tollCoverage: 'verified',
+            unsupportedCostRule: false,
+            active: true,
+            tolls: [],
+          ),
+        ];
+
+  @override
+  Future<List<TollItem>> getTolls() async => const [];
+
+  @override
+  Future<RouteComparison> compareRoutes({
+    required String origin,
+    required String destination,
+    required int efficiencyMPerL,
+    required int priceCentPerL,
+    required String vehicleCategory,
+    bool includeTrace = true,
+  }) async {
+    return RouteComparison.fromJson({
+      'dataset_id': 'pera_colombia_capitales_v1',
+      'revision_number': 1,
+      'revision_id': 'rev-1',
+      'engine_version': 'pera-engine/2',
+      'calculated_at': '2026-11-27T21:00:00Z',
+      'origin': {
+        'id': 'valledupar',
+        'name': 'Valledupar',
+        'department': 'Cesar',
+        'divipola_code': '20001',
+        'lon': -73.2594,
+        'lat': 10.4605,
+        'is_capital': true,
+        'active': true,
+        'road_connected': true,
+      },
+      'destination': {
+        'id': 'barranquilla',
+        'name': 'Barranquilla',
+        'department': 'Atlántico',
+        'divipola_code': '08001',
+        'lon': -74.8155,
+        'lat': 10.9780,
+        'is_capital': true,
+        'active': true,
+        'road_connected': true,
+      },
+      'profile': {
+        'efficiency_m_per_l': efficiencyMPerL,
+        'price_cent_per_l': priceCentPerL,
+        'vehicle_category': vehicleCategory,
+      },
+      'distinct_route_count': 2,
+      'results': [
+        {
+          'criterion': 'total_cost',
+          'status': 'ok',
+          'message': 'OK',
+          'node_ids': ['valledupar', 'barranquilla'],
+          'node_names': ['Valledupar', 'Barranquilla'],
+          'edge_ids': ['val_baq'],
+          'edges': [
+            {
+              'id': 'val_baq',
+              'from': 'valledupar',
+              'from_name': 'Valledupar',
+              'to': 'barranquilla',
+              'to_name': 'Barranquilla',
+              'name': 'Ruta 80 – Troncal',
+              'corridor_code': '8003',
+              'distance_m': 305672,
+              'duration_s': 15120,
+              'source': 'ANI/INVÍAS',
+              'toll_coverage': 'verified',
+            },
+          ],
+          'charged_tolls': [
+            {
+              'passage_id': 'p1',
+              'station_id': 'ani:100',
+              'name': 'Valencia',
+              'edge_id': 'val_baq',
+              'amount_cop_cent': 1250000,
+              'department': 'Cesar',
+              'source': 'ANI',
+              'lon': -73.43,
+              'lat': 10.25,
+            },
+          ],
+          'distance_m': 305672,
+          'duration_s': 15120,
+          'fuel_liters': 24.45,
+          'fuel_cost_cent': 9781504,
+          'toll_cost_cent': 6440000,
+          'total_cost_cent': 16221504,
+          'settled_states': 8,
+          'coordinates': [
+            [-73.2594, 10.4605],
+            [-74.8155, 10.9780],
+          ],
+          'schematic': false,
+          'warnings': [],
+          'trace_truncated': false,
+          'trace': [
+            {
+              'step': 1,
+              'kind': 'pop',
+              'node_id': 'valledupar',
+              'node_name': 'Valledupar',
+              'edge_id': '',
+              'accumulated_weight': 0,
+            },
+            {
+              'step': 2,
+              'kind': 'goal',
+              'node_id': 'barranquilla',
+              'node_name': 'Barranquilla',
+              'edge_id': 'val_baq',
+              'accumulated_weight': 16221504,
+            },
+          ],
+        },
+      ],
+    });
+  }
+
+  @override
+  Future<DashboardStats> getStatistics({String category = 'I'}) async =>
+      DashboardStats.fromJson({
+        'dataset_id': 'pera_colombia_capitales_v1',
+        'revision_number': 1,
+        'revision_id': 'rev-1',
+        'generated_at': '2026-11-27T21:00:00Z',
+        'vehicle_category': category,
+        'network_summary': {
+          'active_capitals': emptyMode ? 0 : 32,
+          'road_connected_capitals': emptyMode ? 0 : 27,
+          'unconnected_capitals': emptyMode ? 0 : 5,
+          'unique_corridors': emptyMode ? 0 : 56,
+          'active_edges': emptyMode ? 0 : 112,
+          'unique_toll_stations': emptyMode ? 0 : 103,
+          'weakly_connected_components': emptyMode ? 0 : 6,
+        },
+        'distance_stats': {
+          'population': 'Corredores activos',
+          'unit': 'km',
+          'count': 2,
+          'excluded_null': 0,
+          'min': 111.9,
+          'max': 305.7,
+          'mean': 208.8,
+          'median': 208.8,
+          'histogram': [
+            {'label': '100-200', 'count': 1},
+            {'label': '200-350', 'count': 1},
+          ],
+        },
+        'toll_stats': {
+          'population': 'Peajes Cat I',
+          'unit': 'COP',
+          'count': 2,
+          'excluded_null': 0,
+          'min': 12500.0,
+          'max': 13300.0,
+          'mean': 12900.0,
+          'median': 12900.0,
+          'histogram': [
+            {'label': '12000-14000', 'count': 2},
+          ],
+        },
+        'bars_tolls_by_department': {
+          'population': 'Peajes por depto',
+          'items': [
+            {'label': 'Cesar', 'count': 4},
+            {'label': 'Atlántico', 'count': 3},
+          ],
+        },
+        'bars_costliest_corridors': {
+          'population': 'Corredores más costosos',
+          'items': [
+            {
+              'label': 'Valledupar–Barranquilla',
+              'corridor': 'Ruta 80',
+              'toll_cop': 64400.0,
+              'distance_km': 305.7,
+              'tolls_count': 6,
+            },
+          ],
+        },
+        'query_stats': {'total_queries': 3, 'recent': []},
+      });
+
+  @override
+  Future<HealthInfo> initializeSession({
+    required String mode,
+    int? expectedRevision,
+    bool confirmReset = true,
+    Map<String, dynamic>? payload,
+  }) async {
+    emptyMode = mode == 'empty';
+    return getHealth();
+  }
+
+  @override
+  Future<void> createNode(Map<String, dynamic> body) async {}
+  @override
+  Future<void> updateNode(String id, Map<String, dynamic> body) async {}
+  @override
+  Future<void> deleteNode(String id, {int? expectedRevision}) async {}
+  @override
+  Future<void> createEdge(Map<String, dynamic> body) async {}
+  @override
+  Future<void> updateEdge(String id, Map<String, dynamic> body) async {}
+  @override
+  Future<void> deleteEdge(String id, {int? expectedRevision}) async {}
+  @override
+  Future<void> upsertToll(String edgeId, Map<String, dynamic> body) async {}
+  @override
+  Future<void> deleteToll(String passageId, {int? expectedRevision}) async {}
+  @override
+  Future<Map<String, dynamic>> exportDataset() async => {'schema_version': '1.0'};
+  @override
+  Future<ImportPreviewResult> previewImport(Map<String, dynamic> payload) async =>
+      const ImportPreviewResult(
+        candidateId: 'c1',
+        baseRevision: 1,
+        contentSha256: 'abc',
+        valid: true,
+        errors: [],
+        nodesCount: 2,
+        edgesCount: 1,
+        tollsCount: 0,
+      );
+  @override
+  Future<HealthInfo> commitImport(
+    String candidateId, {
+    int? expectedRevision,
+    String? idempotencyKey,
+  }) => getHealth();
+
+  @override
+  Future<PilotCordialidadResult> getPilotCordialidad(
+    String direction, {
+    int? efficiencyMPerL,
+    int? priceCentPerL,
+  }) async => PilotCordialidadResult.fromJson({
+    'direction': direction,
+    'revision': 'exp-1',
+    'review_date': '2026-11-27',
+    'distance_m': 111942,
+    'toll_total_cent': 2590000,
+    'metrics': {
+      'duration_s': 4836,
+      'model_kmh': 83.3,
+      'fuel_cent': 3582144,
+      'total_cent': 6172144,
+      'litres': 8.96,
+    },
+    'coordinates': [
+      [-75.44, 10.40],
+      [-74.83, 10.94],
+    ],
+    'tolls': [],
+  });
+}
 
 void main() {
-  testWidgets('Cambiar sentido carga el nuevo recorrido y recupera un fallo', (
+  testWidgets('Navega por Rutas, Grafo, Dashboard y Gestión con datos reales simulados', (
     tester,
   ) async {
-    var fail = true;
-    Future<Journey> load(
-      String origin,
-      String destination,
-      int? efficiency,
-      int? price,
-    ) async {
-      final d = origin == 'cartagena' ? 'ida' : 'vuelta';
-      if (efficiency != null) {
-        expect(efficiency, 12500);
-        expect(price, 400000);
-      }
-      if (d == 'vuelta' && fail) {
-        fail = false;
-        throw StateError('sin conexión');
-      }
-      return Journey({
-        'origin': d == 'ida' ? 'cartagena' : 'barranquilla',
-        'destination': d == 'ida' ? 'barranquilla' : 'cartagena',
-        'review_date': '2026-11-27',
-        'category': 'I',
-        'metrics': {
-          'duration_s': 4800,
-          'model_kmh': 83.33,
-          if (efficiency != null) ...{
-            'fuel_cent': 3582144,
-            'total_cent': 6172144,
-            'litres': 8.95536,
-          },
-        },
+    tester.view.physicalSize = const Size(1080, 2400);
+    tester.view.devicePixelRatio = 2.5;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
 
-        'distance_m': d == 'ida' ? 111942 : 112116,
-        'toll_total_cent': 2590000,
-        'coordinates': [
-          [-75.4, 10.4],
-          [-74.8, 10.9],
-        ],
-        'tolls': [],
-      });
-    }
+    final fake = FakePeraApi();
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [apiOverrideProvider.overrideWithValue(fake)],
+        child: const PeraApp(),
+      ),
+    );
+    await tester.pumpAndSettle();
 
-    await tester.pumpWidget(PeraApp(load: load));
+    expect(find.text('Planificador de rutas'), findsOneWidget);
+    expect(find.textContaining('162.215,04'), findsWidgets);
+
+    // Switch to Graph & Dijkstra tab
+    await tester.tap(find.text('Grafo'));
     await tester.pumpAndSettle();
-    expect(
-      find.textContaining('Cartagena → Área de Barranquilla'),
-      findsOneWidget,
+    expect(find.text('Grafo y traza Dijkstra (C++)'), findsOneWidget);
+    expect(find.textContaining('Paso 2 de 2'), findsOneWidget);
+
+    // Switch to Dashboard tab
+    await tester.tap(find.text('Dashboard'));
+    await tester.pumpAndSettle();
+    expect(find.text('Dashboard estadístico'), findsOneWidget);
+    expect(find.text('27 / 32'), findsOneWidget);
+
+    // Switch to Management tab
+    await tester.tap(find.text('Gestión'));
+    await tester.pumpAndSettle();
+    expect(find.text('Gestión y persistencia'), findsOneWidget);
+    expect(find.text('Iniciar vacío'), findsOneWidget);
+  });
+
+  testWidgets('Sesión vacía muestra estado sin carga automática (T18)', (
+    tester,
+  ) async {
+    final fake = FakePeraApi(emptyMode: true);
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [apiOverrideProvider.overrideWithValue(fake)],
+        child: const PeraApp(),
+      ),
     );
-    await tester.tap(find.text('Calcular gasto'));
     await tester.pumpAndSettle();
-    expect(find.textContaining('hasta 3 decimales'), findsOneWidget);
-    await tester.enterText(find.byType(TextFormField).first, '12,5');
-    await tester.enterText(find.byType(TextFormField).last, '4000');
-    await tester.tap(find.text('Calcular gasto'));
-    await tester.pumpAndSettle();
-    expect(find.textContaining('61.721,44'), findsOneWidget);
-    await tester.tap(find.byType(DropdownButton<String>).first);
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('Área de Barranquilla').last);
-    await tester.pumpAndSettle();
-    expect(find.text('Reintentar'), findsOneWidget);
-    expect(find.text('111,94 km'), findsNothing);
-    await tester.tap(find.widgetWithText(TextButton, 'Reintentar'));
-    await tester.pumpAndSettle();
-    expect(
-      find.textContaining('Área de Barranquilla → Cartagena'),
-      findsOneWidget,
-    );
+
+    expect(find.textContaining('Sesión iniciada vacía'), findsOneWidget);
+    expect(find.text('Cargar red Colombia (32 capitales)'), findsOneWidget);
   });
 }

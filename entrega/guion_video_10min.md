@@ -1,0 +1,13 @@
+# Guion de Video de Sustentación (10 minutos) — PERA
+
+**Requisitos del enunciado:** duración ~10 minutos, identidad institucional **Universidad Popular del Cesar (UPC)** visible, **los 3 integrantes (Donaldo Noriega, William Peñaranda, Edinson Olivero) visibles en cámara durante todo el video**, carga en YouTube accesible para el docente (`adithperez@unicesar.edu.co`).
+
+| Minuto | Responsable | Qué se muestra en pantalla | Puntos clave a explicar |
+|---|---|---|---|
+| **0:00 – 1:15** | Donaldo Noriega | Portada institucional UPC + arquitectura general (`Flutter ↔ FastAPI ↔ C++20 ↔ SQLite`) | Presentación del equipo, objetivo de PERA, por qué Flutter es la interfaz principal, cómo Python gestiona datos/estadísticas y C++ ejecuta los grafos. |
+| **1:15 – 3:00** | Donaldo Noriega | Código `Parcial_3_DN-WP-EO.cpp` (`MinHeap`, `NetworkGraph`, `fuel_cost.h`) + ejecución en terminal | Mostrar la lista de adyacencia y el `MinHeap` manual; arrancar `pera_cli` en **modo vacío** y luego cargar `pera_colombia_capitales_v1.json`; enseñar el **resumen descriptivo en C++** y la ruta *Valledupar → Barranquilla*. |
+| **3:00 – 4:45** | William Peñaranda | App Android (pestaña **Rutas**) + **Piloto OSM La Cordialidad** | Probar *Valledupar → Barranquilla* mostrando que *Menos peajes* elige otra ruta real (vía Riohacha–Santa Marta, $56.200) frente a *Costo total* (vía Bosconia, $162.215,04); probar *Bogotá → Leticia* (`Sin ruta terrestre`) y abrir el modal **Piloto OSM** (9.358 nodos, 458 giros prohibidos, Bayunca + Galapa auditados). |
+| **4:45 – 6:30** | William Peñaranda | App Android (pestaña **Grafo**) | Reproducir la **traza paso a paso real de Dijkstra** generada en C++; luego pulsar **Cerrar tramo** sobre un corredor activo y mostrar el recálculo instantáneo en una nueva revisión. |
+| **6:30 – 8:00** | Edinson Olivero | App Android (pestaña **Dashboard**) + `Parcial_3_DN-WP-EO.py` | Explicar que las estadísticas descriptivas (histogramas de distancias y tarifas, barras por departamento y corredores más costosos, conteos de nulos excluidos) se calculan en Python y se visualizan en el dashboard único de Flutter con `fl_chart`. Cambiar categoría `I → III`. |
+| **8:00 – 9:20** | Edinson Olivero | App Android (pestaña **Gestión**) | Demostrar CRUD completo (editar tarifa de un peaje, intentar borrar una capital referenciada mostrando protección de integridad `409`, crear/desactivar tramo), **Exportar JSON**, **Iniciar vacío** y **reimportar con vista previa**. |
+| **9:20 – 10:00** | Todos | Documento Word UML + resumen de pruebas (`CTest`, `66+` Python, `Flutter`) | Mostrar los diagramas UML (Casos de Uso, Secuencia, Estado), operación 100 % offline sin internet público y cierre institucional UPC. |

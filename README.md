@@ -1,10 +1,33 @@
-# PERA Aplicación móvil de rutas en Colombia
+# PERA · Programa Estadístico de Rutas de Automóviles (Colombia)
 
-PERA es el nombre de trabajo del Programa Estadístico de Rutas de Automóviles. La aplicación Flutter será la interfaz principal. Python coordinará los datos y servicios; C++ implementará el grafo y los algoritmos de rutas.
+**Integrantes (Universidad Popular del Cesar · Estructura de Datos · Parcial 3 · 2026-2):** Donaldo Noriega, William Peñaranda y Edinson Olivero.
 
-Este proyecto vive en `C:\repos\pera_mobile`, separado de `C:\repos\otros_proyectos`. No depende de archivos, binarios, bases de datos ni servicios del proyecto anterior. La experiencia de integración se reutiliza como referencia de diseño.
+PERA modela la red vial terrestre entre las **32 capitales departamentales de Colombia** (27 conectadas por carretera con 56 corredores bidireccionales / 112 aristas dirigidas y 103 estaciones reales de peaje ANI e INVÍAS + 5 capitales sin vía terrestre continua con respuesta explícita `no_route`), conservando además el **piloto forense OSM de La Cordialidad** (`9.358` nodos, `16.533` aristas y `458` restricciones de giro).
 
-El piloto Android permite elegir ida o vuelta por La Cordialidad, ver el trazado y consultar distancia y peajes. Flutter consulta el servicio local Python, que utiliza SQLite y el motor C++ para los dos recorridos auditados. [Ejecutar la app en Android](docs/12_flutter_android.md).
+## Arquitectura y ejecución rápida
+
+- **Motor C++20 (`core_cpp/`):** multigrafo dirigido con listas de adyacencia explícitas, `MinHeap` binario manual ([min_heap.h](core_cpp/min_heap.h)), Dijkstra multi-criterio (`distance`, `time`, `fuel`, `tolls`, `total_cost`), traza paso a paso, aritmética monetaria entera exacta ([fuel_cost.h](core_cpp/fuel_cost.h)) y consola independiente ([pera_cli.cpp](core_cpp/pera_cli.cpp)).
+- **Backend Python + SQLite (`backend/app/`, `storage/workspace.py`):** API FastAPI (`/api/v1/*`), 7 migraciones SQLite `STRICT`, CRUD completo con control de revisión optimista (`409`), import/export JSON canónico, modo sesión vacía vs. cargada y motor de estadísticas descriptivas.
+- **App móvil Flutter (`app_flutter/`):** interfaz principal con **4 pestañas**: Planificador y mapa offline (`flutter_map`), Visualizador del grafo y reproductor Dijkstra con simulador de cierre vial, **Dashboard estadístico único** (`fl_chart`) y Gestión CRUD.
+- **Paquete de entrega académica (`entrega/`):** generado reproduciblemente con `python -m scripts.build_entrega` (`Parcial_3_DN-WP-EO.cpp`, `Parcial_3_DN-WP-EO.py`, `pera_colombia_capitales_v1.json`, `Especificacion_Tecnica_PERA_DN-WP-EO.docx` con diagramas UML, `identificacion_estudiantes.txt` y `guion_video_10min.md`).
+
+```powershell
+# 1. Compilar motor C++20, binding pybind11 y consola pera_cli
+cmake --build .local/routing_build --config Release
+ctest --test-dir .local/routing_build -C Release --output-on-failure
+
+# 2. Iniciar backend FastAPI (consumido por Flutter)
+python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8765
+
+# 3. Conectar Android (emulador o teléfono USB) y lanzar Flutter
+& "$env:LOCALAPPDATA/Android/sdk/platform-tools/adb.exe" reverse tcp:8765 tcp:8765
+Set-Location app_flutter; flutter run
+
+# 4. Consola C++ independiente (sin Python ni Flutter)
+.\.local\routing_build\Release\pera_cli.exe --load data/releases/pera_colombia_capitales_v1.json --summary
+```
+
+Este proyecto vive en `C:\repos\pera_mobile`, separado de `C:\repos\otros_proyectos`. No depende de archivos, binarios, bases de datos ni servicios del proyecto anterior.
 
 ## Documentación
 
