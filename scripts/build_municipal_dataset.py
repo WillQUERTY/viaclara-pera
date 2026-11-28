@@ -651,7 +651,7 @@ def main() -> None:
             if len(seg_coords) < 2:
                 nu, nv = by_slug[u_id], by_slug[v_id]
                 seg_coords = [[nu["lon"], nu["lat"]], [nv["lon"], nv["lat"]]]
-            simple_fwd = simplify_coords(seg_coords, tolerance=0.0032)
+            simple_fwd = simplify_coords(seg_coords, tolerance=0.00006)
             simple_rev = list(reversed(simple_fwd))
 
             seg_eid_base = f"{cid}_s{seg_idx + 1}" if seg_count > 1 else cid
@@ -737,7 +737,7 @@ def main() -> None:
     }
     RELEASES_DIR.mkdir(parents=True, exist_ok=True)
     OUTPUT_MUNICIPAL_DATASET.write_text(
-        json.dumps(dataset, indent=2, ensure_ascii=False), encoding="utf-8"
+        json.dumps(dataset, separators=(",", ":"), ensure_ascii=False), encoding="utf-8"
     )
 
     MUNICIPAL_RAW_DIR.mkdir(parents=True, exist_ok=True)
@@ -755,7 +755,11 @@ def main() -> None:
     )
 
     # Update compact Flutter offline road network outline with all forward corridors
-    bg_lines = [e["geometry"] for e in edges if e["id"].endswith("_fwd") and e.get("geometry")]
+    bg_lines = [
+        simplify_coords(e["geometry"], tolerance=0.0025)
+        for e in edges
+        if e["id"].endswith("_fwd") and e.get("geometry")
+    ]
     FLUTTER_OUTLINE.write_text(json.dumps(bg_lines, separators=(",", ":")), encoding="utf-8")
 
     cap_cnt = sum(1 for n in final_nodes if n["is_capital"])

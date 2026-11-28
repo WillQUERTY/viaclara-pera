@@ -634,7 +634,7 @@ def render_classes_and_deployment() -> Path:
 
     # Docker container viaclara-api
     _box(ax, 5.02, 0.72, 5.45, 2.34, "", fc=TEAL_SOFT, ec=TEAL, lw=1.5, ls="--", rounding=0.08)
-    ax.text(7.74, 2.88, "Docker: viaclara-api (Python 3.12 · uid 1000 · ~44 MB RAM)", ha="center", va="center", fontsize=8.1, fontweight="bold", color=TEAL, zorder=4)
+    ax.text(7.74, 2.88, "Docker: viaclara-api (Python 3.12 · uid 1000 · ~100 MB RAM)", ha="center", va="center", fontsize=8.1, fontweight="bold", color=TEAL, zorder=4)
 
     _box(ax, 5.18, 1.86, 2.32, 0.80, "Uvicorn (1 worker)\nFastAPI modular\n(4 routers + Pydantic)", fc=CARD, ec=INK, tc=INK, fs=7.6, bold=True)
     _box(ax, 7.98, 1.86, 2.32, 0.80, "pybind11 (.so Linux)\npera_routing + pera_trip\n(C++20 · GIL libre)", fc=INK, ec=INK, tc="white", fs=7.6, bold=True)

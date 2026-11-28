@@ -527,7 +527,7 @@ def build_word_specification(team: dict | None = None) -> Path:
             ("v0.1 – v0.9", "Piloto Forense Caribe", "Auditoría de fuentes DANE/ANI/INVÍAS/CREG, base SQLite (migraciones 001–006) y grafo dirigido OSM de La Cordialidad (9.358 nodos, 16.533 aristas, 458 restricciones de giro)."),
             ("v1.0", "v1.0-parcial3-estable (main)", "Motor multi-criterio C++20 con MinHeap manual, red de 32 capitales (112 aristas, 103 peajes), CRUD FastAPI, migración 007 y corrección definitiva de ciclo de vida en modales Flutter."),
             ("v1.5", "feat/red-municipal-colombia", "Expansión nacional a 331 localidades (32 capitales + 299 municipios, 25/25 Cesar), 870 aristas OSRM, 135 peajes oficiales y refactorización a Flutter Feature-First + FastAPI/storage modular."),
-            ("v2.0 (Actual)", "Producción VíaClara + Docker VPS", "Rediseño comercial VíaClara con identidad propia, mapa Esri en vivo + Offline, Modo Técnico PERA, contenedor Docker en 155.133.22.12:8765 (~44 MB RAM) y APK Release standalone."),
+            ("v2.0 (Actual)", "Producción VíaClara + Docker VPS", "Rediseño comercial VíaClara con identidad propia, mapa Esri en vivo + Offline, trazados OSRM de calle (~6,5 m; 146.962 vértices), Modo Técnico PERA, Docker VPS en 155.133.22.12:8765 (~100 MB RAM) y APK Release."),
         ],
         [1.05, 1.75, 3.70],
         font_size=8.8,
@@ -591,7 +591,7 @@ def build_word_specification(team: dict | None = None) -> Path:
             ("RNF-03", "Consistencia Atómica", "Paridad verificable por SHA-256 entre el snapshot inmutable en RAM y SQLite WAL. Ningún error estructural puede persistirse en disco porque C++20 valida el grafo antes del BEGIN IMMEDIATE."),
             ("RNF-04", "Resiliencia Offline/Online", "Si falla la descarga de teselas Esri o el usuario activa 'Offline', el mapa vectorial local garantiza continuidad visual de la ruta y los peajes."),
             ("RNF-05", "Estabilidad Móvil", "Cero fugas de controladores ni errores _dependents.isEmpty: todos los modales y diálogos encapsulan sus TextEditingController en widgets Stateful dedicados; 0 excepciones en 6 min de uso real en Xiaomi Vulkan."),
-            ("RNF-06", "Aislamiento y Eficiencia", "Contenedor Docker no-root (uid 1000) limitado a 512 MB (consumo real ~44 MB RAM, < 1 % CPU), aislado en su propio puerto dedicado (:8765) dentro del servidor VPS."),
+            ("RNF-06", "Aislamiento y Eficiencia", "Contenedor Docker no-root (uid 1000) limitado a 512 MB (consumo real ~100 MB RAM con 146.962 vértices en memoria, < 1 % CPU), aislado en su propio puerto dedicado (:8765) dentro del servidor VPS."),
             ("RNF-07", "Seguridad de Red Android", "network_security_config.xml restringe tráfico HTTP plano exclusivamente a 155.133.22.12, 127.0.0.1 y 10.0.2.2, manteniendo HTTPS obligatorio para todo otro destino (incluyendo teselas Esri)."),
             ("RNF-08", "Trazabilidad y Honestidad", "El motor distingue explícitamente ok, partial, no_route, insufficient_data y unsupported_cost_rule; jamás sustituye tarifas faltantes por $0 ni inventa vías terrestres inexistentes."),
         ],
@@ -722,9 +722,9 @@ fuel_cost_cent = (distance_m * price_cent_per_l + efficiency_m_per_l / 2) / effi
         doc,
         ["Sección JSON", "Campos Principales", "Restricciones e Integridad"],
         [
-            ("Raíz", "schema_version ('1.0'), dataset_id, revision_id, created_at, attribution, nodes[], edges[], forbidden_paths[]", "Hash SHA-256 canónico determinista (5fc14f2d906b0101…) idéntico entre disco, RAM y VPS."),
+            ("Raíz", "schema_version ('1.0'), dataset_id, revision_id, created_at, attribution, nodes[], edges[], forbidden_paths[]", "Hash SHA-256 canónico determinista (70f67544805a790f…) idéntico entre disco, RAM y VPS."),
             ("nodes[] (331)", "id, name, department, divipola_code (5 dígitos DANE), kind ('city'), lon, lat, is_capital, active", "IDs únicos; 32 capitales + 299 municipios en 33 departamentos; no se permite eliminar si tiene tramos (R18)."),
-            ("edges[] (870)", "id, from, to, name, corridor_code, source, distance_m (>0), duration_s, toll_coverage, unsupported_cost_rule, active, geometry[][], tolls[]", "from y to deben existir en nodes[]; sin bucles; geometría real OSRM en coordenadas [lon, lat] (0 fallbacks)."),
+            ("edges[] (870)", "id, from, to, name, corridor_code, source, distance_m (>0), duration_s, toll_coverage, unsupported_cost_rule, active, geometry[][], tolls[]", "from y to deben existir en nodes[]; sin bucles; geometría real OSRM a precisión de calle (~6,5 m; 146.962 vértices en [lon, lat], 0 fallbacks)."),
             ("tolls[] (368 pasos / 135 est.)", "passage_id, station_id, name, department, source ('ANI'|'INVÍAS'), lon, lat, active, tariffs_cop_cent {'I'..'V'}", "Tarifas enteras no negativas en centavos de COP por categoría; ausencia explícita de tarifa ≠ $0."),
         ],
         [1.35, 2.65, 2.50],
@@ -761,7 +761,7 @@ fuel_cost_cent = (distance_m * price_cent_per_l + efficiency_m_per_l / 2) / effi
         "Linux x86_64; la etapa 2 (runtime) genera una imagen ligera python:3.12-slim bajo usuario sin "
         "privilegios (viaclara, uid 1000) con un único worker de Uvicorn (--workers 1) para garantizar paridad "
         "estricta entre el snapshot C++20 en RAM y el volumen SQLite WAL (/opt/viaclara-api/var/pera.sqlite3). "
-        "El contenedor consume ~44 MB de RAM (límite 512 MB), incluye HEALTHCHECK automático y convive de "
+        "El contenedor consume ~100 MB de RAM (límite 512 MB), incluye HEALTHCHECK automático y convive de "
         "forma 100 % aislada en su puerto dedicado (:8765) respecto a otros servicios del servidor. Por su "
         "parte, la app Android VíaClara apunta por defecto a http://155.133.22.12:8765 protegida mediante "
         "network_security_config.xml y se compiló como APK Release independiente (53,6 MB).",
@@ -911,7 +911,7 @@ fuel_cost_cent = (distance_m * price_cent_per_l + efficiency_m_per_l / 2) / effi
             ("FastAPI pytest (test_api_v1 + workspace)", "Python 3.12 · TestClient", "7/7 OK", "Endpoints /health, /nodes, /routes/compare con traza, /statistics, CRUD + HTTP 409 Conflict + protección R18, importación idempotente y Piloto OSM."),
             ("Flutter Static Analysis & Widget Tests", "Flutter SDK 3.12", "0 issues · 3/3 OK", "Navegación de las 4 pestañas de VíaClara, activación de Modo Técnico, Piloto OSM, sesión vacía (T18) y regresión de modales/redimensionado."),
             ("Prueba en Teléfono Físico", "Xiaomi 23117RA68G (arm64 · Vulkan)", "0 errores · 70 req", "6 minutos continuos de uso real (rutas municipales, edición de vehículo, desvíos, peajes, CRUD); 0 excepciones Flutter y 0 HTTP 4xx/5xx."),
-            ("Producción Pública Docker VPS", "Ubuntu 22.04 · 155.133.22.12:8765", "Up (healthy) · 200 OK", "Verificado desde Internet sin túnel USB: /health, /docs, /statistics, /pilot/cordialidad/ida y /routes/compare (~44 MB RAM, contenedor aislado)."),
+            ("Producción Pública Docker VPS", "Ubuntu 22.04 · 155.133.22.12:8765", "Up (healthy) · 200 OK", "Verificado desde Internet sin túnel USB: /health, /docs, /statistics, /pilot/cordialidad/ida y /routes/compare (~100 MB RAM, contenedor aislado)."),
         ],
         [1.55, 1.30, 1.00, 2.65],
         font_size=8.3,

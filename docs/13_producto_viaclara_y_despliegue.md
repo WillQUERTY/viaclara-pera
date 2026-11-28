@@ -13,7 +13,7 @@ A partir de las fuentes oficiales ya capturadas (DANE DIVIPOLA `gdxc-w37w`, ANI 
 |---|---|---|
 | Localidades activas (`nodes`) | 32 capitales + 12 empalmes | **331 destinos** (32 capitales + 299 municipios) |
 | Departamentos cubiertos | 33 | **33** (incluyendo **25/25 municipios del Cesar**) |
-| Aristas dirigidas (`edges`) | 112 (`56` corredores) | **870** (`435` corredores OSRM reales, `0` fallbacks) |
+| Aristas dirigidas (`edges`) | 112 (`56` corredores) | **870** (`435` corredores OSRM reales, `146.962` vértices a ~6,5 m, `0` fallbacks) |
 | Estaciones reales de peaje | 103 (`258` pasos) | **135** (`368` pasos, incl. San Diego \$7.400 y Rincón Hondo \$14.700) |
 | Capitales sin vía terrestre (`no_route`) | 5 | **5** (Leticia, San Andrés, Inírida, Mitú, Puerto Carreño) |
 | Tiempo Dijkstra C++20 (5 criterios) | ~0,12 ms | **0,21 – 0,44 ms** |
@@ -52,7 +52,7 @@ La interfaz evolucionó de un laboratorio técnico a un producto orientado al co
 
 - **Contenedor Docker multi-etapa ([Dockerfile](../Dockerfile)):**
   - *Etapa 1 (`cpp-builder`):* compila `core_cpp/` con `g++` C++20 + CMake + `pybind11` sobre `python:3.12-slim` y ejecuta `ctest --output-on-failure` durante la construcción de la imagen.
-  - *Etapa 2 (`runtime`):* imagen mínima sin compiladores, usuario no-root (`viaclara`, `uid 1000`), `uvicorn --workers 1` para paridad atómica RAM↔SQLite, volumen persistente `/opt/viaclara-api/var/pera.sqlite3`, `HEALTHCHECK` cada 30 s y límite de memoria `512 MB` (consumo real **~44 MB RAM**).
+  - *Etapa 2 (`runtime`):* imagen mínima sin compiladores, usuario no-root (`viaclara`, `uid 1000`), `uvicorn --workers 1` para paridad atómica RAM↔SQLite, volumen persistente `/opt/viaclara-api/var/pera.sqlite3`, `HEALTHCHECK` cada 30 s y límite de memoria `512 MB` (consumo real **~100 MB RAM** con 146.962 vértices en memoria).
 - **Servidor VPS (`155.133.22.12:8765`):**
   - Verificado públicamente desde Internet en `/`, `/api/v1/health`, `/docs`, `/api/v1/statistics`, `/api/v1/pilot/cordialidad/ida` y `POST /api/v1/routes/compare`.
   - Aislado completamente en su propio contenedor no-root y puerto dedicado (`:8765`), sin interferir con otros servicios previos del servidor.

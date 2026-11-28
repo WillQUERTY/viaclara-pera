@@ -71,7 +71,7 @@
   >
   > *"También incluimos un **autómata Aho-Corasick** para restricciones de giro, un **filtro BFS previo** que impide reportar mínimos falsos cuando faltan tarifas, y **aritmética monetaria entera exacta en `int64`** (`fuel_cost.h`) sin errores de punto flotante. En el grafo de 331 destinos los 5 recorridos tardan entre **0,21 y 0,44 milisegundos**."*
   >
-  > *"Como ven aquí en vivo en `155.133.22.12:8765/api/v1/health`, el motor C++20 corre compilado en Linux dentro de Docker con solo **44 MB de RAM**, con `synchronized: true` verificando por SHA-256 que la memoria RAM y SQLite están 100 % sincronizados. Y aquí en `/docs` están todos los endpoints REST documentados en Swagger. Ahora le doy paso a William para la demostración en vivo de VíaClara."*
+  > *"Como ven aquí en vivo en `155.133.22.12:8765/api/v1/health`, el motor C++20 corre compilado en Linux dentro de Docker con ~**100 MB de RAM**, con `synchronized: true` verificando por SHA-256 que la memoria RAM y SQLite están 100 % sincronizados. Y aquí en `/docs` están todos los endpoints REST documentados en Swagger. Ahora le doy paso a William para la demostración en vivo de VíaClara."*
 
 ---
 
