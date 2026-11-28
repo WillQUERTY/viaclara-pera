@@ -1,0 +1,14 @@
+{
+  "capture_id": "osm_directed_20261128T003007585459Z",
+  "query": "[out:json][timeout:40];\nway[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|unclassified|motorway_link|trunk_link|primary_link|secondary_link|tertiary_link)$\"](10.30,-75.60,11.10,-74.72)->.roads;\nrel(bw.roads)[\"type\"=\"restriction\"]->.restrictions;\n(.roads;.restrictions;);\n(._;>;);\nout meta;\n",
+  "purpose": "directed pilot experiment; source claims, not legal certification",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL-1.0",
+  "evidence": [],
+  "errors": [
+    {
+      "type": "HTTPError",
+      "message": "HTTP Error 502: Bad Gateway"
+    }
+  ]
+}

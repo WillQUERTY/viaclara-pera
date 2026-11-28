@@ -1,0 +1,8 @@
+{
+  "emulator": "emulator-5580",
+  "boot_completed": true,
+  "app_pid": "2615",
+  "install_success": true,
+  "activity_start_output": "Starting: Intent { cmp=com.example.pera_probe/.MainActivity }\nStatus: ok\nLaunchState: COLD\nActivity: com.example.pera_probe/.MainActivity\nTotalTime: 7286\nWaitTime: 7308\nComplete\n",
+  "physical_device_tested": false
+}

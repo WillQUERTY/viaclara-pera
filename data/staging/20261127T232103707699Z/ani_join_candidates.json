@@ -1,0 +1,1611 @@
+[
+  {
+    "objectid": 89612,
+    "idpea_raw": "3",
+    "normalized_id": "3",
+    "name": "CHINAUTA",
+    "rate_names": [
+      "CHINAUTA"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89613,
+    "idpea_raw": "8",
+    "normalized_id": "8",
+    "name": "CHUSACA",
+    "rate_names": [
+      "CHUSACA"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89614,
+    "idpea_raw": "26",
+    "normalized_id": "26",
+    "name": "CISNEROS",
+    "rate_names": [
+      "CISNEROS"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89615,
+    "idpea_raw": "176",
+    "normalized_id": "176",
+    "name": "PANDEQUESO",
+    "rate_names": [
+      "PANDEQUESO"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89616,
+    "idpea_raw": "178",
+    "normalized_id": "178",
+    "name": "TRAPICHE",
+    "rate_names": [
+      "TRAPICHE"
+    ],
+    "matched_rate_rows": 14,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89617,
+    "idpea_raw": "173",
+    "normalized_id": "173",
+    "name": "CABILDO",
+    "rate_names": [
+      "CABILDO"
+    ],
+    "matched_rate_rows": 14,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89618,
+    "idpea_raw": "57",
+    "normalized_id": "57",
+    "name": "PUENTE AMARILLO",
+    "rate_names": [
+      "PUENTE AMARILLO"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89619,
+    "idpea_raw": "22",
+    "normalized_id": "22",
+    "name": "VERACRUZ",
+    "rate_names": [
+      "VERACRUZ"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89620,
+    "idpea_raw": "82",
+    "normalized_id": "82",
+    "name": "SAN PEDRO",
+    "rate_names": [
+      "SAN PEDRO"
+    ],
+    "matched_rate_rows": 16,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89621,
+    "idpea_raw": "2",
+    "normalized_id": "2",
+    "name": "CHICORAL",
+    "rate_names": [
+      "CHICORAL"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89622,
+    "idpea_raw": "60",
+    "normalized_id": "60",
+    "name": "GUALANDAY",
+    "rate_names": [
+      "GUALANDAY"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89623,
+    "idpea_raw": "110",
+    "normalized_id": "110",
+    "name": "COCORA",
+    "rate_names": [
+      "COCORA"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89624,
+    "idpea_raw": "33",
+    "normalized_id": "33",
+    "name": "PAVAS",
+    "rate_names": [
+      "PAVAS"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89625,
+    "idpea_raw": "34",
+    "normalized_id": "34",
+    "name": "SANTÁGUEDA",
+    "rate_names": [
+      "SANTÁGUEDA"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89626,
+    "idpea_raw": "35",
+    "normalized_id": "35",
+    "name": "SAN BERNARDO",
+    "rate_names": [
+      "SAN BERNARDO"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89627,
+    "idpea_raw": "77",
+    "normalized_id": "77",
+    "name": "CIRCASIA",
+    "rate_names": [
+      "CIRCASIA"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89628,
+    "idpea_raw": "80",
+    "normalized_id": "80",
+    "name": "TARAPACÁ I",
+    "rate_names": [
+      "TARAPACÁ I"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89629,
+    "idpea_raw": "76",
+    "normalized_id": "76",
+    "name": "COROZAL",
+    "rate_names": [
+      "COROZAL"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89630,
+    "idpea_raw": "81",
+    "normalized_id": "81",
+    "name": "TARAPACÁ II",
+    "rate_names": [
+      "TARAPACÁ II"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89631,
+    "idpea_raw": "14",
+    "normalized_id": "14",
+    "name": "CAIQUERO",
+    "rate_names": [
+      "CAIQUERO"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89632,
+    "idpea_raw": "15",
+    "normalized_id": "15",
+    "name": "SIBERIA",
+    "rate_names": [
+      "SIBERIA"
+    ],
+    "matched_rate_rows": 13,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89633,
+    "idpea_raw": "43",
+    "normalized_id": "43",
+    "name": "GUARNE",
+    "rate_names": [
+      "GUARNE"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89634,
+    "idpea_raw": "40",
+    "normalized_id": "40",
+    "name": "LAS PALMAS",
+    "rate_names": [
+      "LAS PALMAS"
+    ],
+    "matched_rate_rows": 13,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89635,
+    "idpea_raw": "11",
+    "normalized_id": "11",
+    "name": "RÍO BOGOTÁ",
+    "rate_names": [],
+    "matched_rate_rows": 0,
+    "normalized_name_equal": false,
+    "status": "review_required",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89636,
+    "idpea_raw": "13",
+    "normalized_id": "13",
+    "name": "CORZO",
+    "rate_names": [],
+    "matched_rate_rows": 0,
+    "normalized_name_equal": false,
+    "status": "review_required",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89637,
+    "idpea_raw": "108",
+    "normalized_id": "108",
+    "name": "NEGUANJE",
+    "rate_names": [
+      "NEGUANJE"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89638,
+    "idpea_raw": "62",
+    "normalized_id": "62",
+    "name": "EL EBANAL",
+    "rate_names": [
+      "EL EBANAL"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89639,
+    "idpea_raw": "63",
+    "normalized_id": "63",
+    "name": "ALTO PINO",
+    "rate_names": [
+      "ALTO PINO"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89640,
+    "idpea_raw": "64",
+    "normalized_id": "64",
+    "name": "PARAGUACHÓN",
+    "rate_names": [
+      "PARAGUACHÓN"
+    ],
+    "matched_rate_rows": 12,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89641,
+    "idpea_raw": "23",
+    "normalized_id": "23",
+    "name": "EL ROBLE",
+    "rate_names": [
+      "EL ROBLE"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89642,
+    "idpea_raw": "25",
+    "normalized_id": "25",
+    "name": "ALBARRACÍN",
+    "rate_names": [
+      "ALBARRACÍN"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89643,
+    "idpea_raw": "83",
+    "normalized_id": "83",
+    "name": "TUTA",
+    "rate_names": [
+      "TUTA"
+    ],
+    "matched_rate_rows": 12,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89644,
+    "idpea_raw": "47",
+    "normalized_id": "47",
+    "name": "LOS GARZONES 2",
+    "rate_names": [],
+    "matched_rate_rows": 0,
+    "normalized_name_equal": false,
+    "status": "review_required",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89645,
+    "idpea_raw": "24",
+    "normalized_id": "24",
+    "name": "MACHETÁ",
+    "rate_names": [
+      "MACHETÁ"
+    ],
+    "matched_rate_rows": 12,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89646,
+    "idpea_raw": "67",
+    "normalized_id": "67",
+    "name": "ALTAMIRA",
+    "rate_names": [
+      "ALTAMIRA"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89647,
+    "idpea_raw": "51",
+    "normalized_id": "51",
+    "name": "LOS CAUCHOS",
+    "rate_names": [
+      "LOS CAUCHOS"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89648,
+    "idpea_raw": "96",
+    "normalized_id": "96",
+    "name": "CALAMAR",
+    "rate_names": [
+      "CALAMAR"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89649,
+    "idpea_raw": "91",
+    "normalized_id": "91",
+    "name": "EL CARMEN",
+    "rate_names": [
+      "EL CARMEN"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89650,
+    "idpea_raw": "136",
+    "normalized_id": "136",
+    "name": "SOPÓ",
+    "rate_names": [
+      "SOPÓ"
+    ],
+    "matched_rate_rows": 12,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89651,
+    "idpea_raw": "18",
+    "normalized_id": "18",
+    "name": "LA CABAÑA",
+    "rate_names": [
+      "LA CABAÑA"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89652,
+    "idpea_raw": "12",
+    "normalized_id": "12",
+    "name": "LOS PATIOS",
+    "rate_names": [
+      "LOS PATIOS"
+    ],
+    "matched_rate_rows": 16,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89653,
+    "idpea_raw": "30",
+    "normalized_id": "30",
+    "name": "EL PLACER",
+    "rate_names": [
+      "EL PLACER"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89654,
+    "idpea_raw": "221",
+    "normalized_id": "221",
+    "name": "ETD 10+850",
+    "rate_names": [
+      "ETD 10+850"
+    ],
+    "matched_rate_rows": 5,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89655,
+    "idpea_raw": "216",
+    "normalized_id": "216",
+    "name": "EL CONTADERO",
+    "rate_names": [],
+    "matched_rate_rows": 0,
+    "normalized_name_equal": false,
+    "status": "review_required",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89656,
+    "idpea_raw": "54",
+    "normalized_id": "54",
+    "name": "FLANDES",
+    "rate_names": [
+      "FLANDES"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89657,
+    "idpea_raw": "53",
+    "normalized_id": "53",
+    "name": "EL PATÁ",
+    "rate_names": [
+      "EL PATÁ"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89658,
+    "idpea_raw": "52",
+    "normalized_id": "52",
+    "name": "NEIVA",
+    "rate_names": [
+      "NEIVA"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89659,
+    "idpea_raw": "84",
+    "normalized_id": "84",
+    "name": "YUCAO",
+    "rate_names": [
+      "YUCAO"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89660,
+    "idpea_raw": "59",
+    "normalized_id": "59",
+    "name": "CASETABLA",
+    "rate_names": [
+      "CASETABLA"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89661,
+    "idpea_raw": "58",
+    "normalized_id": "58",
+    "name": "LA LIBERTAD",
+    "rate_names": [
+      "LA LIBERTAD"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89662,
+    "idpea_raw": "56",
+    "normalized_id": "56",
+    "name": "OCOA",
+    "rate_names": [
+      "OCOA"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89663,
+    "idpea_raw": "55",
+    "normalized_id": "55",
+    "name": "IRACÁ",
+    "rate_names": [
+      "IRACÁ"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89664,
+    "idpea_raw": "21",
+    "normalized_id": "21",
+    "name": "PIPIRAL",
+    "rate_names": [
+      "PIPIRAL"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89665,
+    "idpea_raw": "20",
+    "normalized_id": "20",
+    "name": "NARANJAL",
+    "rate_names": [
+      "NARANJAL"
+    ],
+    "matched_rate_rows": 14,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89666,
+    "idpea_raw": "10",
+    "normalized_id": "10",
+    "name": "BOQUERÓN II",
+    "rate_names": [
+      "BOQUERÓN II"
+    ],
+    "matched_rate_rows": 12,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89667,
+    "idpea_raw": "9",
+    "normalized_id": "9",
+    "name": "BOQUERÓN I",
+    "rate_names": [
+      "BOQUERÓN I"
+    ],
+    "matched_rate_rows": 12,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89668,
+    "idpea_raw": "111",
+    "normalized_id": "111",
+    "name": "ARMERO",
+    "rate_names": [
+      "ARMERO"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89669,
+    "idpea_raw": "4",
+    "normalized_id": "4",
+    "name": "HONDA",
+    "rate_names": [
+      "HONDA"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89670,
+    "idpea_raw": "1",
+    "normalized_id": "1",
+    "name": "ALVARADO",
+    "rate_names": [
+      "ALVARADO"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89671,
+    "idpea_raw": "126",
+    "normalized_id": "126",
+    "name": "BRISAS",
+    "rate_names": [
+      "BRISAS"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89672,
+    "idpea_raw": "124",
+    "normalized_id": "124",
+    "name": "CAMBAO",
+    "rate_names": [
+      "CAMBAO"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89673,
+    "idpea_raw": "135",
+    "normalized_id": "135",
+    "name": "GUATAQUÍ",
+    "rate_names": [
+      "GUATAQUÍ"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89674,
+    "idpea_raw": "65",
+    "normalized_id": "65",
+    "name": "LOS ACACIOS",
+    "rate_names": [
+      "LOS ACACIOS"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89675,
+    "idpea_raw": "144",
+    "normalized_id": "144",
+    "name": "PAMPLONITA",
+    "rate_names": [
+      "PAMPLONITA"
+    ],
+    "matched_rate_rows": 16,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89676,
+    "idpea_raw": "85",
+    "normalized_id": "85",
+    "name": "EL PICACHO",
+    "rate_names": [
+      "EL PICACHO"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89677,
+    "idpea_raw": "123",
+    "normalized_id": "123",
+    "name": "JUAN MINA",
+    "rate_names": [
+      "JUAN MINA"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89678,
+    "idpea_raw": "103",
+    "normalized_id": "103",
+    "name": "GALAPA 02",
+    "rate_names": [
+      "GALAPA 02"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89679,
+    "idpea_raw": "106",
+    "normalized_id": "106",
+    "name": "PAPIROS",
+    "rate_names": [
+      "PAPIROS"
+    ],
+    "matched_rate_rows": 13,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89680,
+    "idpea_raw": "104",
+    "normalized_id": "104",
+    "name": "PUERTO COLOMBIA",
+    "rate_names": [
+      "PUERTO COLOMBIA"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89681,
+    "idpea_raw": "101",
+    "normalized_id": "101",
+    "name": "MARAHUACO",
+    "rate_names": [
+      "MARAHUACO"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89682,
+    "idpea_raw": "115",
+    "normalized_id": "115",
+    "name": "LA LIZAMA",
+    "rate_names": [
+      "LA LIZAMA"
+    ],
+    "matched_rate_rows": 17,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89683,
+    "idpea_raw": "117",
+    "normalized_id": "117",
+    "name": "ZARAGOZA",
+    "rate_names": [
+      "ZARAGOZA"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89684,
+    "idpea_raw": "27",
+    "normalized_id": "27",
+    "name": "PUERTO BERRÍO",
+    "rate_names": [
+      "PUERTO BERRÍO"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89685,
+    "idpea_raw": "171",
+    "normalized_id": "171",
+    "name": "CIRILO",
+    "rate_names": [
+      "CIRILO"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89686,
+    "idpea_raw": "185",
+    "normalized_id": "185",
+    "name": "ABURRÁ",
+    "rate_names": [
+      "ABURRÁ"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89687,
+    "idpea_raw": "128",
+    "normalized_id": "128",
+    "name": "IRRA",
+    "rate_names": [
+      "IRRA"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89688,
+    "idpea_raw": "79",
+    "normalized_id": "79",
+    "name": "ACAPULCO",
+    "rate_names": [
+      "ACAPULCO"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89689,
+    "idpea_raw": "36",
+    "normalized_id": "36",
+    "name": "SUPIA",
+    "rate_names": [
+      "SUPIA"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89690,
+    "idpea_raw": "127",
+    "normalized_id": "127",
+    "name": "GUAICO",
+    "rate_names": [
+      "GUAICO"
+    ],
+    "matched_rate_rows": 20,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89691,
+    "idpea_raw": "37",
+    "normalized_id": "37",
+    "name": "LA PINTADA",
+    "rate_names": [
+      "LA PINTADA"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89692,
+    "idpea_raw": "38",
+    "normalized_id": "38",
+    "name": "PRIMAVERA",
+    "rate_names": [
+      "PRIMAVERA"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89693,
+    "idpea_raw": "220",
+    "normalized_id": "220",
+    "name": "ANCÓN SUR",
+    "rate_names": [
+      "ANCÓN SUR"
+    ],
+    "matched_rate_rows": 1,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89694,
+    "idpea_raw": "39",
+    "normalized_id": "39",
+    "name": "AMAGÁ",
+    "rate_names": [
+      "AMAGÁ"
+    ],
+    "matched_rate_rows": 15,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89695,
+    "idpea_raw": "90",
+    "normalized_id": "90",
+    "name": "SAN ONOFRE",
+    "rate_names": [
+      "SAN ONOFRE"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89696,
+    "idpea_raw": "50",
+    "normalized_id": "50",
+    "name": "CAIMANERA",
+    "rate_names": [
+      "CAIMANERA"
+    ],
+    "matched_rate_rows": 13,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89697,
+    "idpea_raw": "49",
+    "normalized_id": "49",
+    "name": "MATA DE CAÑA",
+    "rate_names": [
+      "MATA DE CAÑA"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89698,
+    "idpea_raw": "139",
+    "normalized_id": "139",
+    "name": "SAN CARLOS",
+    "rate_names": [
+      "SAN CARLOS"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89699,
+    "idpea_raw": "46",
+    "normalized_id": "46",
+    "name": "CEDROS",
+    "rate_names": [
+      "CEDROS"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89700,
+    "idpea_raw": "45",
+    "normalized_id": "45",
+    "name": "PURGATORIO",
+    "rate_names": [
+      "PURGATORIO"
+    ],
+    "matched_rate_rows": 16,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89701,
+    "idpea_raw": "44",
+    "normalized_id": "44",
+    "name": "MANGUITOS",
+    "rate_names": [
+      "MANGUITOS"
+    ],
+    "matched_rate_rows": 12,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89702,
+    "idpea_raw": "28",
+    "normalized_id": "28",
+    "name": "LA APARTADA",
+    "rate_names": [
+      "LA APARTADA"
+    ],
+    "matched_rate_rows": 7,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89703,
+    "idpea_raw": "19",
+    "normalized_id": "19",
+    "name": "UNISABANA",
+    "rate_names": [
+      "UNISABANA"
+    ],
+    "matched_rate_rows": 3,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89704,
+    "idpea_raw": "16",
+    "normalized_id": "16",
+    "name": "ANDES",
+    "rate_names": [
+      "ANDES"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89705,
+    "idpea_raw": "17",
+    "normalized_id": "17",
+    "name": "FUSCA",
+    "rate_names": [
+      "FUSCA"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89706,
+    "idpea_raw": "215",
+    "normalized_id": "215",
+    "name": "ARROYO DE PIEDRA",
+    "rate_names": [
+      "ARROYO DE PIEDRA"
+    ],
+    "matched_rate_rows": 5,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89707,
+    "idpea_raw": "175",
+    "normalized_id": "175",
+    "name": "NIQUÍA",
+    "rate_names": [],
+    "matched_rate_rows": 0,
+    "normalized_name_equal": false,
+    "status": "review_required",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89708,
+    "idpea_raw": "166",
+    "normalized_id": "166",
+    "name": "MORRISON",
+    "rate_names": [
+      "MORRISON"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89709,
+    "idpea_raw": "162",
+    "normalized_id": "162",
+    "name": "AGUAS NEGRAS",
+    "rate_names": [
+      "AGUAS NEGRAS"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89710,
+    "idpea_raw": "161",
+    "normalized_id": "161",
+    "name": "ZAMBITO",
+    "rate_names": [
+      "ZAMBITO"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89711,
+    "idpea_raw": "153",
+    "normalized_id": "153",
+    "name": "PAILITAS",
+    "rate_names": [
+      "PAILITAS"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89712,
+    "idpea_raw": "152",
+    "normalized_id": "152",
+    "name": "LA GÓMEZ",
+    "rate_names": [
+      "LA GÓMEZ"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89713,
+    "idpea_raw": "94",
+    "normalized_id": "94",
+    "name": "TURBACO",
+    "rate_names": [
+      "TURBACO"
+    ],
+    "matched_rate_rows": 6,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89714,
+    "idpea_raw": "122",
+    "normalized_id": "122",
+    "name": "GALAPA",
+    "rate_names": [
+      "GALAPA"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89715,
+    "idpea_raw": "92",
+    "normalized_id": "92",
+    "name": "GAMBOTE",
+    "rate_names": [
+      "GAMBOTE"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89716,
+    "idpea_raw": "102",
+    "normalized_id": "102",
+    "name": "BAYUNCA",
+    "rate_names": [
+      "BAYUNCA"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89717,
+    "idpea_raw": "105",
+    "normalized_id": "105",
+    "name": "SABANAGRANDE",
+    "rate_names": [
+      "SABANAGRANDE"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89718,
+    "idpea_raw": "93",
+    "normalized_id": "93",
+    "name": "PASACABALLOS",
+    "rate_names": [
+      "PASACABALLOS"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89719,
+    "idpea_raw": "71",
+    "normalized_id": "71",
+    "name": "PASO LA TORRE",
+    "rate_names": [
+      "PASO LA TORRE"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89720,
+    "idpea_raw": "68",
+    "normalized_id": "68",
+    "name": "VILLA RICA",
+    "rate_names": [
+      "VILLA RICA"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89721,
+    "idpea_raw": "70",
+    "normalized_id": "70",
+    "name": "CENCAR",
+    "rate_names": [
+      "CENCAR"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89722,
+    "idpea_raw": "73",
+    "normalized_id": "73",
+    "name": "ROZO",
+    "rate_names": [
+      "ROZO"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89723,
+    "idpea_raw": "75",
+    "normalized_id": "75",
+    "name": "CERRITO",
+    "rate_names": [
+      "CERRITO"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89724,
+    "idpea_raw": "74",
+    "normalized_id": "74",
+    "name": "MEDIACANOA",
+    "rate_names": [
+      "MEDIACANOA"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89725,
+    "idpea_raw": "72",
+    "normalized_id": "72",
+    "name": "CIAT",
+    "rate_names": [
+      "CIAT"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89726,
+    "idpea_raw": "69",
+    "normalized_id": "69",
+    "name": "ESTAMBUL",
+    "rate_names": [
+      "ESTAMBUL"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89727,
+    "idpea_raw": "48",
+    "normalized_id": "48",
+    "name": "LOS GARZONES 1",
+    "rate_names": [],
+    "matched_rate_rows": 0,
+    "normalized_name_equal": false,
+    "status": "review_required",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89728,
+    "idpea_raw": "89",
+    "normalized_id": "89",
+    "name": "LAS FLORES",
+    "rate_names": [],
+    "matched_rate_rows": 0,
+    "normalized_name_equal": false,
+    "status": "review_required",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89729,
+    "idpea_raw": "88",
+    "normalized_id": "88",
+    "name": "LA ESPERANZA",
+    "rate_names": [],
+    "matched_rate_rows": 0,
+    "normalized_name_equal": false,
+    "status": "review_required",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89730,
+    "idpea_raw": "66",
+    "normalized_id": "66",
+    "name": "LA LOMA",
+    "rate_names": [
+      "LA LOMA"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89731,
+    "idpea_raw": "99",
+    "normalized_id": "99",
+    "name": "EL COPEY",
+    "rate_names": [
+      "EL COPEY"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89732,
+    "idpea_raw": "107",
+    "normalized_id": "107",
+    "name": "TUCURINCA",
+    "rate_names": [
+      "TUCURINCA"
+    ],
+    "matched_rate_rows": 11,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89733,
+    "idpea_raw": "100",
+    "normalized_id": "100",
+    "name": "VALENCIA",
+    "rate_names": [
+      "VALENCIA"
+    ],
+    "matched_rate_rows": 8,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89734,
+    "idpea_raw": "98",
+    "normalized_id": "98",
+    "name": "EL DIFÍCIL",
+    "rate_names": [
+      "EL DIFÍCIL"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89735,
+    "idpea_raw": "95",
+    "normalized_id": "95",
+    "name": "PUENTE PLATO",
+    "rate_names": [
+      "PUENTE PLATO"
+    ],
+    "matched_rate_rows": 9,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  },
+  {
+    "objectid": 89736,
+    "idpea_raw": "31",
+    "normalized_id": "31",
+    "name": "LOBOGUERRERO",
+    "rate_names": [
+      "LOBOGUERRERO"
+    ],
+    "matched_rate_rows": 10,
+    "normalized_name_equal": true,
+    "status": "candidate_id_and_name",
+    "approved_for_routing": false
+  }
+]

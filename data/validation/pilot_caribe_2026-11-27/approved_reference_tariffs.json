@@ -1,0 +1,98 @@
+[
+  {
+    "name": "MARAHUACO",
+    "category": "I",
+    "amount_cop": 22200,
+    "fosevi_already_included": true,
+    "reviewed_for_date": "2026-11-27",
+    "status": "approved_reference_tariff",
+    "approved_as_routable_edge": false,
+    "evidence": [
+      "rutacostera_tariffs.html",
+      "ani_tarifas"
+    ]
+  },
+  {
+    "name": "PUERTO COLOMBIA",
+    "category": "I",
+    "amount_cop": 20700,
+    "fosevi_already_included": true,
+    "reviewed_for_date": "2026-11-27",
+    "status": "approved_reference_tariff",
+    "approved_as_routable_edge": false,
+    "evidence": [
+      "rutacostera_tariffs.html",
+      "ani_tarifas"
+    ]
+  },
+  {
+    "name": "PAPIROS",
+    "category": "I",
+    "amount_cop": 0,
+    "fosevi_already_included": true,
+    "reviewed_for_date": "2026-11-27",
+    "status": "approved_reference_tariff",
+    "approved_as_routable_edge": false,
+    "evidence": [
+      "rutacostera_tariffs.html",
+      "ani_tarifas",
+      "papiros_signed_20263040017945.pdf:8-9"
+    ]
+  },
+  {
+    "name": "BAYUNCA",
+    "category": "I",
+    "amount_cop": 12600,
+    "fosevi_already_included": true,
+    "reviewed_for_date": "2026-11-27",
+    "status": "approved_reference_tariff",
+    "operator_id": "54",
+    "invias_id": "141",
+    "cross_source_location_difference_m": 8.139,
+    "coordinate_comparison_status": "approved_consistency_screen",
+    "operator_coordinates": [
+      -75.3651177,
+      10.5469428
+    ],
+    "invias_coordinates": [
+      -75.365173,
+      10.546992
+    ],
+    "both_toll_directions_stated_by_invias": true,
+    "approved_as_routable_edge": false,
+    "evidence": [
+      "utpn_tariffs.html",
+      "caribe_final_20263040027835.pdf",
+      "ani_tarifas",
+      "invias_peajes"
+    ]
+  },
+  {
+    "name": "GALAPA",
+    "category": "I",
+    "amount_cop": 13300,
+    "fosevi_already_included": true,
+    "reviewed_for_date": "2026-11-27",
+    "status": "approved_reference_tariff",
+    "operator_id": "57",
+    "invias_id": "140",
+    "cross_source_location_difference_m": 10178.056,
+    "coordinate_comparison_status": "pending_coordinate_conflict",
+    "operator_coordinates": [
+      -74.8945263,
+      10.9292405
+    ],
+    "invias_coordinates": [
+      -74.902122,
+      10.8375330000001
+    ],
+    "both_toll_directions_stated_by_invias": true,
+    "approved_as_routable_edge": false,
+    "evidence": [
+      "utpn_tariffs.html",
+      "caribe_final_20263040027835.pdf",
+      "ani_tarifas",
+      "invias_peajes"
+    ]
+  }
+]

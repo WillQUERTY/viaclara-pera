@@ -1,0 +1,413 @@
+{
+  "capture_id": "20261127T232103707699Z",
+  "evidence": [
+    {
+      "path": "data/raw/20261127T232103707699Z/dane_municipios_metadata.json",
+      "url": "https://www.datos.gov.co/api/views/gdxc-w37w.json",
+      "retrieved_at": "2026-11-27T23:21:03.764701+00:00",
+      "sha256": "4b188b2fec57ab7bd5fdf106a491788c88d6733736f23ef517e7ded704d09bf4",
+      "bytes": 14686,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": null,
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/dane_municipios_count.json",
+      "url": "https://www.datos.gov.co/resource/gdxc-w37w.json?%24select=count%28%2A%29+AS+count",
+      "retrieved_at": "2026-11-27T23:21:04.158836+00:00",
+      "sha256": "1a379afe29ea29ec0138687a8dfb7bc587142dfc8a3173593bd2ecd2d0172601",
+      "bytes": 19,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"Zm94dHJvdC41MTE0MF81Xzc0SmhrN0diY2lpLW03WEFKbzFRcnZTMU1nblF3--gzigesKAhxkgSMUjBFBKTtJqJCVgFW---gzip\"",
+        "Last-Modified": "Fri, 24 Jan 2025 20:44:32 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/dane_municipios_page_000000.json",
+      "url": "https://www.datos.gov.co/resource/gdxc-w37w.json?%24limit=1000&%24offset=0&%24order=%3Aid",
+      "retrieved_at": "2026-11-27T23:21:04.580296+00:00",
+      "sha256": "1032f69008b5bf60fc275a17c0fdf0244af9331912414dffa64e935de73704d4",
+      "bytes": 153481,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"Zm94dHJvdC41MTE0MF81Xzc0RUZUSEZkVmxHd1RMaUp6SGR0V3RlOGRYUkFN---gzip7DsgbKc0yHa1Jdlv2E8LLlSyxPo--gzip--gzip\"",
+        "Last-Modified": "Fri, 24 Jan 2025 20:44:32 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/dane_municipios_page_001000.json",
+      "url": "https://www.datos.gov.co/resource/gdxc-w37w.json?%24limit=1000&%24offset=1000&%24order=%3Aid",
+      "retrieved_at": "2026-11-27T23:21:05.332853+00:00",
+      "sha256": "0a4fe4a9c8216a5badc9ff82ac696bd3d0b9f5438c1a5a3ef5aecb195ace35b8",
+      "bytes": 19323,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"Zm94dHJvdC41MTE0MF81Xzc0X0tialNHU3RlalRYMEE2eU5RWkdMMVJBeHRV---gzip8S0JJLdk0H6T9dV_IFMvMJg5v6Y--gzip--gzip\"",
+        "Last-Modified": "Fri, 24 Jan 2025 20:44:32 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/dane_municipios_metadata_after.json",
+      "url": "https://www.datos.gov.co/api/views/gdxc-w37w.json",
+      "retrieved_at": "2026-11-27T23:21:10.631642+00:00",
+      "sha256": "4b188b2fec57ab7bd5fdf106a491788c88d6733736f23ef517e7ded704d09bf4",
+      "bytes": 14686,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": null,
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/dane_municipios_count_after.json",
+      "url": "https://www.datos.gov.co/resource/gdxc-w37w.json?%24select=count%28%2A%29+AS+count",
+      "retrieved_at": "2026-11-27T23:21:10.938749+00:00",
+      "sha256": "1a379afe29ea29ec0138687a8dfb7bc587142dfc8a3173593bd2ecd2d0172601",
+      "bytes": 19,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"Zm94dHJvdC41MTE0MF81Xzc0SmhrN0diY2lpLW03WEFKbzFRcnZTMU1nblF3--gzigesKAhxkgSMUjBFBKTtJqJCVgFW---gzip\"",
+        "Last-Modified": "Fri, 24 Jan 2025 20:44:32 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_tarifas_metadata.json",
+      "url": "https://www.datos.gov.co/api/views/7gj8-j6i3.json",
+      "retrieved_at": "2026-11-27T23:21:11.382622+00:00",
+      "sha256": "5f8f031d45974402002652d2c16651b5c69e56bb68fa9e80b8712176c1247033",
+      "bytes": 12463,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": null,
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_tarifas_count.json",
+      "url": "https://www.datos.gov.co/resource/7gj8-j6i3.json?%24select=count%28%2A%29+AS+count",
+      "retrieved_at": "2026-11-27T23:21:17.386215+00:00",
+      "sha256": "29f9f2f20e67c0b54dd4aaec9b2563c4a83a9c2ff5c4863b432b125aeac40149",
+      "bytes": 19,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuNTY2OThfMV8xN1lkN1g0VWdHcHBWN3FaZkYyQVBBRzZPMkMzZw-B6woCHGSBIxSMEUEpO0mokJWAVY--gzip--gzip\"",
+        "Last-Modified": "Wed, 02 Sep 2026 20:08:04 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_tarifas_page_000000.json",
+      "url": "https://www.datos.gov.co/resource/7gj8-j6i3.json?%24limit=1000&%24offset=0&%24order=%3Aid",
+      "retrieved_at": "2026-11-27T23:21:23.475261+00:00",
+      "sha256": "40700b5c64df065703f335b79a97def0583ed2268d781a98b74ca9fd01959bf7",
+      "bytes": 129678,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuNTY2OThfMV8xN3RBZTE3QzlPTnJyR2I2bEk0QmRYN1ZWTUtJTQ---gzihqQkDP13jLMhZdgygeZvJunhTer--gzip--gzip\"",
+        "Last-Modified": "Wed, 02 Sep 2026 20:08:04 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_tarifas_page_001000.json",
+      "url": "https://www.datos.gov.co/resource/7gj8-j6i3.json?%24limit=1000&%24offset=1000&%24order=%3Aid",
+      "retrieved_at": "2026-11-27T23:21:31.351739+00:00",
+      "sha256": "6a622278adc8249dde68aee11e6ba01891d5a733d2dc0fafee502003652b06e7",
+      "bytes": 29737,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuNTY2OThfMV8xN2NSY0JVb0kzZ0Y1YnI5WS1QQzA2WUlIb054WQ---gzikUdafyW7VVLK7gj3ngpByjD_PEj--gzip--gzip\"",
+        "Last-Modified": "Wed, 02 Sep 2026 20:08:04 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_tarifas_metadata_after.json",
+      "url": "https://www.datos.gov.co/api/views/7gj8-j6i3.json",
+      "retrieved_at": "2026-11-27T23:21:31.771795+00:00",
+      "sha256": "5f8f031d45974402002652d2c16651b5c69e56bb68fa9e80b8712176c1247033",
+      "bytes": 12463,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": null,
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_tarifas_count_after.json",
+      "url": "https://www.datos.gov.co/resource/7gj8-j6i3.json?%24select=count%28%2A%29+AS+count",
+      "retrieved_at": "2026-11-27T23:21:32.109345+00:00",
+      "sha256": "29f9f2f20e67c0b54dd4aaec9b2563c4a83a9c2ff5c4863b432b125aeac40149",
+      "bytes": 19,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuNTY2OThfMV8xN1lkN1g0VWdHcHBWN3FaZkYyQVBBRzZPMkMzZw-B6woCHGSBIxSMEUEpO0mokJWAVY--gzip--gzip\"",
+        "Last-Modified": "Wed, 02 Sep 2026 20:08:04 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/invias_peajes_metadata.json",
+      "url": "https://www.datos.gov.co/api/views/68qj-5xux.json",
+      "retrieved_at": "2026-11-27T23:21:32.567131+00:00",
+      "sha256": "2137259b827554261d309a0d0e994becad5b1158b854f75ead34ff0fd39486d0",
+      "bytes": 70207,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": null,
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/invias_peajes_count.json",
+      "url": "https://www.datos.gov.co/resource/68qj-5xux.json?%24select=count%28%2A%29+AS+count",
+      "retrieved_at": "2026-11-27T23:21:33.081172+00:00",
+      "sha256": "f9fddf3dbf5f6520a8025319fcc6a68226b718423eaf4b90a69c8b1a289aee79",
+      "bytes": 18,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40Mjc4NF8xXzExMTJmQmlKWHhyMnIyVGRvd01MV2tEcDVfcXJQNA-ZWMBci5RU8QlPAZCWHy2rt2gwoI--gzip--gzip\"",
+        "Last-Modified": "Thu, 19 Nov 2026 15:00:35 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/invias_peajes_page_000000.json",
+      "url": "https://www.datos.gov.co/resource/68qj-5xux.json?%24limit=1000&%24offset=0&%24order=%3Aid",
+      "retrieved_at": "2026-11-27T23:21:33.470737+00:00",
+      "sha256": "c9d13c45c81737a8f27f5d36b5265273e6209276159e6384e618c8950051baa0",
+      "bytes": 205422,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40Mjc4NF8xXzExMTZkWUVydFZWYlljSmwtajJmdk9aZTJ1ZC1rUQ---gzigPPxYsizoYdFdNSrHai7VVDZld9--gzip--gzip\"",
+        "Last-Modified": "Thu, 19 Nov 2026 15:00:35 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/invias_peajes_metadata_after.json",
+      "url": "https://www.datos.gov.co/api/views/68qj-5xux.json",
+      "retrieved_at": "2026-11-27T23:21:39.822165+00:00",
+      "sha256": "2137259b827554261d309a0d0e994becad5b1158b854f75ead34ff0fd39486d0",
+      "bytes": 70207,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": null,
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/invias_peajes_count_after.json",
+      "url": "https://www.datos.gov.co/resource/68qj-5xux.json?%24select=count%28%2A%29+AS+count",
+      "retrieved_at": "2026-11-27T23:21:40.340317+00:00",
+      "sha256": "f9fddf3dbf5f6520a8025319fcc6a68226b718423eaf4b90a69c8b1a289aee79",
+      "bytes": 18,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"anVsaWV0dC40Mjc4NF8xXzExMTJmQmlKWHhyMnIyVGRvd01MV2tEcDVfcXJQNA-ZWMBci5RU8QlPAZCWHy2rt2gwoI--gzip--gzip\"",
+        "Last-Modified": "Thu, 19 Nov 2026 15:00:35 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/invias_visualization_metadata.json",
+      "url": "https://www.datos.gov.co/api/views/ax36-cggc.json",
+      "retrieved_at": "2026-11-27T23:21:42.766914+00:00",
+      "sha256": "35bfce16655f48865c3cc38c19e1b1d4dc49ea3cabff8a9aad06a4a46cd7e39f",
+      "bytes": 6243,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": null,
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_legacy_count.json",
+      "url": "https://sig.ani.gov.co/arcgissrv/rest/services/3_DatosAbiertos/OpenDataICDE/MapServer/0/query?f=json&where=1%3D1&returnCountOnly=true",
+      "retrieved_at": "2026-11-27T23:21:43.107114+00:00",
+      "sha256": "618de7d9f46f3f697d827a1b6d84974760d5deda62e4e592adaa3c646602a94c",
+      "bytes": 11,
+      "headers": {
+        "Content-Type": "application/json;charset=UTF-8",
+        "ETag": "53cf146c",
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_peajes_metadata.json",
+      "url": "https://aniscopiosig-server.ani.gov.co/arcgisserver/rest/services/OpenData/DatosAbiertos/FeatureServer/4?f=json",
+      "retrieved_at": "2026-11-27T23:21:43.524819+00:00",
+      "sha256": "af5b4c03623932a71bffb9bbdf2cf6e8764b10a587dce63843b7d15ef3c9ec0a",
+      "bytes": 9054,
+      "headers": {
+        "Content-Type": "application/json;charset=UTF-8",
+        "ETag": "\"1af396d4\"",
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_peajes_ids.json",
+      "url": "https://aniscopiosig-server.ani.gov.co/arcgisserver/rest/services/OpenData/DatosAbiertos/FeatureServer/4/query?f=json&where=1%3D1&returnIdsOnly=true",
+      "retrieved_at": "2026-11-27T23:21:43.871125+00:00",
+      "sha256": "97a08e401da81bcdb9b54eff0bd3bef1618e40731c2cefaecbb9387d33aade53",
+      "bytes": 796,
+      "headers": {
+        "Content-Type": "application/json;charset=UTF-8",
+        "ETag": "\"a7831310\"",
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_peajes_page_000000.json",
+      "url": "https://aniscopiosig-server.ani.gov.co/arcgisserver/rest/services/OpenData/DatosAbiertos/FeatureServer/4/query?f=json&objectIds=89612%2C89613%2C89614%2C89615%2C89616%2C89617%2C89618%2C89619%2C89620%2C89621%2C89622%2C89623%2C89624%2C89625%2C89626%2C89627%2C89628%2C89629%2C89630%2C89631%2C89632%2C89633%2C89634%2C89635%2C89636%2C89637%2C89638%2C89639%2C89640%2C89641%2C89642%2C89643%2C89644%2C89645%2C89646%2C89647%2C89648%2C89649%2C89650%2C89651%2C89652%2C89653%2C89654%2C89655%2C89656%2C89657%2C89658%2C89659%2C89660%2C89661%2C89662%2C89663%2C89664%2C89665%2C89666%2C89667%2C89668%2C89669%2C89670%2C89671%2C89672%2C89673%2C89674%2C89675%2C89676%2C89677%2C89678%2C89679%2C89680%2C89681%2C89682%2C89683%2C89684%2C89685%2C89686%2C89687%2C89688%2C89689%2C89690%2C89691%2C89692%2C89693%2C89694%2C89695%2C89696%2C89697%2C89698%2C89699%2C89700%2C89701%2C89702%2C89703%2C89704%2C89705%2C89706%2C89707%2C89708%2C89709%2C89710%2C89711&outFields=%2A&returnGeometry=true&outSR=4326",
+      "retrieved_at": "2026-11-27T23:21:44.302236+00:00",
+      "sha256": "49e4ce63ed513ec68c27f4acefcd42295b7d061475eea3ecdca0ee73fe4a04f9",
+      "bytes": 53754,
+      "headers": {
+        "Content-Type": "application/json;charset=UTF-8",
+        "ETag": "\"5da705d5\"",
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_peajes_page_000100.json",
+      "url": "https://aniscopiosig-server.ani.gov.co/arcgisserver/rest/services/OpenData/DatosAbiertos/FeatureServer/4/query?f=json&objectIds=89712%2C89713%2C89714%2C89715%2C89716%2C89717%2C89718%2C89719%2C89720%2C89721%2C89722%2C89723%2C89724%2C89725%2C89726%2C89727%2C89728%2C89729%2C89730%2C89731%2C89732%2C89733%2C89734%2C89735%2C89736&outFields=%2A&returnGeometry=true&outSR=4326",
+      "retrieved_at": "2026-11-27T23:21:45.046508+00:00",
+      "sha256": "89ee1ffb0f4fc2de630378c91318a9b6696f79b844423a537abd73f156ff4013",
+      "bytes": 14916,
+      "headers": {
+        "Content-Type": "application/json;charset=UTF-8",
+        "ETag": "\"12c3f5fe\"",
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/ani_peajes_ids_after.json",
+      "url": "https://aniscopiosig-server.ani.gov.co/arcgisserver/rest/services/OpenData/DatosAbiertos/FeatureServer/4/query?f=json&where=1%3D1&returnIdsOnly=true",
+      "retrieved_at": "2026-11-27T23:21:45.474501+00:00",
+      "sha256": "97a08e401da81bcdb9b54eff0bd3bef1618e40731c2cefaecbb9387d33aade53",
+      "bytes": 796,
+      "headers": {
+        "Content-Type": "application/json;charset=UTF-8",
+        "ETag": "\"a7831310\"",
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/invias_corredores_sample_metadata.json",
+      "url": "https://hermes2.invias.gov.co/server/rest/services/MapaCarreteras/RedVial/FeatureServer/1?f=json",
+      "retrieved_at": "2026-11-27T23:21:45.873010+00:00",
+      "sha256": "8e750eaae8d71dd214e31f5c58db9b1b4a39f72ac4fdce39da0d2a85797abcde",
+      "bytes": 24071,
+      "headers": {
+        "Content-Type": "application/json; charset=UTF-8",
+        "ETag": "\"8436d7d6bb6bd9c7614012ffbda67412295ab562a3bec62681ad9d2a9e874585\"",
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/invias_corredores_sample_ids.json",
+      "url": "https://hermes2.invias.gov.co/server/rest/services/MapaCarreteras/RedVial/FeatureServer/1/query?f=json&where=ruta+IN+%28%2790%27%2C%2780%27%2C%2788%27%29&returnIdsOnly=true",
+      "retrieved_at": "2026-11-27T23:21:46.302325+00:00",
+      "sha256": "5e4d72fd3bb4a0fb33a454ff25e06c45cf89dace8928839accca05e5f3aec7d3",
+      "bytes": 281,
+      "headers": {
+        "Content-Type": "application/json; charset=UTF-8",
+        "ETag": "\"5e4d72fd3bb4a0fb33a454ff25e06c45cf89dace8928839accca05e5f3aec7d3\"",
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/invias_corredores_sample_page_000000.json",
+      "url": "https://hermes2.invias.gov.co/server/rest/services/MapaCarreteras/RedVial/FeatureServer/1/query?f=json&objectIds=21%2C88%2C106%2C124%2C140%2C148%2C149%2C150%2C163%2C166%2C170%2C173%2C174%2C207%2C208%2C209%2C210%2C211%2C219%2C224%2C225%2C226%2C227%2C230%2C239%2C248%2C249%2C250%2C275%2C287%2C292%2C308%2C385%2C392%2C400%2C401%2C424%2C442%2C472%2C479%2C480%2C481%2C504%2C505%2C509%2C513%2C533%2C545%2C551%2C558%2C564%2C569%2C571%2C572%2C577%2C578%2C591%2C597%2C9031&outFields=%2A&returnGeometry=true&outSR=4326",
+      "retrieved_at": "2026-11-27T23:21:46.642994+00:00",
+      "sha256": "14449df7c4469211380ac243608e0b18956b1a8405bc87a13d527912d01574eb",
+      "bytes": 13910426,
+      "headers": {
+        "Content-Type": "application/json; charset=UTF-8",
+        "ETag": "\"14449df7c4469211380ac243608e0b18956b1a8405bc87a13d527912d01574eb\"",
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/invias_corredores_sample_ids_after.json",
+      "url": "https://hermes2.invias.gov.co/server/rest/services/MapaCarreteras/RedVial/FeatureServer/1/query?f=json&where=ruta+IN+%28%2790%27%2C%2780%27%2C%2788%27%29&returnIdsOnly=true",
+      "retrieved_at": "2026-11-27T23:21:49.830695+00:00",
+      "sha256": "5e4d72fd3bb4a0fb33a454ff25e06c45cf89dace8928839accca05e5f3aec7d3",
+      "bytes": 281,
+      "headers": {
+        "Content-Type": "application/json; charset=UTF-8",
+        "ETag": "\"5e4d72fd3bb4a0fb33a454ff25e06c45cf89dace8928839accca05e5f3aec7d3\"",
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/fuel_gjy9-tpph_metadata.json",
+      "url": "https://www.datos.gov.co/api/views/gjy9-tpph.json",
+      "retrieved_at": "2026-11-27T23:21:51.763372+00:00",
+      "sha256": "167f0a8744137ec695640f78dcda162b4e575c7dbd9ce41d0677df8a93375dd1",
+      "bytes": 7323,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": null,
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/fuel_gjy9-tpph_sample.json",
+      "url": "https://www.datos.gov.co/resource/gjy9-tpph.json?%24limit=2&%24order=%3Aid",
+      "retrieved_at": "2026-11-27T23:21:52.267164+00:00",
+      "sha256": "e3f0a332575c9b11387917758f123ea15cc694e1c0d33f8dd61ba1fb55e035bc",
+      "bytes": 652,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuNjgwNjNfMV8yMHlnOWF4SVE1eFMwazdhLVJBY013VWI4NjZBTQ---gzinjLY3Z28TlZ40O3TxSP6OTcqQzD--gzip--gzip\"",
+        "Last-Modified": "Sat, 31 Dec 2022 01:12:44 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/fuel_gjy9-tpph_latest.json",
+      "url": "https://www.datos.gov.co/resource/gjy9-tpph.json?%24select=max%28periodo%29+AS+latest",
+      "retrieved_at": "2026-11-27T23:21:56.220030+00:00",
+      "sha256": "3eb69a1405235d52b337b2ac40e0442d444801733f5edec7a3a4e499549c33d0",
+      "bytes": 20,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"aG90ZWwuNjgwNjNfMV8yMF92SkZWVVJPb0p4Q1pacmRzMEkyUmNwUU5Sbw-7JEykToYSPzbw8bQJiVtcjCkdno--gzip--gzip\"",
+        "Last-Modified": "Sat, 31 Dec 2022 01:12:44 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/fuel_x6id-4v3g_metadata.json",
+      "url": "https://www.datos.gov.co/api/views/x6id-4v3g.json",
+      "retrieved_at": "2026-11-27T23:21:56.650856+00:00",
+      "sha256": "d7151515d01e7517b5d7ead5c21548cd0d1bc111a86be2e194452d13a5286d9e",
+      "bytes": 6702,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": null,
+        "Last-Modified": null
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/fuel_x6id-4v3g_sample.json",
+      "url": "https://www.datos.gov.co/resource/x6id-4v3g.json?%24limit=2&%24order=%3Aid",
+      "retrieved_at": "2026-11-27T23:21:57.870159+00:00",
+      "sha256": "43fdc9c465267685f18e1637ac7c3a46527bbb3bb2fcca99a4ab5e2a31138505",
+      "bytes": 631,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"Z29sZi4xNDYzNl8xXzIwNm5FSVVCTUgxVEZia2FudGR3R1dZRE5qamJB---gzipQQqZnX4JIFc6GZOI21PPDCyZ-_A--gzip--gzip\"",
+        "Last-Modified": "Thu, 22 Nov 2018 15:55:13 GMT"
+      }
+    },
+    {
+      "path": "data/raw/20261127T232103707699Z/fuel_x6id-4v3g_latest.json",
+      "url": "https://www.datos.gov.co/resource/x6id-4v3g.json?%24select=max%28fecharegistro%29+AS+latest",
+      "retrieved_at": "2026-11-27T23:21:58.560266+00:00",
+      "sha256": "0df56d1c36772b57dae5042443935951bee541dd00f650d049aff88fd62f98ef",
+      "bytes": 39,
+      "headers": {
+        "Content-Type": "application/json;charset=utf-8",
+        "ETag": "W/\"Z29sZi4xNDYzNl8xXzIweV8wU0F2b3B1VzlxT2JxS1pualVpRFE1VU5R--gziocSFsrvSBOR08_rn4RddasRif3V---gzip\"",
+        "Last-Modified": "Thu, 22 Nov 2018 15:55:13 GMT"
+      }
+    }
+  ]
+}

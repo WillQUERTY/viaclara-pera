@@ -1,0 +1,198 @@
+{
+  "review_date": "2026-11-27",
+  "vehicle": "ordinary category I",
+  "revision_id": "81896246-5b47-5c0d-8be9-0e3befb274d2",
+  "snapshot_sha256": "01ea47c8239ab2516507276fa53119b8bba82c4d6ae4640ab4cd20f4c75d5679",
+  "source_pr_sha256": "b10f9fedd8c9dcf9a735475ce037786963f15d609f81421ecdedb1760b354726",
+  "coverage": "reviewed_crossings_only",
+  "routes": [
+    {
+      "origin": "cartagena",
+      "destination": "barranquilla",
+      "crossings": [
+        {
+          "osm_node": "12997684783",
+          "osm_label": "Peaje Bayunca",
+          "official_station": "BAYUNCA",
+          "station_id": "aa683f11-6d49-54b2-bd00-48630bf682b6",
+          "edge_id": "eafa7b7c-86ac-5c3e-982a-7258c287271f",
+          "osm_way_id": 1414467889,
+          "ani_municipality": "Clemencia",
+          "resolution_pr": "19+630",
+          "distance_to_invias_point_m": 9.9,
+          "pr_bracket": [
+            19,
+            20
+          ],
+          "distance_to_posts_m": [
+            578.7,
+            419.0
+          ],
+          "reference_id": "f6a5186b-028c-5b99-a5a0-52bde1ed1bab",
+          "amount_cop_cent": 1260000,
+          "evidence": [
+            [
+              "b6851db8-c751-55fb-9368-f4ec30f7c66c",
+              "/features/4"
+            ],
+            [
+              "2f991957-8960-5fd5-8c44-41d65f8cf8b7",
+              "/173"
+            ],
+            [
+              "a7da81c9-9d38-5cc2-8c88-a007f8817b14",
+              "node/12997684783/v2"
+            ],
+            [
+              "a7da81c9-9d38-5cc2-8c88-a007f8817b14",
+              "way/1414467889/v3"
+            ],
+            [
+              "3c705cc6-a9f9-5495-bdbf-f70406c78de3",
+              "p. 17"
+            ]
+          ]
+        },
+        {
+          "osm_node": "11432748534",
+          "osm_label": "Peaje Baranoa",
+          "official_station": "GALAPA",
+          "station_id": "8a6b6bc2-dec2-5231-8c97-18e93330aed6",
+          "edge_id": "e6b8b74f-73b7-50d1-bd14-308ae3ae84df",
+          "osm_way_id": 1212366396,
+          "ani_municipality": "Baranoa",
+          "resolution_pr": "101+651",
+          "distance_to_invias_point_m": 86.4,
+          "pr_bracket": [
+            101,
+            102
+          ],
+          "distance_to_posts_m": [
+            817.1,
+            170.4
+          ],
+          "reference_id": "82c75995-d452-5dbf-a3f1-6cb178ed5f32",
+          "amount_cop_cent": 1330000,
+          "evidence": [
+            [
+              "b6851db8-c751-55fb-9368-f4ec30f7c66c",
+              "/features/2"
+            ],
+            [
+              "2f991957-8960-5fd5-8c44-41d65f8cf8b7",
+              "/172"
+            ],
+            [
+              "a7da81c9-9d38-5cc2-8c88-a007f8817b14",
+              "node/11432748534/v3"
+            ],
+            [
+              "a7da81c9-9d38-5cc2-8c88-a007f8817b14",
+              "way/1212366396/v5"
+            ],
+            [
+              "3c705cc6-a9f9-5495-bdbf-f70406c78de3",
+              "p. 21"
+            ]
+          ]
+        }
+      ],
+      "reviewed_crossings_cop_cent": 2590000,
+      "whole_trip_tolls_cop_cent": null
+    },
+    {
+      "origin": "barranquilla",
+      "destination": "cartagena",
+      "crossings": [
+        {
+          "osm_node": "11432748533",
+          "osm_label": "Peaje Baranoa",
+          "official_station": "GALAPA",
+          "station_id": "8a6b6bc2-dec2-5231-8c97-18e93330aed6",
+          "edge_id": "4be17ce5-abec-5938-8ee7-46a938950d16",
+          "osm_way_id": 1212366393,
+          "ani_municipality": "Baranoa",
+          "resolution_pr": "101+651",
+          "distance_to_invias_point_m": 92.3,
+          "pr_bracket": [
+            101,
+            102
+          ],
+          "distance_to_posts_m": [
+            809.1,
+            174.3
+          ],
+          "reference_id": "82c75995-d452-5dbf-a3f1-6cb178ed5f32",
+          "amount_cop_cent": 1330000,
+          "evidence": [
+            [
+              "b6851db8-c751-55fb-9368-f4ec30f7c66c",
+              "/features/2"
+            ],
+            [
+              "2f991957-8960-5fd5-8c44-41d65f8cf8b7",
+              "/172"
+            ],
+            [
+              "a7da81c9-9d38-5cc2-8c88-a007f8817b14",
+              "node/11432748533/v3"
+            ],
+            [
+              "a7da81c9-9d38-5cc2-8c88-a007f8817b14",
+              "way/1212366393/v5"
+            ],
+            [
+              "3c705cc6-a9f9-5495-bdbf-f70406c78de3",
+              "p. 21"
+            ]
+          ]
+        },
+        {
+          "osm_node": "2965267638",
+          "osm_label": "Peaje Bayunca",
+          "official_station": "BAYUNCA",
+          "station_id": "aa683f11-6d49-54b2-bd00-48630bf682b6",
+          "edge_id": "be45b1ac-930a-5d41-8ced-42d95798b529",
+          "osm_way_id": 1414467890,
+          "ani_municipality": "Clemencia",
+          "resolution_pr": "19+630",
+          "distance_to_invias_point_m": 4.8,
+          "pr_bracket": [
+            19,
+            20
+          ],
+          "distance_to_posts_m": [
+            578.7,
+            419.2
+          ],
+          "reference_id": "f6a5186b-028c-5b99-a5a0-52bde1ed1bab",
+          "amount_cop_cent": 1260000,
+          "evidence": [
+            [
+              "b6851db8-c751-55fb-9368-f4ec30f7c66c",
+              "/features/4"
+            ],
+            [
+              "2f991957-8960-5fd5-8c44-41d65f8cf8b7",
+              "/173"
+            ],
+            [
+              "a7da81c9-9d38-5cc2-8c88-a007f8817b14",
+              "node/2965267638/v6"
+            ],
+            [
+              "a7da81c9-9d38-5cc2-8c88-a007f8817b14",
+              "way/1414467890/v3"
+            ],
+            [
+              "3c705cc6-a9f9-5495-bdbf-f70406c78de3",
+              "p. 17"
+            ]
+          ]
+        }
+      ],
+      "reviewed_crossings_cop_cent": 2590000,
+      "whole_trip_tolls_cop_cent": null
+    }
+  ]
+}

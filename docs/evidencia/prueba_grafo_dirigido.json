@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "revision_id": "81896246-5b47-5c0d-8be9-0e3befb274d2",
+  "repeated_import": true,
+  "domain_row_counts_unchanged": true,
+  "snapshot_file_sha256_unchanged": true,
+  "counts_after_repeat": {
+    "source_document": 59,
+    "source_record": 21565,
+    "import_batch": 4,
+    "routing_revision": 4,
+    "revision_node": 28074,
+    "revision_edge": 49599,
+    "revision_forbidden_path": 1374,
+    "revision_forbidden_path_step": 2853,
+    "station_observation": 335
+  },
+  "native_ctest": "Test project C:/repos/pera_mobile/.local/routing_build\n    Start 1: routing_core\n1/1 Test #1: routing_core .....................   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.01 sec\n",
+  "python_suite_tests_passed": 62,
+  "native_random_differential_queries_passed": 300,
+  "approved_tariff_references_retained": 5,
+  "active_graph_edges": 0,
+  "sqlite_integrity": "ok",
+  "foreign_key_errors": []
+}

@@ -1,0 +1,19 @@
+{
+  "capture_id": "osm_directed_20261128T003133389101Z",
+  "query": "[out:json][timeout:40];\nway[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|unclassified|motorway_link|trunk_link|primary_link|secondary_link|tertiary_link)$\"](10.30,-75.60,11.10,-74.72)->.roads;\nrel(bw.roads)[\"type\"=\"restriction\"]->.restrictions;\n(.roads;.restrictions;);\n(._;>;);\nout meta;\n",
+  "purpose": "directed pilot experiment; source claims, not legal certification",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL-1.0",
+  "evidence": [
+    {
+      "path": "data/raw/osm_directed_20261128T003133389101Z/network.json",
+      "source_url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A40%5D%3B%0Away%5B%22highway%22~%22%5E%28motorway%7Ctrunk%7Cprimary%7Csecondary%7Ctertiary%7Cunclassified%7Cmotorway_link%7Ctrunk_link%7Cprimary_link%7Csecondary_link%7Ctertiary_link%29%24%22%5D%2810.30%2C-75.60%2C11.10%2C-74.72%29-%3E.roads%3B%0Arel%28bw.roads%29%5B%22type%22%3D%22restriction%22%5D-%3E.restrictions%3B%0A%28.roads%3B.restrictions%3B%29%3B%0A%28._%3B%3E%3B%29%3B%0Aout+meta%3B%0A",
+      "retrieved_at": "2026-11-28T00:31:53.332997+00:00",
+      "sha256": "d8ed3950c2fedef7829eecdff3a94164c28956a9ca9f3e0205326062e9479179",
+      "bytes": 23619866,
+      "source_data_timestamp": "2026-11-28T00:31:15Z",
+      "remark": null
+    }
+  ],
+  "errors": []
+}

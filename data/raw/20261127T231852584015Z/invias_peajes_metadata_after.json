@@ -1,0 +1,3071 @@
+{
+  "id" : "68qj-5xux",
+  "name" : "Peajes",
+  "assetType" : "dataset",
+  "attribution" : "Instituto Nacional de Vías - INVÍAS, Bogotá D.C.",
+  "attributionLink" : "https://inviasopendata-invias.opendata.arcgis.com/datasets/invias::peajes-1/about",
+  "averageRating" : 0,
+  "category" : "Transporte",
+  "createdAt" : 1729266757,
+  "description" : "Peajes registrados sobre La Red Vial Nacional",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 4898,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "CC_40_BY_SA",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 40912953,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1729270910,
+  "publicationGroup" : 19669743,
+  "publicationStage" : "published",
+  "resourceName" : "Peajes_Geo",
+  "rowsUpdatedAt" : 1795100437,
+  "rowsUpdatedBy" : "ajp8-pk3v",
+  "tableId" : 19669743,
+  "totalTimesRated" : 0,
+  "viewCount" : 6905,
+  "viewLastModified" : 1795100434,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1738792444,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6731113,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1738678059,
+    "targetAudience" : "public",
+    "workflowId" : 2188,
+    "reviewer" : {
+      "id" : "r4qn-dwdd",
+      "displayName" : "Ministerio de Tecnologías de la Información y las Comunicaciones - Datos Abiertos"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1738792444,
+      "failureCount" : 0,
+      "startedAt" : 1738792444,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "e4g7-dtub",
+      "displayName" : "Instituto Nacional de Vías"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 600663874,
+    "name" : "point",
+    "dataTypeName" : "point",
+    "description" : "Coordenadas",
+    "fieldName" : "point",
+    "position" : 1,
+    "renderTypeName" : "point",
+    "tableColumnId" : 155226971,
+    "cachedContents" : {
+      "non_null" : "179",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -73.553398, 5.07724900000005 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.320053, 9.31889100000006 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.8947039999999, 7.63328800000005 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -72.943748, 4.67860900000005 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.8611529999999, 4.19209900000004 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -77.284452436, 1.42545608200004 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.271805, 4.53745200000003 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.839882, 5.03128500000003 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.8370609899999, 10.8821750000001 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.243039628, 6.12460709800007 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.6846173499999, 5.20310293600005 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.700684, 2.14288500000004 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -72.8350139999999, 4.11271500000004 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.72142, 4.20004800000004 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -72.484164639, 7.86745647200007 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.050087, 4.30042600000007 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.5059221819999, 10.383016105 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.3366643319999, 10.9771881520001 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.6164449999999, 4.93954600000006 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.505280332, 5.12551851000006 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      } ],
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : { }
+  }, {
+    "id" : 600663866,
+    "name" : "Nombre Peaje",
+    "dataTypeName" : "text",
+    "description" : "Nombre del Peaje",
+    "fieldName" : "nombre_peaje",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155226963,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "ZARAGOZA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "SAN PEDRO",
+        "count" : "2"
+      }, {
+        "item" : "MEDIACANOA",
+        "count" : "1"
+      }, {
+        "item" : "LA URIBE",
+        "count" : "1"
+      }, {
+        "item" : "Oiba",
+        "count" : "1"
+      }, {
+        "item" : "IRACÁ",
+        "count" : "1"
+      }, {
+        "item" : "Las Palmas",
+        "count" : "1"
+      }, {
+        "item" : "LEBRIJA",
+        "count" : "1"
+      }, {
+        "item" : "Toro",
+        "count" : "1"
+      }, {
+        "item" : "Cerritos II",
+        "count" : "1"
+      }, {
+        "item" : "Los Garzones II",
+        "count" : "1"
+      }, {
+        "item" : "Puerto Triunfo",
+        "count" : "1"
+      }, {
+        "item" : "CENCAR",
+        "count" : "1"
+      }, {
+        "item" : "LA GÓMEZ",
+        "count" : "1"
+      }, {
+        "item" : "GUAYABAL",
+        "count" : "1"
+      }, {
+        "item" : "Arcabuco",
+        "count" : "1"
+      }, {
+        "item" : "TRAPICHE",
+        "count" : "1"
+      }, {
+        "item" : "NUEVO SALTO",
+        "count" : "1"
+      }, {
+        "item" : "EL PLACER",
+        "count" : "1"
+      }, {
+        "item" : "LA LIZAMA",
+        "count" : "1"
+      }, {
+        "item" : "EL EBANAL",
+        "count" : "1"
+      } ],
+      "smallest" : "ABURRA",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : { }
+  }, {
+    "id" : 600663875,
+    "name" : "Ubicación",
+    "dataTypeName" : "text",
+    "description" : "Ubicación",
+    "fieldName" : "ubicaci_n",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155226972,
+    "cachedContents" : {
+      "non_null" : "163",
+      "largest" : "Villeta - Puerto Salgar",
+      "null" : "16",
+      "top" : [ {
+        "item" : "Vía Ubate Puente Nacional  Km 66+200 Jurisdicción Saboyá",
+        "count" : "2"
+      }, {
+        "item" : "KM 03+450 RUTA 2511 -  vía Medellin - La Costa",
+        "count" : "2"
+      }, {
+        "item" : "Tramo que cubre:Vía Rincón Hondo - Agustín Codazzi",
+        "count" : "2"
+      }, {
+        "item" : "Vía Planeta Rica - Sincelejo Km 26 + 300",
+        "count" : "2"
+      }, {
+        "item" : "Variante Mamonal - Gambote",
+        "count" : "2"
+      }, {
+        "item" : "Via Sogamoso Yopal Km 8+900  Jurisdiccion Sogamoso",
+        "count" : "2"
+      }, {
+        "item" : "Mediacanoa - Ansermanuevo",
+        "count" : "2"
+      }, {
+        "item" : "Km 14 Vía Aguasclaras – Ocaña",
+        "count" : "2"
+      }, {
+        "item" : "Vía Monteria - Lorica Km. 1 más 320 metros",
+        "count" : "2"
+      }, {
+        "item" : "Cogua – Tausa Km 40+000",
+        "count" : "2"
+      }, {
+        "item" : "Vía Puente Nacional – San Gil Km 62+950",
+        "count" : "2"
+      }, {
+        "item" : "Vía Cauyá - El Palo",
+        "count" : "2"
+      }, {
+        "item" : "Vía Andalucía – Y de Cerritos PR2506 Km 86",
+        "count" : "2"
+      }, {
+        "item" : "Tramo que cubre:Vía Aguztín Codazzi - San Diego",
+        "count" : "2"
+      }, {
+        "item" : "KM 03+100 RUTA 6005 Via Santuario - Puerto Triunfo",
+        "count" : "2"
+      }, {
+        "item" : "Soacha – Girardot Km 52",
+        "count" : "1"
+      }, {
+        "item" : "Km 60+00 y 68+00 Ruta 9005 Troncal de Occidente",
+        "count" : "1"
+      }, {
+        "item" : "Vía Villavicencio – Puente Susumuco Km 78+020",
+        "count" : "1"
+      }, {
+        "item" : "KM 01+200 RUTA 2512 -  Via Medellin - La Costa",
+        "count" : "1"
+      }, {
+        "item" : "KM 50 Vía Barranquilla – Santa Marta",
+        "count" : "1"
+      } ],
+      "smallest" : "Antioquia - Zaragoza",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : { }
+  }, {
+    "id" : 600663855,
+    "name" : "Sector",
+    "dataTypeName" : "text",
+    "description" : "Sector",
+    "fieldName" : "sector",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155226952,
+    "cachedContents" : {
+      "non_null" : "175",
+      "largest" : "Yumbo - Mediacanoa",
+      "null" : "4",
+      "top" : [ {
+        "item" : "San Roque - La Paz",
+        "count" : "4"
+      }, {
+        "item" : "San Gil - Bucaramanga",
+        "count" : "4"
+      }, {
+        "item" : "Cali - Palmira - Buga",
+        "count" : "3"
+      }, {
+        "item" : "Bogotá - Ubaté",
+        "count" : "3"
+      }, {
+        "item" : "Medellìn - Hoyo Rico",
+        "count" : "3"
+      }, {
+        "item" : "Caucasia - Planeta Rica",
+        "count" : "3"
+      }, {
+        "item" : "Cartagena - Lomita Arena",
+        "count" : "3"
+      }, {
+        "item" : "El Santuario - Cruce Ruta 45 (Caño Alegre)",
+        "count" : "2"
+      }, {
+        "item" : "Ye de Granada - Paso por el Puente sobre el Río Ocoa",
+        "count" : "2"
+      }, {
+        "item" : "Cauyá - La Felisa",
+        "count" : "2"
+      }, {
+        "item" : "Cruz del Viso - Cartagena",
+        "count" : "2"
+      }, {
+        "item" : "Río Negro - San Alberto",
+        "count" : "2"
+      }, {
+        "item" : "Bogotá (Los Patios) - Guasca",
+        "count" : "2"
+      }, {
+        "item" : "Girardot - Silvania - Bogotá (Bosa)",
+        "count" : "2"
+      }, {
+        "item" : "La Victoria - Cartago - Cerritos",
+        "count" : "2"
+      }, {
+        "item" : "Río Ermitaño - La Lizama",
+        "count" : "2"
+      }, {
+        "item" : "Bogotá (El Portal) - Villavicencio",
+        "count" : "2"
+      }, {
+        "item" : "Neiva - Natagaima",
+        "count" : "2"
+      }, {
+        "item" : "Puente Nacional - San Gil",
+        "count" : "2"
+      }, {
+        "item" : "Cumaral - Barranca de Upía",
+        "count" : "2"
+      } ],
+      "smallest" : "Aguaclara - Río de Oro",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : { }
+  }, {
+    "id" : 600663840,
+    "name" : "Sentido",
+    "dataTypeName" : "text",
+    "description" : "Sentido",
+    "fieldName" : "sentido",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155226937,
+    "cachedContents" : {
+      "non_null" : "163",
+      "largest" : "Suroeste Tramo que cubre: Bolombolo - Camilo C",
+      "null" : "16",
+      "top" : [ {
+        "item" : "Ambos sentidos de circulación",
+        "count" : "29"
+      }, {
+        "item" : "Sur – Norte",
+        "count" : "18"
+      }, {
+        "item" : "Aplica en ambos sentidos de circulación",
+        "count" : "14"
+      }, {
+        "item" : "Sur - Norte // Norte - Sur",
+        "count" : "10"
+      }, {
+        "item" : "Norte – Sur",
+        "count" : "9"
+      }, {
+        "item" : "Aplica en ambos sentidos",
+        "count" : "8"
+      }, {
+        "item" : "Aplica en ambos sentido de circulación",
+        "count" : "7"
+      }, {
+        "item" : "Sur – Norte // Norte – Sur",
+        "count" : "5"
+      }, {
+        "item" : "Bidireccional",
+        "count" : "5"
+      }, {
+        "item" : "Sur - Norte",
+        "count" : "4"
+      }, {
+        "item" : "Norte – Sur  / Sur - Norte",
+        "count" : "4"
+      }, {
+        "item" : "Oriente",
+        "count" : "4"
+      }, {
+        "item" : "Norte - Sur",
+        "count" : "3"
+      }, {
+        "item" : "Occidente – Oriente // Oriente – Occidente",
+        "count" : "3"
+      }, {
+        "item" : "Norte – Sur – Norte",
+        "count" : "2"
+      }, {
+        "item" : "Norte - Sur. Sur - Norte",
+        "count" : "2"
+      }, {
+        "item" : "Occidente - Oriente // Oriente - Occidente",
+        "count" : "2"
+      }, {
+        "item" : "Norte - Sur // Sur Norte",
+        "count" : "2"
+      }, {
+        "item" : "Sur",
+        "count" : "2"
+      }, {
+        "item" : "Norte",
+        "count" : "2"
+      } ],
+      "smallest" : "Ambos sentido de circulación",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : { }
+  }, {
+    "id" : 600663869,
+    "name" : "Poste de Referencia PR",
+    "dataTypeName" : "number",
+    "description" : "Poste de Referencia",
+    "fieldName" : "poste_de_referencia_pr",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226966,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "24200",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "36"
+      }, {
+        "item" : "1",
+        "count" : "6"
+      }, {
+        "item" : "3",
+        "count" : "6"
+      }, {
+        "item" : "6",
+        "count" : "5"
+      }, {
+        "item" : "11",
+        "count" : "5"
+      }, {
+        "item" : "5",
+        "count" : "5"
+      }, {
+        "item" : "17",
+        "count" : "4"
+      }, {
+        "item" : "21",
+        "count" : "4"
+      }, {
+        "item" : "9",
+        "count" : "4"
+      }, {
+        "item" : "16",
+        "count" : "3"
+      }, {
+        "item" : "4",
+        "count" : "3"
+      }, {
+        "item" : "50",
+        "count" : "3"
+      }, {
+        "item" : "7",
+        "count" : "3"
+      }, {
+        "item" : "63",
+        "count" : "3"
+      }, {
+        "item" : "15",
+        "count" : "3"
+      }, {
+        "item" : "61",
+        "count" : "3"
+      }, {
+        "item" : "2",
+        "count" : "3"
+      }, {
+        "item" : "26",
+        "count" : "3"
+      }, {
+        "item" : "13",
+        "count" : "3"
+      }, {
+        "item" : "40",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663854,
+    "name" : "Distancia PR",
+    "dataTypeName" : "number",
+    "description" : "Distancia al Poste de Referencia",
+    "fieldName" : "distancia_pr",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226951,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "6493",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "45"
+      }, {
+        "item" : "300",
+        "count" : "6"
+      }, {
+        "item" : "600",
+        "count" : "4"
+      }, {
+        "item" : "100",
+        "count" : "3"
+      }, {
+        "item" : "200",
+        "count" : "3"
+      }, {
+        "item" : "500",
+        "count" : "2"
+      }, {
+        "item" : "900",
+        "count" : "2"
+      }, {
+        "item" : "150",
+        "count" : "2"
+      }, {
+        "item" : "250",
+        "count" : "2"
+      }, {
+        "item" : "240",
+        "count" : "2"
+      }, {
+        "item" : "320",
+        "count" : "2"
+      }, {
+        "item" : "175",
+        "count" : "2"
+      }, {
+        "item" : "551",
+        "count" : "1"
+      }, {
+        "item" : "448",
+        "count" : "1"
+      }, {
+        "item" : "295",
+        "count" : "1"
+      }, {
+        "item" : "1314",
+        "count" : "1"
+      }, {
+        "item" : "323",
+        "count" : "1"
+      }, {
+        "item" : "672",
+        "count" : "1"
+      }, {
+        "item" : "177",
+        "count" : "1"
+      }, {
+        "item" : "723",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663837,
+    "name" : "Telefono Grúa",
+    "dataTypeName" : "text",
+    "description" : "Telefono de la Grua",
+    "fieldName" : "telefono_gr_a",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155226934,
+    "cachedContents" : {
+      "non_null" : "170",
+      "largest" : "Por Definir",
+      "null" : "9",
+      "top" : [ {
+        "item" : "Por Definir",
+        "count" : "46"
+      }, {
+        "item" : "018000945566 Opción 1",
+        "count" : "6"
+      }, {
+        "item" : "3138176567 #850",
+        "count" : "6"
+      }, {
+        "item" : "3216177100",
+        "count" : "6"
+      }, {
+        "item" : "3123060332 - 3105851322 -3105851325 y #713",
+        "count" : "4"
+      }, {
+        "item" : "3184095455 – 3182406622",
+        "count" : "4"
+      }, {
+        "item" : "3212057227",
+        "count" : "4"
+      }, {
+        "item" : "(5) 728 85 43",
+        "count" : "4"
+      }, {
+        "item" : "(57) (5)6609002 - 6607822 - 6609125",
+        "count" : "4"
+      }, {
+        "item" : "3178942293  - 018000180818",
+        "count" : "3"
+      }, {
+        "item" : "676 06 52",
+        "count" : "3"
+      }, {
+        "item" : "(322 384 5814) este número también sirve para solicitar ambulancia",
+        "count" : "3"
+      }, {
+        "item" : "3219738507",
+        "count" : "3"
+      }, {
+        "item" : "667 10 30",
+        "count" : "3"
+      }, {
+        "item" : "018000977330 - 3114803629",
+        "count" : "3"
+      }, {
+        "item" : "3106303030 - 3106328761",
+        "count" : "2"
+      }, {
+        "item" : "350 666-6375 - 350666-6386",
+        "count" : "2"
+      }, {
+        "item" : "(4) 4446178 - 2228085 - 4602225",
+        "count" : "2"
+      }, {
+        "item" : "3104224687 - 3117872339 - 3117903187",
+        "count" : "2"
+      }, {
+        "item" : "(578) 668 49 90-91",
+        "count" : "2"
+      } ],
+      "smallest" : "018000423780 – 3219738470",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : { }
+  }, {
+    "id" : 600663834,
+    "name" : "Telefono Peaje",
+    "dataTypeName" : "text",
+    "description" : "Telefono del Peaje",
+    "fieldName" : "telefono_peaje",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155226931,
+    "cachedContents" : {
+      "non_null" : "171",
+      "largest" : "Por Definir",
+      "null" : "8",
+      "top" : [ {
+        "item" : "Por Definir",
+        "count" : "35"
+      }, {
+        "item" : "(6) 3282720",
+        "count" : "6"
+      }, {
+        "item" : "3124964386",
+        "count" : "4"
+      }, {
+        "item" : "3153340727 – 3174340907 - 3502621485",
+        "count" : "3"
+      }, {
+        "item" : "3219738507",
+        "count" : "3"
+      }, {
+        "item" : "3168341260",
+        "count" : "3"
+      }, {
+        "item" : "(57) (5)6609002 - 6607822 - 6609125",
+        "count" : "3"
+      }, {
+        "item" : "3219738470",
+        "count" : "2"
+      }, {
+        "item" : "3173673153",
+        "count" : "2"
+      }, {
+        "item" : "6760652  Opc 1 - 3125194023 – 3125196546",
+        "count" : "2"
+      }, {
+        "item" : "3106328761",
+        "count" : "2"
+      }, {
+        "item" : "3506666383 - 3506666384 - 3506666385",
+        "count" : "2"
+      }, {
+        "item" : "3155602442",
+        "count" : "2"
+      }, {
+        "item" : "3138863287",
+        "count" : "2"
+      }, {
+        "item" : "(4) 4446178 - 2228085 - 4602225",
+        "count" : "2"
+      }, {
+        "item" : "3143300807 - (5) 7288542 /43",
+        "count" : "2"
+      }, {
+        "item" : "3104224687 - 3117872339 - 3117903187",
+        "count" : "2"
+      }, {
+        "item" : "320 995 5541",
+        "count" : "2"
+      }, {
+        "item" : "3212057230",
+        "count" : "2"
+      }, {
+        "item" : "3162954845",
+        "count" : "2"
+      } ],
+      "smallest" : "018000518427  - 408-08-42 - 3860085",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : { }
+  }, {
+    "id" : 600663835,
+    "name" : "URL Foto",
+    "dataTypeName" : "url",
+    "description" : "Link Foto",
+    "fieldName" : "url_foto",
+    "position" : 10,
+    "renderTypeName" : "url",
+    "tableColumnId" : 155226932,
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 600663862,
+    "name" : "Categoria I",
+    "dataTypeName" : "number",
+    "description" : "Categoría I",
+    "fieldName" : "categoria_i",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226959,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "23000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "12800",
+        "count" : "10"
+      }, {
+        "item" : "0",
+        "count" : "9"
+      }, {
+        "item" : "12300",
+        "count" : "7"
+      }, {
+        "item" : "16100",
+        "count" : "7"
+      }, {
+        "item" : "14600",
+        "count" : "7"
+      }, {
+        "item" : "11000",
+        "count" : "6"
+      }, {
+        "item" : "12700",
+        "count" : "6"
+      }, {
+        "item" : "13000",
+        "count" : "5"
+      }, {
+        "item" : "6400",
+        "count" : "5"
+      }, {
+        "item" : "11100",
+        "count" : "5"
+      }, {
+        "item" : "13700",
+        "count" : "4"
+      }, {
+        "item" : "10300",
+        "count" : "4"
+      }, {
+        "item" : "13300",
+        "count" : "4"
+      }, {
+        "item" : "13500",
+        "count" : "4"
+      }, {
+        "item" : "12400",
+        "count" : "4"
+      }, {
+        "item" : "10500",
+        "count" : "4"
+      }, {
+        "item" : "15700",
+        "count" : "3"
+      }, {
+        "item" : "11200",
+        "count" : "3"
+      }, {
+        "item" : "7900",
+        "count" : "3"
+      }, {
+        "item" : "14800",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663833,
+    "name" : "Categoria II",
+    "dataTypeName" : "number",
+    "description" : "Categoría II",
+    "fieldName" : "categoria_ii",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226930,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "48500",
+      "null" : "0",
+      "top" : [ {
+        "item" : "14600",
+        "count" : "9"
+      }, {
+        "item" : "11400",
+        "count" : "8"
+      }, {
+        "item" : "13700",
+        "count" : "8"
+      }, {
+        "item" : "13300",
+        "count" : "8"
+      }, {
+        "item" : "0",
+        "count" : "8"
+      }, {
+        "item" : "13600",
+        "count" : "5"
+      }, {
+        "item" : "17500",
+        "count" : "4"
+      }, {
+        "item" : "19000",
+        "count" : "4"
+      }, {
+        "item" : "23700",
+        "count" : "4"
+      }, {
+        "item" : "13500",
+        "count" : "4"
+      }, {
+        "item" : "19400",
+        "count" : "3"
+      }, {
+        "item" : "12300",
+        "count" : "3"
+      }, {
+        "item" : "21300",
+        "count" : "3"
+      }, {
+        "item" : "16400",
+        "count" : "3"
+      }, {
+        "item" : "23100",
+        "count" : "3"
+      }, {
+        "item" : "23200",
+        "count" : "3"
+      }, {
+        "item" : "14900",
+        "count" : "3"
+      }, {
+        "item" : "17000",
+        "count" : "3"
+      }, {
+        "item" : "17200",
+        "count" : "2"
+      }, {
+        "item" : "25300",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663838,
+    "name" : "Categoria III",
+    "dataTypeName" : "number",
+    "description" : "Categoría III",
+    "fieldName" : "categoria_iii",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226935,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "52100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "13"
+      }, {
+        "item" : "29300",
+        "count" : "10"
+      }, {
+        "item" : "35300",
+        "count" : "6"
+      }, {
+        "item" : "35200",
+        "count" : "5"
+      }, {
+        "item" : "25400",
+        "count" : "5"
+      }, {
+        "item" : "13500",
+        "count" : "5"
+      }, {
+        "item" : "29800",
+        "count" : "5"
+      }, {
+        "item" : "21300",
+        "count" : "4"
+      }, {
+        "item" : "17500",
+        "count" : "4"
+      }, {
+        "item" : "23700",
+        "count" : "4"
+      }, {
+        "item" : "15300",
+        "count" : "4"
+      }, {
+        "item" : "24700",
+        "count" : "3"
+      }, {
+        "item" : "39500",
+        "count" : "3"
+      }, {
+        "item" : "15200",
+        "count" : "3"
+      }, {
+        "item" : "31500",
+        "count" : "3"
+      }, {
+        "item" : "30900",
+        "count" : "3"
+      }, {
+        "item" : "16200",
+        "count" : "3"
+      }, {
+        "item" : "24200",
+        "count" : "3"
+      }, {
+        "item" : "24400",
+        "count" : "3"
+      }, {
+        "item" : "8200",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663848,
+    "name" : "Categoria IV",
+    "dataTypeName" : "number",
+    "description" : "Categoría IV",
+    "fieldName" : "categoria_iv",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226945,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "81100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "37200",
+        "count" : "8"
+      }, {
+        "item" : "0",
+        "count" : "7"
+      }, {
+        "item" : "46000",
+        "count" : "6"
+      }, {
+        "item" : "23700",
+        "count" : "5"
+      }, {
+        "item" : "37900",
+        "count" : "5"
+      }, {
+        "item" : "31800",
+        "count" : "5"
+      }, {
+        "item" : "43600",
+        "count" : "5"
+      }, {
+        "item" : "17500",
+        "count" : "4"
+      }, {
+        "item" : "24100",
+        "count" : "4"
+      }, {
+        "item" : "21300",
+        "count" : "4"
+      }, {
+        "item" : "30300",
+        "count" : "3"
+      }, {
+        "item" : "36200",
+        "count" : "3"
+      }, {
+        "item" : "15900",
+        "count" : "3"
+      }, {
+        "item" : "30800",
+        "count" : "3"
+      }, {
+        "item" : "15600",
+        "count" : "3"
+      }, {
+        "item" : "41200",
+        "count" : "3"
+      }, {
+        "item" : "32200",
+        "count" : "3"
+      }, {
+        "item" : "47300",
+        "count" : "3"
+      }, {
+        "item" : "51100",
+        "count" : "2"
+      }, {
+        "item" : "26000",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663842,
+    "name" : "Categoria V",
+    "dataTypeName" : "number",
+    "description" : "Categoría V",
+    "fieldName" : "categoria_v",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226939,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "109100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "42600",
+        "count" : "7"
+      }, {
+        "item" : "41800",
+        "count" : "7"
+      }, {
+        "item" : "0",
+        "count" : "6"
+      }, {
+        "item" : "42900",
+        "count" : "6"
+      }, {
+        "item" : "53000",
+        "count" : "6"
+      }, {
+        "item" : "51100",
+        "count" : "5"
+      }, {
+        "item" : "42100",
+        "count" : "5"
+      }, {
+        "item" : "35200",
+        "count" : "4"
+      }, {
+        "item" : "42700",
+        "count" : "4"
+      }, {
+        "item" : "36200",
+        "count" : "4"
+      }, {
+        "item" : "63700",
+        "count" : "3"
+      }, {
+        "item" : "47800",
+        "count" : "3"
+      }, {
+        "item" : "49000",
+        "count" : "3"
+      }, {
+        "item" : "24700",
+        "count" : "3"
+      }, {
+        "item" : "46300",
+        "count" : "3"
+      }, {
+        "item" : "36800",
+        "count" : "3"
+      }, {
+        "item" : "55600",
+        "count" : "3"
+      }, {
+        "item" : "44800",
+        "count" : "2"
+      }, {
+        "item" : "48200",
+        "count" : "2"
+      }, {
+        "item" : "58600",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663861,
+    "name" : "Categoria VI",
+    "dataTypeName" : "number",
+    "description" : "Categoría VI",
+    "fieldName" : "categoria_vi",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226958,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "145500",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "92"
+      }, {
+        "item" : "53200",
+        "count" : "4"
+      }, {
+        "item" : "67800",
+        "count" : "4"
+      }, {
+        "item" : "56600",
+        "count" : "4"
+      }, {
+        "item" : "54000",
+        "count" : "3"
+      }, {
+        "item" : "69600",
+        "count" : "3"
+      }, {
+        "item" : "58000",
+        "count" : "3"
+      }, {
+        "item" : "45900",
+        "count" : "3"
+      }, {
+        "item" : "54500",
+        "count" : "2"
+      }, {
+        "item" : "64500",
+        "count" : "2"
+      }, {
+        "item" : "80300",
+        "count" : "2"
+      }, {
+        "item" : "72100",
+        "count" : "2"
+      }, {
+        "item" : "36000",
+        "count" : "2"
+      }, {
+        "item" : "37600",
+        "count" : "2"
+      }, {
+        "item" : "53700",
+        "count" : "2"
+      }, {
+        "item" : "90600",
+        "count" : "2"
+      }, {
+        "item" : "63300",
+        "count" : "2"
+      }, {
+        "item" : "61500",
+        "count" : "2"
+      }, {
+        "item" : "74600",
+        "count" : "2"
+      }, {
+        "item" : "61600",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663863,
+    "name" : "Categoria VII",
+    "dataTypeName" : "number",
+    "description" : "Categoría VII",
+    "fieldName" : "categoria_vii",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226960,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "161600",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "96"
+      }, {
+        "item" : "71400",
+        "count" : "5"
+      }, {
+        "item" : "61600",
+        "count" : "4"
+      }, {
+        "item" : "78000",
+        "count" : "4"
+      }, {
+        "item" : "77700",
+        "count" : "3"
+      }, {
+        "item" : "67100",
+        "count" : "3"
+      }, {
+        "item" : "70300",
+        "count" : "3"
+      }, {
+        "item" : "59900",
+        "count" : "3"
+      }, {
+        "item" : "36100",
+        "count" : "2"
+      }, {
+        "item" : "53700",
+        "count" : "2"
+      }, {
+        "item" : "61900",
+        "count" : "2"
+      }, {
+        "item" : "42400",
+        "count" : "2"
+      }, {
+        "item" : "55000",
+        "count" : "2"
+      }, {
+        "item" : "49700",
+        "count" : "2"
+      }, {
+        "item" : "70100",
+        "count" : "2"
+      }, {
+        "item" : "61800",
+        "count" : "2"
+      }, {
+        "item" : "96200",
+        "count" : "2"
+      }, {
+        "item" : "70200",
+        "count" : "2"
+      }, {
+        "item" : "85200",
+        "count" : "2"
+      }, {
+        "item" : "71000",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663846,
+    "name" : "Categoria VIII",
+    "dataTypeName" : "number",
+    "description" : "Categoría VIII",
+    "fieldName" : "categoria_viii",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226943,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "8500",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "177"
+      }, {
+        "item" : "8500",
+        "count" : "1"
+      }, {
+        "item" : "5800",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663867,
+    "name" : "Categoria IX",
+    "dataTypeName" : "number",
+    "description" : "Categoría IX",
+    "fieldName" : "categoria_ix",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226964,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "8000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "178"
+      }, {
+        "item" : "8000",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663843,
+    "name" : "Categoria E",
+    "dataTypeName" : "number",
+    "description" : "Categoría E",
+    "fieldName" : "categoria_e",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226940,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "6100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "172"
+      }, {
+        "item" : "2600",
+        "count" : "2"
+      }, {
+        "item" : "6100",
+        "count" : "1"
+      }, {
+        "item" : "3000",
+        "count" : "1"
+      }, {
+        "item" : "700",
+        "count" : "1"
+      }, {
+        "item" : "2900",
+        "count" : "1"
+      }, {
+        "item" : "3500",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663839,
+    "name" : "Categoria EAE",
+    "dataTypeName" : "number",
+    "description" : "Categoría EAE",
+    "fieldName" : "categoria_eae",
+    "position" : 21,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226936,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "0",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "179"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663847,
+    "name" : "Categoria EC",
+    "dataTypeName" : "number",
+    "description" : "Categoría EC",
+    "fieldName" : "categoria_ec",
+    "position" : 22,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226944,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "7500",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "166"
+      }, {
+        "item" : "7100",
+        "count" : "8"
+      }, {
+        "item" : "7500",
+        "count" : "4"
+      }, {
+        "item" : "6600",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663871,
+    "name" : "Categoria EIE",
+    "dataTypeName" : "number",
+    "description" : "Categoría EIE",
+    "fieldName" : "categoria_eie",
+    "position" : 23,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226968,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "7900",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "137"
+      }, {
+        "item" : "4800",
+        "count" : "5"
+      }, {
+        "item" : "4600",
+        "count" : "4"
+      }, {
+        "item" : "7900",
+        "count" : "3"
+      }, {
+        "item" : "4100",
+        "count" : "2"
+      }, {
+        "item" : "4700",
+        "count" : "2"
+      }, {
+        "item" : "5900",
+        "count" : "2"
+      }, {
+        "item" : "3600",
+        "count" : "2"
+      }, {
+        "item" : "2700",
+        "count" : "2"
+      }, {
+        "item" : "3200",
+        "count" : "2"
+      }, {
+        "item" : "5100",
+        "count" : "1"
+      }, {
+        "item" : "400",
+        "count" : "1"
+      }, {
+        "item" : "2400",
+        "count" : "1"
+      }, {
+        "item" : "5200",
+        "count" : "1"
+      }, {
+        "item" : "4900",
+        "count" : "1"
+      }, {
+        "item" : "1600",
+        "count" : "1"
+      }, {
+        "item" : "2900",
+        "count" : "1"
+      }, {
+        "item" : "2100",
+        "count" : "1"
+      }, {
+        "item" : "3300",
+        "count" : "1"
+      }, {
+        "item" : "2300",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663845,
+    "name" : "Categoria IE",
+    "dataTypeName" : "number",
+    "description" : "Categoría IE",
+    "fieldName" : "categoria_ie",
+    "position" : 24,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226942,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "14000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "86"
+      }, {
+        "item" : "500",
+        "count" : "5"
+      }, {
+        "item" : "2700",
+        "count" : "4"
+      }, {
+        "item" : "2400",
+        "count" : "4"
+      }, {
+        "item" : "5500",
+        "count" : "4"
+      }, {
+        "item" : "1600",
+        "count" : "4"
+      }, {
+        "item" : "8400",
+        "count" : "3"
+      }, {
+        "item" : "3700",
+        "count" : "3"
+      }, {
+        "item" : "2300",
+        "count" : "3"
+      }, {
+        "item" : "4700",
+        "count" : "3"
+      }, {
+        "item" : "2500",
+        "count" : "3"
+      }, {
+        "item" : "6400",
+        "count" : "3"
+      }, {
+        "item" : "5000",
+        "count" : "3"
+      }, {
+        "item" : "3100",
+        "count" : "2"
+      }, {
+        "item" : "7900",
+        "count" : "2"
+      }, {
+        "item" : "4900",
+        "count" : "2"
+      }, {
+        "item" : "2900",
+        "count" : "2"
+      }, {
+        "item" : "5900",
+        "count" : "2"
+      }, {
+        "item" : "6800",
+        "count" : "2"
+      }, {
+        "item" : "8600",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663852,
+    "name" : "Categoria IEE",
+    "dataTypeName" : "number",
+    "description" : "Categoría IEE",
+    "fieldName" : "categoria_iee",
+    "position" : 25,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226949,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "8400",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "168"
+      }, {
+        "item" : "1800",
+        "count" : "2"
+      }, {
+        "item" : "6800",
+        "count" : "2"
+      }, {
+        "item" : "6100",
+        "count" : "1"
+      }, {
+        "item" : "3700",
+        "count" : "1"
+      }, {
+        "item" : "2500",
+        "count" : "1"
+      }, {
+        "item" : "2600",
+        "count" : "1"
+      }, {
+        "item" : "8400",
+        "count" : "1"
+      }, {
+        "item" : "4800",
+        "count" : "1"
+      }, {
+        "item" : "500",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663857,
+    "name" : "Categoria IEEE",
+    "dataTypeName" : "number",
+    "description" : "Categoría IEEE",
+    "fieldName" : "categoria_ieee",
+    "position" : 26,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226954,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "6100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "176"
+      }, {
+        "item" : "6100",
+        "count" : "2"
+      }, {
+        "item" : "3400",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663836,
+    "name" : "Categoria IEX",
+    "dataTypeName" : "number",
+    "description" : "Categoría IE X",
+    "fieldName" : "categoria_iex",
+    "position" : 27,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226933,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "3300",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "177"
+      }, {
+        "item" : "1000",
+        "count" : "1"
+      }, {
+        "item" : "3300",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663870,
+    "name" : "Categoria IIA",
+    "dataTypeName" : "number",
+    "description" : "Categoría IIA",
+    "fieldName" : "categoria_iia",
+    "position" : 28,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226967,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "8300",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "176"
+      }, {
+        "item" : "8300",
+        "count" : "2"
+      }, {
+        "item" : "400",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663860,
+    "name" : "Categoria IIE",
+    "dataTypeName" : "number",
+    "description" : "Categoría IIE",
+    "fieldName" : "categoria_iie",
+    "position" : 29,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226957,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "29300",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "103"
+      }, {
+        "item" : "500",
+        "count" : "5"
+      }, {
+        "item" : "4800",
+        "count" : "4"
+      }, {
+        "item" : "5400",
+        "count" : "3"
+      }, {
+        "item" : "5300",
+        "count" : "3"
+      }, {
+        "item" : "8500",
+        "count" : "3"
+      }, {
+        "item" : "2400",
+        "count" : "3"
+      }, {
+        "item" : "8300",
+        "count" : "3"
+      }, {
+        "item" : "1600",
+        "count" : "3"
+      }, {
+        "item" : "12500",
+        "count" : "3"
+      }, {
+        "item" : "15800",
+        "count" : "3"
+      }, {
+        "item" : "12700",
+        "count" : "2"
+      }, {
+        "item" : "9200",
+        "count" : "2"
+      }, {
+        "item" : "3500",
+        "count" : "2"
+      }, {
+        "item" : "4300",
+        "count" : "2"
+      }, {
+        "item" : "13800",
+        "count" : "2"
+      }, {
+        "item" : "4100",
+        "count" : "2"
+      }, {
+        "item" : "15700",
+        "count" : "2"
+      }, {
+        "item" : "2700",
+        "count" : "2"
+      }, {
+        "item" : "3400",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663853,
+    "name" : "Categoria IIIE",
+    "dataTypeName" : "number",
+    "description" : "Categoría IIIE",
+    "fieldName" : "categoria_iiie",
+    "position" : 30,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226950,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "17600",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "149"
+      }, {
+        "item" : "500",
+        "count" : "3"
+      }, {
+        "item" : "4300",
+        "count" : "2"
+      }, {
+        "item" : "5300",
+        "count" : "2"
+      }, {
+        "item" : "400",
+        "count" : "2"
+      }, {
+        "item" : "3300",
+        "count" : "1"
+      }, {
+        "item" : "6600",
+        "count" : "1"
+      }, {
+        "item" : "10700",
+        "count" : "1"
+      }, {
+        "item" : "800",
+        "count" : "1"
+      }, {
+        "item" : "12300",
+        "count" : "1"
+      }, {
+        "item" : "7200",
+        "count" : "1"
+      }, {
+        "item" : "7900",
+        "count" : "1"
+      }, {
+        "item" : "13800",
+        "count" : "1"
+      }, {
+        "item" : "11400",
+        "count" : "1"
+      }, {
+        "item" : "10900",
+        "count" : "1"
+      }, {
+        "item" : "10400",
+        "count" : "1"
+      }, {
+        "item" : "1800",
+        "count" : "1"
+      }, {
+        "item" : "17600",
+        "count" : "1"
+      }, {
+        "item" : "9500",
+        "count" : "1"
+      }, {
+        "item" : "7500",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663864,
+    "name" : "Categoria IVE",
+    "dataTypeName" : "number",
+    "description" : "Categoría IVE",
+    "fieldName" : "categoria_ive",
+    "position" : 31,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226961,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "18800",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "158"
+      }, {
+        "item" : "500",
+        "count" : "3"
+      }, {
+        "item" : "13800",
+        "count" : "2"
+      }, {
+        "item" : "9700",
+        "count" : "1"
+      }, {
+        "item" : "18800",
+        "count" : "1"
+      }, {
+        "item" : "8300",
+        "count" : "1"
+      }, {
+        "item" : "3300",
+        "count" : "1"
+      }, {
+        "item" : "800",
+        "count" : "1"
+      }, {
+        "item" : "15300",
+        "count" : "1"
+      }, {
+        "item" : "13300",
+        "count" : "1"
+      }, {
+        "item" : "7900",
+        "count" : "1"
+      }, {
+        "item" : "10100",
+        "count" : "1"
+      }, {
+        "item" : "16100",
+        "count" : "1"
+      }, {
+        "item" : "10400",
+        "count" : "1"
+      }, {
+        "item" : "1800",
+        "count" : "1"
+      }, {
+        "item" : "5300",
+        "count" : "1"
+      }, {
+        "item" : "10300",
+        "count" : "1"
+      }, {
+        "item" : "14100",
+        "count" : "1"
+      }, {
+        "item" : "14900",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663859,
+    "name" : "Categoria VE",
+    "dataTypeName" : "number",
+    "description" : "Categoría VE",
+    "fieldName" : "categoria_ve",
+    "position" : 32,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226956,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "24500",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "170"
+      }, {
+        "item" : "16000",
+        "count" : "1"
+      }, {
+        "item" : "21200",
+        "count" : "1"
+      }, {
+        "item" : "500",
+        "count" : "1"
+      }, {
+        "item" : "17300",
+        "count" : "1"
+      }, {
+        "item" : "24500",
+        "count" : "1"
+      }, {
+        "item" : "5700",
+        "count" : "1"
+      }, {
+        "item" : "17500",
+        "count" : "1"
+      }, {
+        "item" : "12600",
+        "count" : "1"
+      }, {
+        "item" : "18700",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663832,
+    "name" : "Categoria VIE",
+    "dataTypeName" : "number",
+    "description" : "Categoría VIE",
+    "fieldName" : "categoria_vie",
+    "position" : 33,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226929,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "32100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "177"
+      }, {
+        "item" : "32100",
+        "count" : "1"
+      }, {
+        "item" : "700",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663844,
+    "name" : "Categoria VIIE",
+    "dataTypeName" : "number",
+    "description" : "Categoría VIIE",
+    "fieldName" : "categoria_viie",
+    "position" : 34,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226941,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "18100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "178"
+      }, {
+        "item" : "18100",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663850,
+    "name" : "Administrador",
+    "dataTypeName" : "number",
+    "description" : "Administrador del Peaje. [ 1: \"INVIAS\", 2: \"ANI\", 3: \"Departamento\", 4: \"Municipio\", 5: \"Distrito\" ]",
+    "fieldName" : "administrador",
+    "position" : 35,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226947,
+    "cachedContents" : {
+      "non_null" : "174",
+      "largest" : "5",
+      "null" : "5",
+      "top" : [ {
+        "item" : "2",
+        "count" : "102"
+      }, {
+        "item" : "1",
+        "count" : "50"
+      }, {
+        "item" : "3",
+        "count" : "20"
+      }, {
+        "item" : "5",
+        "count" : "1"
+      }, {
+        "item" : "4",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663856,
+    "name" : "Código Peaje",
+    "dataTypeName" : "number",
+    "description" : "Código del Peaje",
+    "fieldName" : "c_digo_peaje",
+    "position" : 36,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226953,
+    "cachedContents" : {
+      "non_null" : "172",
+      "largest" : "180",
+      "null" : "7",
+      "top" : [ {
+        "item" : "29",
+        "count" : "1"
+      }, {
+        "item" : "14",
+        "count" : "1"
+      }, {
+        "item" : "3",
+        "count" : "1"
+      }, {
+        "item" : "179",
+        "count" : "1"
+      }, {
+        "item" : "74",
+        "count" : "1"
+      }, {
+        "item" : "91",
+        "count" : "1"
+      }, {
+        "item" : "64",
+        "count" : "1"
+      }, {
+        "item" : "174",
+        "count" : "1"
+      }, {
+        "item" : "52",
+        "count" : "1"
+      }, {
+        "item" : "77",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "82",
+        "count" : "1"
+      }, {
+        "item" : "84",
+        "count" : "1"
+      }, {
+        "item" : "166",
+        "count" : "1"
+      }, {
+        "item" : "142",
+        "count" : "1"
+      }, {
+        "item" : "112",
+        "count" : "1"
+      }, {
+        "item" : "92",
+        "count" : "1"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      }, {
+        "item" : "148",
+        "count" : "1"
+      }, {
+        "item" : "172",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663865,
+    "name" : "Código Tramo",
+    "dataTypeName" : "text",
+    "description" : "Código Tramo",
+    "fieldName" : "c_digo_tramo",
+    "position" : 37,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155226962,
+    "cachedContents" : {
+      "non_null" : "159",
+      "largest" : "90BLB",
+      "null" : "20",
+      "top" : [ {
+        "item" : "0",
+        "count" : "4"
+      }, {
+        "item" : "5008",
+        "count" : "3"
+      }, {
+        "item" : "5501",
+        "count" : "3"
+      }, {
+        "item" : "45A04",
+        "count" : "3"
+      }, {
+        "item" : "2510",
+        "count" : "3"
+      }, {
+        "item" : "2508",
+        "count" : "3"
+      }, {
+        "item" : "2515",
+        "count" : "3"
+      }, {
+        "item" : "2103",
+        "count" : "3"
+      }, {
+        "item" : "2513",
+        "count" : "3"
+      }, {
+        "item" : "9005",
+        "count" : "3"
+      }, {
+        "item" : "4006",
+        "count" : "3"
+      }, {
+        "item" : "90A01",
+        "count" : "3"
+      }, {
+        "item" : "2505",
+        "count" : "3"
+      }, {
+        "item" : "6206",
+        "count" : "2"
+      }, {
+        "item" : "2506",
+        "count" : "2"
+      }, {
+        "item" : "5008A",
+        "count" : "2"
+      }, {
+        "item" : "9006",
+        "count" : "2"
+      }, {
+        "item" : "2504",
+        "count" : "2"
+      }, {
+        "item" : "4005",
+        "count" : "2"
+      }, {
+        "item" : "8002",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : { }
+  }, {
+    "id" : 600663873,
+    "name" : "Eje Adicional",
+    "dataTypeName" : "number",
+    "description" : "Eje Adicional",
+    "fieldName" : "eje_adicional",
+    "position" : 38,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226970,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "23200",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "104"
+      }, {
+        "item" : "13100",
+        "count" : "16"
+      }, {
+        "item" : "8700",
+        "count" : "11"
+      }, {
+        "item" : "10700",
+        "count" : "8"
+      }, {
+        "item" : "11000",
+        "count" : "6"
+      }, {
+        "item" : "15000",
+        "count" : "5"
+      }, {
+        "item" : "9000",
+        "count" : "4"
+      }, {
+        "item" : "10100",
+        "count" : "3"
+      }, {
+        "item" : "13300",
+        "count" : "3"
+      }, {
+        "item" : "13800",
+        "count" : "2"
+      }, {
+        "item" : "8200",
+        "count" : "2"
+      }, {
+        "item" : "15900",
+        "count" : "2"
+      }, {
+        "item" : "9300",
+        "count" : "1"
+      }, {
+        "item" : "11900",
+        "count" : "1"
+      }, {
+        "item" : "14800",
+        "count" : "1"
+      }, {
+        "item" : "12900",
+        "count" : "1"
+      }, {
+        "item" : "2700",
+        "count" : "1"
+      }, {
+        "item" : "8600",
+        "count" : "1"
+      }, {
+        "item" : "23200",
+        "count" : "1"
+      }, {
+        "item" : "10400",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663841,
+    "name" : "Eje Adicional R",
+    "dataTypeName" : "number",
+    "description" : "Eje Adicional R",
+    "fieldName" : "eje_adicional_r",
+    "position" : 39,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226938,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "23100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "108"
+      }, {
+        "item" : "12700",
+        "count" : "16"
+      }, {
+        "item" : "8400",
+        "count" : "11"
+      }, {
+        "item" : "21200",
+        "count" : "8"
+      }, {
+        "item" : "14700",
+        "count" : "5"
+      }, {
+        "item" : "10800",
+        "count" : "5"
+      }, {
+        "item" : "8700",
+        "count" : "4"
+      }, {
+        "item" : "12800",
+        "count" : "3"
+      }, {
+        "item" : "9800",
+        "count" : "3"
+      }, {
+        "item" : "6800",
+        "count" : "2"
+      }, {
+        "item" : "11500",
+        "count" : "1"
+      }, {
+        "item" : "9900",
+        "count" : "1"
+      }, {
+        "item" : "8500",
+        "count" : "1"
+      }, {
+        "item" : "14500",
+        "count" : "1"
+      }, {
+        "item" : "13300",
+        "count" : "1"
+      }, {
+        "item" : "13200",
+        "count" : "1"
+      }, {
+        "item" : "23100",
+        "count" : "1"
+      }, {
+        "item" : "8900",
+        "count" : "1"
+      }, {
+        "item" : "9100",
+        "count" : "1"
+      }, {
+        "item" : "7200",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663876,
+    "name" : "Eje Grua",
+    "dataTypeName" : "number",
+    "description" : "Eje Grua",
+    "fieldName" : "eje_grua",
+    "position" : 40,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226973,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "15700",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "95"
+      }, {
+        "item" : "9600",
+        "count" : "12"
+      }, {
+        "item" : "8000",
+        "count" : "11"
+      }, {
+        "item" : "6600",
+        "count" : "11"
+      }, {
+        "item" : "6400",
+        "count" : "8"
+      }, {
+        "item" : "10300",
+        "count" : "5"
+      }, {
+        "item" : "6500",
+        "count" : "5"
+      }, {
+        "item" : "7800",
+        "count" : "4"
+      }, {
+        "item" : "9700",
+        "count" : "4"
+      }, {
+        "item" : "8500",
+        "count" : "3"
+      }, {
+        "item" : "9100",
+        "count" : "3"
+      }, {
+        "item" : "9900",
+        "count" : "2"
+      }, {
+        "item" : "6300",
+        "count" : "2"
+      }, {
+        "item" : "6000",
+        "count" : "2"
+      }, {
+        "item" : "7000",
+        "count" : "2"
+      }, {
+        "item" : "10000",
+        "count" : "1"
+      }, {
+        "item" : "7700",
+        "count" : "1"
+      }, {
+        "item" : "2700",
+        "count" : "1"
+      }, {
+        "item" : "8100",
+        "count" : "1"
+      }, {
+        "item" : "7100",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663872,
+    "name" : "Latitud",
+    "dataTypeName" : "number",
+    "description" : "Latitud",
+    "fieldName" : "latitud",
+    "position" : 42,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226969,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "11.60651378",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "3"
+      }, {
+        "item" : "6.47799776",
+        "count" : "1"
+      }, {
+        "item" : "4.444164659999999",
+        "count" : "1"
+      }, {
+        "item" : "5.6568966000000005",
+        "count" : "1"
+      }, {
+        "item" : "9.831146649999999",
+        "count" : "1"
+      }, {
+        "item" : "4.66542498",
+        "count" : "1"
+      }, {
+        "item" : "5.79502466",
+        "count" : "1"
+      }, {
+        "item" : "6.1796593",
+        "count" : "1"
+      }, {
+        "item" : "10.38301611",
+        "count" : "1"
+      }, {
+        "item" : "4.82267931",
+        "count" : "1"
+      }, {
+        "item" : "10.934382280000001",
+        "count" : "1"
+      }, {
+        "item" : "5.0654696",
+        "count" : "1"
+      }, {
+        "item" : "4.50323502",
+        "count" : "1"
+      }, {
+        "item" : "4.28510697",
+        "count" : "1"
+      }, {
+        "item" : "5.96890118",
+        "count" : "1"
+      }, {
+        "item" : "4.405747000000001",
+        "count" : "1"
+      }, {
+        "item" : "7.39717597",
+        "count" : "1"
+      }, {
+        "item" : "4.9583520000000005",
+        "count" : "1"
+      }, {
+        "item" : "6.1246071",
+        "count" : "1"
+      }, {
+        "item" : "8.63065943",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663858,
+    "name" : "Longitud",
+    "dataTypeName" : "number",
+    "description" : "Longitud",
+    "fieldName" : "longitud",
+    "position" : 43,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226955,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "11.60651378",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "3"
+      }, {
+        "item" : "6.47799776",
+        "count" : "1"
+      }, {
+        "item" : "4.444164659999999",
+        "count" : "1"
+      }, {
+        "item" : "5.6568966000000005",
+        "count" : "1"
+      }, {
+        "item" : "9.831146649999999",
+        "count" : "1"
+      }, {
+        "item" : "6.1796593",
+        "count" : "1"
+      }, {
+        "item" : "10.38301611",
+        "count" : "1"
+      }, {
+        "item" : "-75.82444699999999",
+        "count" : "1"
+      }, {
+        "item" : "4.82267931",
+        "count" : "1"
+      }, {
+        "item" : "10.934382280000001",
+        "count" : "1"
+      }, {
+        "item" : "5.0654696",
+        "count" : "1"
+      }, {
+        "item" : "4.50323502",
+        "count" : "1"
+      }, {
+        "item" : "-73.23863778",
+        "count" : "1"
+      }, {
+        "item" : "4.28510697",
+        "count" : "1"
+      }, {
+        "item" : "5.96890118",
+        "count" : "1"
+      }, {
+        "item" : "4.405747000000001",
+        "count" : "1"
+      }, {
+        "item" : "7.39717597",
+        "count" : "1"
+      }, {
+        "item" : "4.9583520000000005",
+        "count" : "1"
+      }, {
+        "item" : "-74.613481",
+        "count" : "1"
+      }, {
+        "item" : "8.63065943",
+        "count" : "1"
+      } ],
+      "smallest" : "-77.28445244000001",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 600663868,
+    "name" : "Responsable",
+    "dataTypeName" : "text",
+    "description" : "Responsable",
+    "fieldName" : "responsable",
+    "position" : 45,
+    "renderTypeName" : "text",
+    "tableColumnId" : 155226965,
+    "cachedContents" : {
+      "non_null" : "169",
+      "largest" : "Yuma Concesionaria",
+      "null" : "10",
+      "top" : [ {
+        "item" : "INVIAS",
+        "count" : "46"
+      }, {
+        "item" : "Por Definir",
+        "count" : "10"
+      }, {
+        "item" : "Concesión Ruta al Mar",
+        "count" : "7"
+      }, {
+        "item" : "CONCESION ANI",
+        "count" : "6"
+      }, {
+        "item" : "CONCESIÓN DEVISAB",
+        "count" : "5"
+      }, {
+        "item" : "COVIANDINA S.A.S.",
+        "count" : "4"
+      }, {
+        "item" : "Concesión Autopistas de los Llanos",
+        "count" : "4"
+      }, {
+        "item" : "CONVIAL",
+        "count" : "4"
+      }, {
+        "item" : "INVÍAS",
+        "count" : "4"
+      }, {
+        "item" : "CONCESIÓN AUTOPISTAS DEL CAFE",
+        "count" : "3"
+      }, {
+        "item" : "Concesión Costera - Barranquilla - Cartagena",
+        "count" : "3"
+      }, {
+        "item" : "Concesión (Yuma)",
+        "count" : "3"
+      }, {
+        "item" : "Concesionaria Ruta Del Sol",
+        "count" : "2"
+      }, {
+        "item" : "Concesión Alto Magdalena",
+        "count" : "2"
+      }, {
+        "item" : "CONCESIÓN ACCENORTE",
+        "count" : "2"
+      }, {
+        "item" : "PISA Proyectos de Infraestructura S.A.",
+        "count" : "2"
+      }, {
+        "item" : "CONCESIÓN SABANA DE OCCIDENTE",
+        "count" : "2"
+      }, {
+        "item" : "Yuma Concesionaria",
+        "count" : "2"
+      }, {
+        "item" : "Concesión Briceño - Tunja - Sogamoso",
+        "count" : "2"
+      }, {
+        "item" : "CONCESIÓN PANAMERICANA",
+        "count" : "2"
+      } ],
+      "smallest" : "Autopista de la sabana",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : { }
+  }, {
+    "id" : 600663851,
+    "name" : "Territorial",
+    "dataTypeName" : "number",
+    "description" : "Dominio Territorial. [ 1: \"Antioquia\", 2: \"Atlántico\", 3: \"Bolívar\", 4: \"Boyacá\", 5: \"Caldas\", 6: \"Caquetá\", 7: \"Casanare\" , 8: \"Cauca\", 9: \"Cesar\", 10: \"Chocó\", 11: \"Córdoba\", 12: \"Cundinamarca\", 13: \"Guajira\", 14: \"Huila\", 15: \"Magdalena\", 16: \"Meta\",  17: \"Nariño\", 18: \"Norte de Santander\", 19: \"Putumayo\", 20: \"Quindío\", 21: \"Risaralda\", 22: \"Santander\", 23: \"Sucre\", 24: \"Tolima\", 25: \"Valle del Cauca\", 26: \"Ocaña\", 27: \"Planta Central\", 28: \"ANI\", 29: \"Por Definir\", 0: \"No Aplica\" ]",
+    "fieldName" : "territorial",
+    "position" : 46,
+    "renderTypeName" : "number",
+    "tableColumnId" : 155226948,
+    "cachedContents" : {
+      "non_null" : "179",
+      "largest" : "28",
+      "null" : "0",
+      "top" : [ {
+        "item" : "12",
+        "count" : "30"
+      }, {
+        "item" : "1",
+        "count" : "20"
+      }, {
+        "item" : "25",
+        "count" : "13"
+      }, {
+        "item" : "22",
+        "count" : "12"
+      }, {
+        "item" : "11",
+        "count" : "10"
+      }, {
+        "item" : "28",
+        "count" : "10"
+      }, {
+        "item" : "3",
+        "count" : "10"
+      }, {
+        "item" : "16",
+        "count" : "8"
+      }, {
+        "item" : "2",
+        "count" : "7"
+      }, {
+        "item" : "5",
+        "count" : "7"
+      }, {
+        "item" : "15",
+        "count" : "6"
+      }, {
+        "item" : "4",
+        "count" : "6"
+      }, {
+        "item" : "9",
+        "count" : "6"
+      }, {
+        "item" : "13",
+        "count" : "5"
+      }, {
+        "item" : "24",
+        "count" : "5"
+      }, {
+        "item" : "21",
+        "count" : "4"
+      }, {
+        "item" : "14",
+        "count" : "4"
+      }, {
+        "item" : "8",
+        "count" : "3"
+      }, {
+        "item" : "7",
+        "count" : "3"
+      }, {
+        "item" : "23",
+        "count" : "3"
+      } ],
+      "smallest" : "1",
+      "count" : "179",
+      "cardinality" : "179"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Creative Commons Attribution | Share Alike 4.0 International",
+    "logoUrl" : "images/licenses/cc30bysa.png",
+    "termsLink" : "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Información de la Entidad" : {
+        "Municipio" : "Bogotá D.C.",
+        "Nombre de la Entidad" : "Instituto Nacional de Vías - INVÍAS, Bogotá D.C.",
+        "DIVIPOLA Municipio" : "11001",
+        "Orden" : "Nacional",
+        "Sector" : "Transporte",
+        "Departamento" : "Bogotá D.C."
+      },
+      "Información de Datos" : {
+        "Cobertura Geográfica" : "Nacional",
+        "Idioma" : "Español",
+        "Frecuencia de Actualización" : "Anual"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "ajp8-pk3v",
+    "displayName" : "Instituto Nacional de Vías - INVIAS",
+    "profileImageUrlLarge" : "/api/users/ajp8-pk3v/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ajp8-pk3v/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ajp8-pk3v/profile_images/TINY",
+    "screenName" : "Instituto Nacional de Vías - INVIAS",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "ajp8-pk3v",
+    "displayName" : "Instituto Nacional de Vías - INVIAS",
+    "profileImageUrlLarge" : "/api/users/ajp8-pk3v/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ajp8-pk3v/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ajp8-pk3v/profile_images/TINY",
+    "screenName" : "Instituto Nacional de Vías - INVIAS",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

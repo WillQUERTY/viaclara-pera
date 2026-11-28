@@ -1,0 +1,159 @@
+{
+  "status": "validated_external_reference_only",
+  "records": [
+    {
+      "distance_m": 120298.6,
+      "estimated_duration_s": 5197.4,
+      "geodesic_geometry_length_m": 120298.992,
+      "distance_geometry_error_percent": 0.000326,
+      "coordinate_count": 1528,
+      "source_data_version": null,
+      "accepted_as_external_model_reference": true,
+      "accepted_as_current_road_truth": false,
+      "time_kind": "external_driving_model_estimate_not_observed_traffic",
+      "reference_only": true,
+      "id": "cordialidad_forward",
+      "station_proximity_screen": [
+        {
+          "name": "BAYUNCA",
+          "distance_to_reference_line_m": 9.54
+        },
+        {
+          "name": "GALAPA",
+          "distance_to_reference_line_m": 6.063
+        }
+      ],
+      "toll_coverage_certified_by_proximity": false
+    },
+    {
+      "distance_m": 118559.1,
+      "estimated_duration_s": 5067.6,
+      "geodesic_geometry_length_m": 118559.427,
+      "distance_geometry_error_percent": 0.000276,
+      "coordinate_count": 1528,
+      "source_data_version": null,
+      "accepted_as_external_model_reference": true,
+      "accepted_as_current_road_truth": false,
+      "time_kind": "external_driving_model_estimate_not_observed_traffic",
+      "reference_only": true,
+      "id": "cordialidad_reverse",
+      "station_proximity_screen": [
+        {
+          "name": "BAYUNCA",
+          "distance_to_reference_line_m": 4.228
+        },
+        {
+          "name": "GALAPA",
+          "distance_to_reference_line_m": 32.065
+        }
+      ],
+      "toll_coverage_certified_by_proximity": false
+    },
+    {
+      "distance_m": 115496.3,
+      "estimated_duration_s": 6460.8,
+      "geodesic_geometry_length_m": 115496.87,
+      "distance_geometry_error_percent": 0.000494,
+      "coordinate_count": 1122,
+      "source_data_version": null,
+      "accepted_as_external_model_reference": true,
+      "accepted_as_current_road_truth": false,
+      "time_kind": "external_driving_model_estimate_not_observed_traffic",
+      "reference_only": true,
+      "id": "via_al_mar_forward",
+      "station_proximity_screen": [
+        {
+          "name": "MARAHUACO",
+          "distance_to_reference_line_m": 16.305
+        },
+        {
+          "name": "PUERTO COLOMBIA",
+          "distance_to_reference_line_m": 38.29
+        },
+        {
+          "name": "PAPIROS",
+          "distance_to_reference_line_m": 5.18
+        }
+      ],
+      "toll_coverage_certified_by_proximity": false
+    },
+    {
+      "distance_m": 112025.4,
+      "estimated_duration_s": 6301.2,
+      "geodesic_geometry_length_m": 112026.16,
+      "distance_geometry_error_percent": 0.000679,
+      "coordinate_count": 1058,
+      "source_data_version": null,
+      "accepted_as_external_model_reference": true,
+      "accepted_as_current_road_truth": false,
+      "time_kind": "external_driving_model_estimate_not_observed_traffic",
+      "reference_only": true,
+      "id": "via_al_mar_reverse",
+      "station_proximity_screen": [
+        {
+          "name": "MARAHUACO",
+          "distance_to_reference_line_m": 17.447
+        },
+        {
+          "name": "PUERTO COLOMBIA",
+          "distance_to_reference_line_m": 30.08
+        },
+        {
+          "name": "PAPIROS",
+          "distance_to_reference_line_m": 8.595
+        }
+      ],
+      "toll_coverage_certified_by_proximity": false
+    }
+  ],
+  "osm_node_checks": [
+    {
+      "station": "BAYUNCA",
+      "node_id": "12997684780",
+      "reference_coordinate_to_node_difference_m": 93.178,
+      "osm_node_timestamp": "2025-07-13T16:32:05Z",
+      "index_to_node_join_accepted": false,
+      "barrier_tag_confirmed": false
+    },
+    {
+      "station": "MARAHUACO",
+      "node_id": "13652852170",
+      "reference_coordinate_to_node_difference_m": 8.184,
+      "osm_node_timestamp": "2026-03-16T16:57:01Z",
+      "index_to_node_join_accepted": false,
+      "barrier_tag_confirmed": false
+    },
+    {
+      "station": "PUERTO COLOMBIA",
+      "node_id": "13641052700",
+      "reference_coordinate_to_node_difference_m": 0.035,
+      "osm_node_timestamp": "2026-03-12T13:35:57Z",
+      "index_to_node_join_accepted": true,
+      "barrier_tag_confirmed": false
+    },
+    {
+      "station": "PAPIROS",
+      "node_id": "6530775989",
+      "reference_coordinate_to_node_difference_m": 0.031,
+      "osm_node_timestamp": "2024-03-20T00:00:23Z",
+      "index_to_node_join_accepted": true,
+      "barrier_tag_confirmed": false
+    }
+  ],
+  "osm_node_capture_errors": [
+    {
+      "station": "GALAPA",
+      "source_url": "https://api.openstreetmap.org/api/0.6/node/11232382610.json",
+      "error": "HTTP Error 410: Gone"
+    }
+  ],
+  "source_version_available": false,
+  "routable_release_approved": false,
+  "limits": [
+    "External driving model, not official traffic or a PERA calculation",
+    "No data_version returned; retrieval date does not establish source freshness",
+    "Station proximity cannot establish complete toll charges",
+    "OSM node identity joins have discrepancies and cannot be imported by index without verification",
+    "Corridors use different physical anchors; totals cannot be ranked as identical origin/destination trips"
+  ]
+}

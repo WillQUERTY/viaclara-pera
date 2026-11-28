@@ -1,0 +1,78 @@
+{
+  "capture_id": "pilot_extra_20261127T233900168441Z",
+  "evidence": [
+    {
+      "id": "rutacostera_uf2.html",
+      "source_url": "https://rutacostera.co/conoce-la-ruta/unidad-funcional-2/",
+      "final_url": "https://rutacostera.co/conoce-la-ruta/unidad-funcional-2/",
+      "path": "data/raw/pilot_extra_20261127T233900168441Z/rutacostera_uf2.html",
+      "retrieved_at": "2026-11-27T23:39:01.109613+00:00",
+      "sha256": "8d0bbc3881f72a2159bc0b87abb3347997afb8a5adb8d69283acbbe32c967e5c",
+      "bytes": 141321
+    },
+    {
+      "id": "rutacostera_uf3.html",
+      "source_url": "https://rutacostera.co/conoce-la-ruta/unidad-funcional-3/",
+      "final_url": "https://rutacostera.co/conoce-la-ruta/unidad-funcional-3/",
+      "path": "data/raw/pilot_extra_20261127T233900168441Z/rutacostera_uf3.html",
+      "retrieved_at": "2026-11-27T23:39:01.712187+00:00",
+      "sha256": "6370f6af13df69f51597ea8a7b666de650f1fe63342e947ef0e12865e6b616d6",
+      "bytes": 137524
+    },
+    {
+      "id": "rutacostera_uf4.html",
+      "source_url": "https://rutacostera.co/conoce-la-ruta/unidad-funcional-4/",
+      "final_url": "https://rutacostera.co/conoce-la-ruta/unidad-funcional-4/",
+      "path": "data/raw/pilot_extra_20261127T233900168441Z/rutacostera_uf4.html",
+      "retrieved_at": "2026-11-27T23:39:02.322946+00:00",
+      "sha256": "1409b8ec963d6b0d35df1ace7718347829682d96041dd23e289d790d5f5aacfa",
+      "bytes": 138773
+    },
+    {
+      "id": "utpn_tariffs.html",
+      "source_url": "https://utpeajesnacionales.com.co/peajes-y-tarifas/",
+      "final_url": "https://utpeajesnacionales.com.co/peajes-y-tarifas/",
+      "path": "data/raw/pilot_extra_20261127T233900168441Z/utpn_tariffs.html",
+      "retrieved_at": "2026-11-27T23:39:03.553663+00:00",
+      "sha256": "2ee63d46ff2c151e643790629f9e1509f024e10ffd8fc84590700954bc1197c4",
+      "bytes": 8917398
+    },
+    {
+      "id": "caribe_final_20263040027835.pdf",
+      "source_url": "https://utpeajesnacionales.com.co/wp-content/uploads/2026/10/RESOLUCION-20263040027835-AUTOPISTAS-DEL-CARIBE.pdf",
+      "final_url": "https://utpeajesnacionales.com.co/wp-content/uploads/2026/10/RESOLUCION-20263040027835-AUTOPISTAS-DEL-CARIBE.pdf",
+      "path": "data/raw/pilot_extra_20261127T233900168441Z/caribe_final_20263040027835.pdf",
+      "retrieved_at": "2026-11-27T23:39:04.162099+00:00",
+      "sha256": "40d32c8bb258775a3f735c8f2145f1705c3a03c20b34dba0fbd9b2c7b57d4c7a",
+      "bytes": 2072702
+    },
+    {
+      "id": "invias_0062_2026.pdf",
+      "source_url": "https://utpeajesnacionales.com.co/wp-content/uploads/2026/10/Resolucion-0062-15-01-2026-Todas.pdf",
+      "final_url": "https://utpeajesnacionales.com.co/wp-content/uploads/2026/10/Resolucion-0062-15-01-2026-Todas.pdf",
+      "path": "data/raw/pilot_extra_20261127T233900168441Z/invias_0062_2026.pdf",
+      "retrieved_at": "2026-11-27T23:39:04.732912+00:00",
+      "sha256": "b3bb31cddd118bf157cef2bdaf2f2de6ceb23345e0b2de60328dbf9925f45d24",
+      "bytes": 473242
+    },
+    {
+      "id": "roads_9006_90A01.json",
+      "source_url": "https://hermes2.invias.gov.co/server/rest/services/MapaCarreteras/RedVial/FeatureServer/1/query?f=json&where=codigotramo+IN+%28%279006%27%2C%2790A01%27%29&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=objectid",
+      "final_url": "https://hermes2.invias.gov.co/server/rest/services/MapaCarreteras/RedVial/FeatureServer/1/query?f=json&where=codigotramo+IN+%28%279006%27%2C%2790A01%27%29&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=objectid",
+      "path": "data/raw/pilot_extra_20261127T233900168441Z/roads_9006_90A01.json",
+      "retrieved_at": "2026-11-27T23:39:06.185564+00:00",
+      "sha256": "87b8cd009a982fb9e584cfb4b8c8e26b02937ca8cab2b56b7032bec5a61aff2e",
+      "bytes": 3155450
+    },
+    {
+      "id": "roads_9006_90A01_count.json",
+      "source_url": "https://hermes2.invias.gov.co/server/rest/services/MapaCarreteras/RedVial/FeatureServer/1/query?f=json&where=codigotramo+IN+%28%279006%27%2C%2790A01%27%29&returnCountOnly=true",
+      "final_url": "https://hermes2.invias.gov.co/server/rest/services/MapaCarreteras/RedVial/FeatureServer/1/query?f=json&where=codigotramo+IN+%28%279006%27%2C%2790A01%27%29&returnCountOnly=true",
+      "path": "data/raw/pilot_extra_20261127T233900168441Z/roads_9006_90A01_count.json",
+      "retrieved_at": "2026-11-27T23:39:06.565607+00:00",
+      "sha256": "d086d346fbb21cce7fd033131dbc339e86fd2416ddc29c726c6708825c13f382",
+      "bytes": 12
+    }
+  ],
+  "errors": []
+}

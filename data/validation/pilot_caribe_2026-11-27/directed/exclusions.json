@@ -1,0 +1,2986 @@
+[
+  {
+    "way_id": "25108231",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "25223269",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "25442420",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "25443073",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "25447429",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "25447430",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "25896439",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "48815378",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "49553999",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "49554000",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "49554001",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "49554003",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "49554006",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "49554014",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "50256507",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "50256908",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "50257208",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "50930561",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "68489395",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "70166364",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "71233102",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "72694416",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "73073810",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "73073819",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "73073853",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "73073951",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "73073976",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "73074022",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "73074046",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "88975906",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "89302959",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "93824124",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "93824127",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "93824141",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "94313500",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "94313506",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "94313549",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "94313553",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "94313561",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "94313569",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "94313573",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "94313589",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "94313641",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "94313682",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "94999233",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "96324440",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "96324448",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "96324476",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "100301180",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "100301184",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "100301185",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "100301186",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "100301187",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "100301188",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "100301190",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "100338383",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "100765176",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "106101877",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "106413041",
+    "reason": "unsupported_conditional_or_directional_access"
+  },
+  {
+    "way_id": "106422305",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "106457685",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "106531372",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "106563004",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "106563063",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "106563213",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "106563216",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "106793633",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "106793703",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "106793761",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "106803168",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "107368431",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "107494743",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "108351136",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "108354266",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "110327832",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "110447911",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "110560561",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "112183603",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "112183651",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "112183652",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "112183683",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "112183697",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "112183719",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "112183741",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "112183797",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "112184130",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "112184133",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "117028045",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "117028050",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "137183076",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "137521233",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "138583679",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "140095206",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "172278404",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "179079419",
+    "reason": "unsupported_conditional_or_directional_access"
+  },
+  {
+    "way_id": "179079422",
+    "reason": "unsupported_conditional_or_directional_access"
+  },
+  {
+    "way_id": "179379351",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "183530007",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "202958219",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "202958221",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "202958230",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "202958238",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "202958240",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "202958242",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "214243092",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "219269121",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "219269122",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "219269124",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "219269125",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "219269126",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "219269127",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "219269128",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "219269129",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "219269130",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "219269131",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "224065465",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "224065466",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "224065470",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "224065472",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "224065474",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "224065475",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "224065479",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "234844567",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "235328064",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "249639158",
+    "reason": "unsupported_conditional_or_directional_access"
+  },
+  {
+    "way_id": "251121318",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "278666561",
+    "reason": "unsupported_conditional_or_directional_access"
+  },
+  {
+    "way_id": "305654070",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "327069393",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "352202026",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "352202111",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "372825352",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "388731050",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "401013968",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "402033951",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "405211322",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "405211323",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "405338896",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "430127920",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "430127921",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "430127931",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "430127932",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "430252999",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "430253010",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "446471973",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "446471974",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "446471975",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "446471976",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "446471977",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "542160341",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "543647631",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "543966965",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "554753360",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "555048601",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "555079798",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "555318965",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "557467860",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "557709344",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "559530638",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "559808767",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "559887451",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "559887464",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "560194848",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "560196596",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "561045574",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "561096712",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "561387509",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "561387513",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "561581550",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "561824173",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "561836491",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "562517447",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "564655736",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "564656843",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "602654317",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "602654318",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "602654319",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "602654320",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "602654321",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "602654340",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "602654350",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "602654368",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "602654390",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "602828472",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "602828473",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312765",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312766",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312767",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312768",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312769",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312770",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312771",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312772",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312773",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312774",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312775",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312776",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312777",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312778",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312779",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312780",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312781",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312782",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312783",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312784",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312785",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312786",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312787",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312788",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312789",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312791",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312792",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312793",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "604312794",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "613384204",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "613384205",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "613384206",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "613384207",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "613384208",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "623199985",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "624512436",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "624788045",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "626457847",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "652979725",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "674176110",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "677765960",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "678876107",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "678876108",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "685293931",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "694343019",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "694343022",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "694343023",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "694343025",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "694343026",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "694343027",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "694343028",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "694343029",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "694343034",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "694343035",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "725999185",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "738303108",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "738303112",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "738303116",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "738303119",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "738303120",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "738303769",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "738303770",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "738303771",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "738303772",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "738303774",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "738303775",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "742255406",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "742255407",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "742255409",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "742255410",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "742334217",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "747362993",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "756063049",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "756063050",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "756063051",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "769372804",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "769372805",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "779272928",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "779272931",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "779272932",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "779272933",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "783150786",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "784788875",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "784788876",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "784788879",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "800796265",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "801728255",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "801728256",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "801728257",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "801728258",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "801766441",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "802679979",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "802713546",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "802713547",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "803008304",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "804313775",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "804313776",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "804358321",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "804362484",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "804362485",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "804362486",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "804362488",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "804362489",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "804362490",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "804399936",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "804399937",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "807221707",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "807246217",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "807246220",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "807288840",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "859686226",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "873013087",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "873013116",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "912418093",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "912418096",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "912418097",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "912655076",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "913617108",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "913957102",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "913990664",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "914636208",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "914805092",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "914823569",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "914823570",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "914863153",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "915297347",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "915297348",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "915355341",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "915355342",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "915355343",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "915404360",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "915956838",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "915956839",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "916418767",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "917954381",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "918017699",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "918464448",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "918748112",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "935075166",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "939438258",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "945322833",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "961455923",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961455924",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961455925",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961990243",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961990244",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961990245",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961990246",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961990248",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961990249",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961990250",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961990251",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961990252",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "961990253",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "962055976",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "962055977",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "970496209",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "986256169",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "997329635",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "997335764",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "997335765",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "997335766",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "998580538",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998580541",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998772630",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998784532",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998784538",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998786003",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998793046",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998793050",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998794831",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998794832",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998796548",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998796550",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998796551",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998796553",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998796555",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998797202",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998797203",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998797370",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998797371",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998797525",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998800542",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998800552",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998800553",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "998803284",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "999209604",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "999228094",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "999228096",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "999240950",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "999266530",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "999604993",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "999670174",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1000528964",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1000553421",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1000589160",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1000591466",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1000595365",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1000614878",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1000642824",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1001139053",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1001485390",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1001485394",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1001485496",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1001500198",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1001500199",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1001544157",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1001793131",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1002706245",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1002706246",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1002706247",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1002706248",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005119625",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1005129528",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005129529",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005129530",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005129532",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005129534",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005231416",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005231417",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005488654",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1005833560",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005833561",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005844970",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005844971",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005850998",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1005851000",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006026229",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006028832",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006033383",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006033384",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006039193",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006042281",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006042858",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006042861",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006052913",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006052914",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006057675",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006057676",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006062375",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006062377",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006062378",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006062379",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006062380",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006075406",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006075407",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006075408",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006086573",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006086574",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006091405",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006091406",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006091407",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006091408",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006091409",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006091411",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006091412",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006091413",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006091414",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006103622",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006103623",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006103624",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006103625",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006107530",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006107531",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006116301",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006116302",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006116304",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006116305",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006119108",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006119109",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006125214",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006128269",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006128270",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006128271",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006128272",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006128273",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006128274",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1006147305",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1007248970",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1007248971",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1007581441",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1015015044",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1015015045",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1016771437",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1016771438",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1016876989",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018177958",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018177961",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018190584",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018489476",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018489477",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018489478",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018489479",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018489480",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018494705",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018494709",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018494710",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018495173",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018495174",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018501425",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018501426",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018504171",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018504172",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018504173",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018504174",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018508132",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018513712",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018513770",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018513771",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018514622",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018514625",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1018704752",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1022173319",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1022715433",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1024636353",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1024990384",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1027125743",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1027125744",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1031570665",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1041998590",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1058369093",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1059521197",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1061411742",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1062028054",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1062073609",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1064189386",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1065782906",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1066358924",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1069580572",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1069580573",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1069581471",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1069818989",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1084667693",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1084667694",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1085274897",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1085742235",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1085798696",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1091180272",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1137692724",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1137692725",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1141049218",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1141049219",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1166223249",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1166302108",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1167878993",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1167878994",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1175376829",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1204679006",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1210862856",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1210862857",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1210862859",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1210862860",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1211032217",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1211032218",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1211032219",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1211032220",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1211909662",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1213399468",
+    "reason": "unsupported_conditional_or_directional_access"
+  },
+  {
+    "way_id": "1214831353",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1214831354",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1219788508",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1232027604",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1245423866",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1260750869",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1261008275",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1261008285",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1261008287",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1261927545",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1265004900",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1282634190",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1284177918",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1284430423",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1301137192",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1327245783",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1354020778",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1354020780",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1359066540",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1359066541",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1359109198",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1415903322",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1426704051",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1426704053",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1435768361",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1435768362",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1435768364",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1435768366",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1435768367",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1435768368",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1435768369",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1435768370",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1450338685",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1450338686",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1459752697",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1459942545",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1459945623",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1460640210",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1460640211",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1460640212",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1460640213",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1460640214",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1460640215",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1460640216",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1492300431",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1505471334",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1524219586",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1535330410",
+    "reason": "outside_explicit_road_profile"
+  },
+  {
+    "way_id": "1549443527",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1566688516",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "1566688517",
+    "reason": "nonpublic_or_restricted_access"
+  },
+  {
+    "way_id": "25442423",
+    "segment": [
+      0,
+      15
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "100301189",
+    "segment": [
+      1,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "105760974",
+    "segment": [
+      0,
+      31
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "105760974",
+    "segment": [
+      31,
+      32
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "219268126",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "219268126",
+    "segment": [
+      1,
+      10
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "261458796",
+    "segment": [
+      5,
+      31
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "405211327",
+    "segment": [
+      0,
+      6
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "405211328",
+    "segment": [
+      0,
+      13
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "430127913",
+    "segment": [
+      0,
+      5
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "555595038",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "555595038",
+    "segment": [
+      1,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "555595039",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "555595039",
+    "segment": [
+      1,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "560196589",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "604312759",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "621797706",
+    "segment": [
+      0,
+      5
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "624512437",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "624512439",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "678876110",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "678876111",
+    "segment": [
+      1,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "803884656",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "803884656",
+    "segment": [
+      1,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "803885464",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "803885464",
+    "segment": [
+      1,
+      5
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "859686227",
+    "segment": [
+      9,
+      10
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "914636209",
+    "segment": [
+      0,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "916153514",
+    "segment": [
+      16,
+      17
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "916153514",
+    "segment": [
+      17,
+      18
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "935075167",
+    "segment": [
+      3,
+      4
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "999219942",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "999219942",
+    "segment": [
+      1,
+      10
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1000837653",
+    "segment": [
+      0,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1000859413",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1000859414",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1000912608",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1000912608",
+    "segment": [
+      1,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1000912608",
+    "segment": [
+      3,
+      4
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1000912608",
+    "segment": [
+      4,
+      8
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1005535181",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1005535181",
+    "segment": [
+      1,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1006042860",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1006091415",
+    "segment": [
+      1,
+      3
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1006146626",
+    "segment": [
+      0,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1006146626",
+    "segment": [
+      2,
+      12
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1006147366",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1017096839",
+    "segment": [
+      0,
+      11
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1018494707",
+    "segment": [
+      0,
+      3
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1022354217",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1091180276",
+    "segment": [
+      0,
+      7
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1191287230",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1191287232",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1191287233",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1210862861",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1210862862",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1211032225",
+    "segment": [
+      0,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1211909661",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1214829196",
+    "segment": [
+      0,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1214829197",
+    "segment": [
+      0,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1261008273",
+    "segment": [
+      0,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1261008276",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1261008278",
+    "segment": [
+      0,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1261008286",
+    "segment": [
+      1,
+      3
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1261927544",
+    "segment": [
+      0,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1262278954",
+    "segment": [
+      0,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1264165138",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1264165139",
+    "segment": [
+      1,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1264359306",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1264761921",
+    "segment": [
+      0,
+      4
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1264777453",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1319294567",
+    "segment": [
+      0,
+      2
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1348975716",
+    "segment": [
+      0,
+      5
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1348975716",
+    "segment": [
+      5,
+      9
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1354020779",
+    "segment": [
+      0,
+      5
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1380343886",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  },
+  {
+    "way_id": "1460640209",
+    "segment": [
+      0,
+      1
+    ],
+    "reason": "blocked_node"
+  }
+]

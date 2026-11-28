@@ -1,0 +1,325 @@
+{
+  "reviewed_for_date": "2026-11-27",
+  "scope": "Cartagena-Barranquilla corridors 9006 and 90A01; ordinary category I",
+  "status": "partially_validated_not_routable",
+  "approved_tariff_count": 5,
+  "reference_tariffs": [
+    {
+      "name": "MARAHUACO",
+      "category": "I",
+      "amount_cop": 22200,
+      "fosevi_already_included": true,
+      "reviewed_for_date": "2026-11-27",
+      "status": "approved_reference_tariff",
+      "approved_as_routable_edge": false,
+      "evidence": [
+        "rutacostera_tariffs.html",
+        "ani_tarifas"
+      ]
+    },
+    {
+      "name": "PUERTO COLOMBIA",
+      "category": "I",
+      "amount_cop": 20700,
+      "fosevi_already_included": true,
+      "reviewed_for_date": "2026-11-27",
+      "status": "approved_reference_tariff",
+      "approved_as_routable_edge": false,
+      "evidence": [
+        "rutacostera_tariffs.html",
+        "ani_tarifas"
+      ]
+    },
+    {
+      "name": "PAPIROS",
+      "category": "I",
+      "amount_cop": 0,
+      "fosevi_already_included": true,
+      "reviewed_for_date": "2026-11-27",
+      "status": "approved_reference_tariff",
+      "approved_as_routable_edge": false,
+      "evidence": [
+        "rutacostera_tariffs.html",
+        "ani_tarifas",
+        "papiros_signed_20263040017945.pdf:8-9"
+      ]
+    },
+    {
+      "name": "BAYUNCA",
+      "category": "I",
+      "amount_cop": 12600,
+      "fosevi_already_included": true,
+      "reviewed_for_date": "2026-11-27",
+      "status": "approved_reference_tariff",
+      "operator_id": "54",
+      "invias_id": "141",
+      "cross_source_location_difference_m": 8.139,
+      "coordinate_comparison_status": "approved_consistency_screen",
+      "operator_coordinates": [
+        -75.3651177,
+        10.5469428
+      ],
+      "invias_coordinates": [
+        -75.365173,
+        10.546992
+      ],
+      "both_toll_directions_stated_by_invias": true,
+      "approved_as_routable_edge": false,
+      "evidence": [
+        "utpn_tariffs.html",
+        "caribe_final_20263040027835.pdf",
+        "ani_tarifas",
+        "invias_peajes"
+      ]
+    },
+    {
+      "name": "GALAPA",
+      "category": "I",
+      "amount_cop": 13300,
+      "fosevi_already_included": true,
+      "reviewed_for_date": "2026-11-27",
+      "status": "approved_reference_tariff",
+      "operator_id": "57",
+      "invias_id": "140",
+      "cross_source_location_difference_m": 10178.056,
+      "coordinate_comparison_status": "pending_coordinate_conflict",
+      "operator_coordinates": [
+        -74.8945263,
+        10.9292405
+      ],
+      "invias_coordinates": [
+        -74.902122,
+        10.8375330000001
+      ],
+      "both_toll_directions_stated_by_invias": true,
+      "approved_as_routable_edge": false,
+      "evidence": [
+        "utpn_tariffs.html",
+        "caribe_final_20263040027835.pdf",
+        "ani_tarifas",
+        "invias_peajes"
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "road_code": "9006",
+      "feature_ids": [
+        248,
+        481,
+        513
+      ],
+      "coordinate_vertices": 60837,
+      "component_sizes": [
+        60724,
+        58,
+        55
+      ],
+      "all_geometries_length_m": 150605.321,
+      "origin_reference": {
+        "feature": 513,
+        "path": 0,
+        "vertex": 0,
+        "coordinates": [
+          -75.44887488,
+          10.40723901
+        ]
+      },
+      "destination_reference": {
+        "feature": 248,
+        "path": 0,
+        "vertex": 0,
+        "coordinates": [
+          -74.83378412,
+          10.94195082
+        ]
+      },
+      "reference_anchors_connected_undirected": true,
+      "undirected_distance_candidate_m": 118333.152,
+      "driving_directions_validated": false,
+      "routing_approved": false,
+      "method": "WGS84 geodesic segments; coordinates rounded to 8 decimals; no gap snapping or invented connections",
+      "reference_anchor_component_sizes": [
+        60724,
+        60724
+      ]
+    },
+    {
+      "road_code": "90A01",
+      "feature_ids": [
+        287,
+        424,
+        472,
+        533,
+        551,
+        558,
+        560,
+        564,
+        571,
+        572,
+        577
+      ],
+      "coordinate_vertices": 16055,
+      "component_sizes": [
+        15731,
+        324
+      ],
+      "all_geometries_length_m": 147618.635,
+      "origin_reference": {
+        "feature": 424,
+        "path": 0,
+        "vertex": 0,
+        "coordinates": [
+          -75.51546189,
+          10.45204841
+        ]
+      },
+      "destination_reference": {
+        "feature": 287,
+        "path": 0,
+        "vertex": 0,
+        "coordinates": [
+          -74.84091682,
+          11.00946564
+        ]
+      },
+      "reference_anchors_connected_undirected": false,
+      "undirected_distance_candidate_m": null,
+      "driving_directions_validated": false,
+      "routing_approved": false,
+      "method": "WGS84 geodesic segments; coordinates rounded to 8 decimals; no gap snapping or invented connections",
+      "reference_anchor_component_sizes": [
+        15731,
+        324
+      ],
+      "closest_dangling_endpoints_between_anchor_components": {
+        "distance_m": 16.362,
+        "from": [
+          -74.83788197,
+          11.01031107
+        ],
+        "to": [
+          -74.8379606,
+          11.01018519
+        ],
+        "automatically_connected": false
+      }
+    }
+  ],
+  "station_geometry_checks": [
+    {
+      "name": "BAYUNCA",
+      "road_code": "9006",
+      "distance_to_corridor_geometry_m": 2.613,
+      "meaning": "geometric consistency only; not proof of charge by direction"
+    },
+    {
+      "name": "GALAPA",
+      "road_code": "9006",
+      "distance_to_corridor_geometry_m": 0.983,
+      "meaning": "geometric consistency only; not proof of charge by direction"
+    },
+    {
+      "name": "MARAHUACO",
+      "road_code": "90A01",
+      "distance_to_corridor_geometry_m": 13.781,
+      "meaning": "geometric consistency only; not proof of charge by direction"
+    },
+    {
+      "name": "PUERTO COLOMBIA",
+      "road_code": "90A01",
+      "distance_to_corridor_geometry_m": 23.335,
+      "meaning": "geometric consistency only; not proof of charge by direction"
+    },
+    {
+      "name": "PAPIROS",
+      "road_code": "90A01",
+      "distance_to_corridor_geometry_m": 4.73,
+      "meaning": "geometric consistency only; not proof of charge by direction"
+    }
+  ],
+  "initial_filter_omitted_feature_ids": [
+    560
+  ],
+  "rejected_uses": [
+    {
+      "id": "RV01",
+      "use": "Treat 146.6 km whole-project length as road 90A01 distance",
+      "reason": "Includes a separate 36.7 km road; operator identifies 109.9 km for 90A01"
+    },
+    {
+      "id": "RV02",
+      "use": "Sum all multipart road shapes as a single vehicle traversal",
+      "reason": "Shapes contain parallel carriageways, bridges and links; total physical line length is not trip length"
+    },
+    {
+      "id": "RV03",
+      "use": "Treat the original ruta IN (90,80,88) filter as complete coverage of these corridors",
+      "reason": "Feature 560 has codigotramo 90A01 but blank ruta; capture by road code recovers it"
+    },
+    {
+      "id": "RV04",
+      "use": "Use stale INVÍAS values for Marahuaco, Puerto Colombia, Papiros, Laureano Gomez or Tasajera as current quotes",
+      "reason": "Operator observations or signed suspension conflict with the old values; no silent overwrite of originals"
+    },
+    {
+      "id": "RV05",
+      "use": "Use Bayunca sector Los Llanos - Taraza from INVÍAS row",
+      "reason": "Signed resolution identifies Bayunca - Clemencia; reject the copied sector field while keeping the source record"
+    },
+    {
+      "id": "RV06",
+      "use": "Merge Galapa and Galapa 02 by similar name",
+      "reason": "Different corridors, coordinates, identifiers and tariffs"
+    },
+    {
+      "id": "RV07",
+      "use": "Add FOSEVI again to final user tariffs",
+      "reason": "Signed category I table already includes the contribution and final rounding"
+    },
+    {
+      "id": "RV08",
+      "use": "Use outdated Papiros footnote ending in 2025 or the unnumbered draft as current authority",
+      "reason": "The reviewed signed May 2026 resolution is the applicable evidence for the review date"
+    },
+    {
+      "id": "RV09",
+      "use": "Sum every toll as an independent static cost for all vehicles and routes",
+      "reason": "Operator describes benefits dependent on prior payment, direction and elapsed time; ordinary Dijkstra weights cannot silently encode these rules"
+    },
+    {
+      "id": "RV10",
+      "use": "Use polyline order as traffic direction or close geometry gaps by proximity",
+      "reason": "No validated direction field; spatial connection is separate from legal/operational driving permission"
+    }
+  ],
+  "initial_filter_omitted_records": [
+    {
+      "objectid": 560,
+      "ruta": " ",
+      "codigotramo": "90A01",
+      "sector": "Lomita Arena - Barranquilla"
+    }
+  ],
+  "route_publication_gate": {
+    "connectivity": "pending",
+    "driving_directions": "pending",
+    "distance": "pending",
+    "toll_coverage": "pending",
+    "tariffs": "approved",
+    "time_method": "pending",
+    "cost_model": "pending"
+  },
+  "routable_release_approved": false,
+  "source_manifests": [
+    "data/raw/pilot_20261127T233649015239Z/manifest.json",
+    "data/raw/pilot_extra_20261127T233900168441Z/manifest.json"
+  ],
+  "blocking_conditions": [
+    "Resolve and verify selected reference anchors and missing geometry connections",
+    "Validate driving directions independently of polyline order",
+    "Reconstruct ordered traversals and confirm complete toll coverage",
+    "Establish driving-distance evidence and an explicitly estimated or observed time method",
+    "Confirm that supported vehicle/category has no unmodelled history-dependent toll rule"
+  ]
+}

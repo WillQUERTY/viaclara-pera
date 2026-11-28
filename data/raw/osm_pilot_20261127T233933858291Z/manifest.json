@@ -1,0 +1,6 @@
+{
+  "source_url": "https://overpass.private.coffee/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%3Bway%5Bhighway%5D%5Bref~%2290%22%5D%2810.35%2C-75.55%2C11.05%2C-74.80%29%3Bout+meta+geom%3B",
+  "query": "[out:json][timeout:25];way[highway][ref~\"90\"](10.35,-75.55,11.05,-74.80);out meta geom;",
+  "retrieved_at": "2026-11-27T23:39:33.858291+00:00",
+  "error": "The read operation timed out"
+}

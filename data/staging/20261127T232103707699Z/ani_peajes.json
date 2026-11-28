@@ -1,0 +1,3127 @@
+[
+  {
+    "attributes": {
+      "OBJECTID": 89612,
+      "IdPea": "3",
+      "Nombre": "CHINAUTA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Ampliación a tercer carril doble calzada Bogotá - Girardot",
+      "Electronic": "1",
+      "CodVia": "4005",
+      "Pr": null,
+      "Departamento": "Cundinamarca",
+      "Municipio": "Fusagasugá",
+      "Longitud": -74.500107,
+      "Latitud": 4.269378,
+      "GlobalID": "{E68E4D00-005D-4DB0-91AD-F7DD25866A38}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.50010699999996,
+      "y": 4.269377999859789
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89613,
+      "IdPea": "8",
+      "Nombre": "CHUSACA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Ampliación a tercer carril doble calzada Bogotá - Girardot",
+      "Electronic": "1",
+      "CodVia": "4005",
+      "Pr": null,
+      "Departamento": "Cundinamarca",
+      "Municipio": "Sibaté",
+      "Longitud": -74.271805,
+      "Latitud": 4.537452,
+      "GlobalID": "{CBB0D9DE-6261-4A94-8143-008B9AB3C5ED}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.27180499999997,
+      "y": 4.537451999851011
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89614,
+      "IdPea": "26",
+      "Nombre": "CISNEROS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Vías del Nus",
+      "Electronic": "1",
+      "CodVia": "4001",
+      "Pr": "PR 1 + 0.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Cisneros",
+      "Longitud": -75.074777,
+      "Latitud": 6.53633,
+      "GlobalID": "{7D9B47A9-70AA-406E-A097-849755CD2B7C}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.07477699999998,
+      "y": 6.536329999786326
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89615,
+      "IdPea": "176",
+      "Nombre": "PANDEQUESO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Vías del Nus",
+      "Electronic": "1",
+      "CodVia": "2510",
+      "Pr": "KM 38 + 700.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Don Matías",
+      "Longitud": -75.37861,
+      "Latitud": 6.477998,
+      "GlobalID": "{37BDE917-B846-4DED-9A5B-5F57C92FE801}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.37860999999998,
+      "y": 6.477997999788254
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89616,
+      "IdPea": "178",
+      "Nombre": "TRAPICHE",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Vías del Nus",
+      "Electronic": "1",
+      "CodVia": "2510",
+      "Pr": "PR 14 + 900.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Girardota",
+      "Longitud": -75.433016,
+      "Latitud": 6.399637,
+      "GlobalID": "{6DC26BD5-2B88-4BF5-A9C0-69EE78C2F707}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.43301599999995,
+      "y": 6.3996369997907365
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89617,
+      "IdPea": "173",
+      "Nombre": "CABILDO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Vías del Nus",
+      "Electronic": "1",
+      "CodVia": "2510",
+      "Pr": "PR 14 + 900.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Girardota",
+      "Longitud": -75.423661,
+      "Latitud": 6.395797,
+      "GlobalID": "{7802D90B-14A0-46F0-AA7B-9FE0D284304A}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.42366099999998,
+      "y": 6.395796999790896
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89618,
+      "IdPea": "57",
+      "Nombre": "PUENTE AMARILLO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Villavicencio - Yopal",
+      "Electronic": "1",
+      "CodVia": "6510",
+      "Pr": null,
+      "Departamento": "Meta",
+      "Municipio": "Villavicencio",
+      "Longitud": -73.596703,
+      "Latitud": 4.194172,
+      "GlobalID": "{8099DD55-D0F3-4297-AFC2-1636940A002E}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.59670299999993,
+      "y": 4.194171999862207
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89619,
+      "IdPea": "22",
+      "Nombre": "VERACRUZ",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Villavicencio - Yopal",
+      "Electronic": "1",
+      "CodVia": "6510",
+      "Pr": null,
+      "Departamento": "Meta",
+      "Municipio": "Cumaral",
+      "Longitud": -73.448189,
+      "Latitud": 4.261088,
+      "GlobalID": "{1D1B45A0-3D6E-4261-BBB6-C8D2622CE342}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.44818899999996,
+      "y": 4.2610879998600195
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89620,
+      "IdPea": "82",
+      "Nombre": "SAN PEDRO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Villavicencio - Yopal",
+      "Electronic": "1",
+      "CodVia": "6511",
+      "Pr": "PR 15 + 0.000",
+      "Departamento": "Casanare",
+      "Municipio": "Villanueva",
+      "Longitud": -72.943748,
+      "Latitud": 4.678609,
+      "GlobalID": "{6878B3AA-9628-4B9A-8429-740E88F73F9A}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -72.94374799999997,
+      "y": 4.678608999846438
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89621,
+      "IdPea": "2",
+      "Nombre": "CHICORAL",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP Girardot - Cajamarca.",
+      "Electronic": "1",
+      "CodVia": "4004B",
+      "Pr": "PR 17 + 300.000",
+      "Departamento": "Tolima",
+      "Municipio": "Flandes",
+      "Longitud": -74.880531,
+      "Latitud": 4.245502,
+      "GlobalID": "{9E4AA2A0-86C2-4617-832D-D526033A60A3}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.88053099999996,
+      "y": 4.245501999860542
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89622,
+      "IdPea": "60",
+      "Nombre": "GUALANDAY",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP Girardot - Cajamarca.",
+      "Electronic": "1",
+      "CodVia": "4004",
+      "Pr": "PR 9 + 700.000",
+      "Departamento": "Tolima",
+      "Municipio": "Ibagué",
+      "Longitud": -75.050087,
+      "Latitud": 4.300426,
+      "GlobalID": "{118C2CAF-8FDF-4D9E-A8EE-B8BD0E5EF7FB}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.05008699999996,
+      "y": 4.300425999858777
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89623,
+      "IdPea": "110",
+      "Nombre": "COCORA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP Girardot - Cajamarca.",
+      "Electronic": "1",
+      "CodVia": "",
+      "Pr": "KM 13 + 790.821",
+      "Departamento": "Tolima",
+      "Municipio": "Ibagué",
+      "Longitud": -75.2855,
+      "Latitud": 4.405747,
+      "GlobalID": "{FA705475-8EF5-401B-979E-1964AFB7DFEA}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.28549999999996,
+      "y": 4.405746999855352
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89624,
+      "IdPea": "33",
+      "Nombre": "PAVAS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Desarrollo Vial Armenia - Pereira - Manizales.",
+      "Electronic": "0",
+      "CodVia": "29CL03-1",
+      "Pr": "PR 1 + 200.000",
+      "Departamento": "Caldas",
+      "Municipio": "Manizales",
+      "Longitud": -75.587418,
+      "Latitud": 5.027062,
+      "GlobalID": "{255580F5-60CB-4BD7-B63E-A966CBBF88E5}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.58741799999996,
+      "y": 5.027061999835119
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89625,
+      "IdPea": "34",
+      "Nombre": "SANTÁGUEDA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Desarrollo Vial Armenia - Pereira - Manizales.",
+      "Electronic": "0",
+      "CodVia": "29CL03",
+      "Pr": "PR 7 + 200.000",
+      "Departamento": "Caldas",
+      "Municipio": "Manizales",
+      "Longitud": -75.598846,
+      "Latitud": 5.048662,
+      "GlobalID": "{A7A6A7DE-260F-4A88-B1A9-D87F5172051E}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.59884599999998,
+      "y": 5.048661999834398
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89626,
+      "IdPea": "35",
+      "Nombre": "SAN BERNARDO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Desarrollo Vial Armenia - Pereira - Manizales.",
+      "Electronic": "0",
+      "CodVia": "5005",
+      "Pr": "PR 9 + 170.000",
+      "Departamento": "Caldas",
+      "Municipio": "Manizales",
+      "Longitud": -75.594574,
+      "Latitud": 5.0522,
+      "GlobalID": "{2568EDF0-82CF-4308-8133-836B8FCBA023}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.59457399999997,
+      "y": 5.0521999998342695
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89627,
+      "IdPea": "77",
+      "Nombre": "CIRCASIA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Desarrollo Vial Armenia - Pereira - Manizales.",
+      "Electronic": "0",
+      "CodVia": "2901",
+      "Pr": "PR 16 + 850.000",
+      "Departamento": "Quindío",
+      "Municipio": "Filandia",
+      "Longitud": -75.606148,
+      "Latitud": 4.698388,
+      "GlobalID": "{6FD1A8BD-4872-430B-A5F7-881C29238803}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.60614799999996,
+      "y": 4.698387999845772
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89628,
+      "IdPea": "80",
+      "Nombre": "TARAPACÁ I",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Desarrollo Vial Armenia - Pereira - Manizales.",
+      "Electronic": "0",
+      "CodVia": "2902",
+      "Pr": "PR 20 + 800.000",
+      "Departamento": "Caldas",
+      "Municipio": "Chinchiná",
+      "Longitud": -75.616445,
+      "Latitud": 4.939546,
+      "GlobalID": "{D773A923-FB4F-4A0F-9A7A-971E38924DF1}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.61644499999994,
+      "y": 4.939545999837966
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89629,
+      "IdPea": "76",
+      "Nombre": "COROZAL",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Desarrollo Vial Armenia - Pereira - Manizales.",
+      "Electronic": "0",
+      "CodVia": "4002",
+      "Pr": "PR 22 + 650.000",
+      "Departamento": "Valle del Cauca",
+      "Municipio": "Sevilla",
+      "Longitud": -75.899872,
+      "Latitud": 4.407929,
+      "GlobalID": "{83E1412D-C0EF-4130-ABB9-5D6A1FD9FC18}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.89987199999996,
+      "y": 4.407928999855226
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89630,
+      "IdPea": "81",
+      "Nombre": "TARAPACÁ II",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Desarrollo Vial Armenia - Pereira - Manizales.",
+      "Electronic": "0",
+      "CodVia": "29RSC",
+      "Pr": "PR 24 + 800.000",
+      "Departamento": "Risaralda",
+      "Municipio": "Santa Rosa de Cabal",
+      "Longitud": -75.618682,
+      "Latitud": 4.950099,
+      "GlobalID": "{1F53ED6D-7552-4443-91B5-D5A5ABA94DF0}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.61868199999998,
+      "y": 4.950098999837579
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89631,
+      "IdPea": "14",
+      "Nombre": "CAIQUERO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Santafé de Bogotá (Puente el Cortijo)  - Siberia - La Punta - El Vino - La Vega - Villeta",
+      "Electronic": "1",
+      "CodVia": "5008",
+      "Pr": "KM 67 + 950.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Nocaima",
+      "Longitud": -74.414108,
+      "Latitud": 5.065366,
+      "GlobalID": "{E48BBBAE-BD2B-4A00-BEC2-12ED942B482D}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.41410799999994,
+      "y": 5.065365999833859
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89632,
+      "IdPea": "15",
+      "Nombre": "SIBERIA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Santafé de Bogotá (Puente el Cortijo)  - Siberia - La Punta - El Vino - La Vega - Villeta",
+      "Electronic": "1",
+      "CodVia": "5008",
+      "Pr": "KM 9 + 50.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Tenjo",
+      "Longitud": -74.185028,
+      "Latitud": 4.780402,
+      "GlobalID": "{96011526-9024-49EA-915E-71DE61575BB3}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.18502799999999,
+      "y": 4.780401999843117
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89633,
+      "IdPea": "43",
+      "Nombre": "GUARNE",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Desarrollo Vial del Oriente de Medellín - DEVIMED",
+      "Electronic": "1",
+      "CodVia": "6004",
+      "Pr": "KM 7 + 100.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Copacabana",
+      "Longitud": -75.515533,
+      "Latitud": 6.327955,
+      "GlobalID": "{0005107B-5FB8-4AF7-8351-16A83D346819}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.51553299999995,
+      "y": 6.327954999793034
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89634,
+      "IdPea": "40",
+      "Nombre": "LAS PALMAS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Desarrollo Vial del Oriente de Medellín - DEVIMED",
+      "Electronic": "1",
+      "CodVia": "5601",
+      "Pr": "KM 10 + 700.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Retiro",
+      "Longitud": -75.531273,
+      "Latitud": 6.15063,
+      "GlobalID": "{CC4EEFD7-B2E2-4131-80DF-3CAA6FCF4833}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.53127299999994,
+      "y": 6.150629999798751
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89635,
+      "IdPea": "11",
+      "Nombre": "RÍO BOGOTÁ",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Bogotá (Fontibón) - Faca - Los Alpes",
+      "Electronic": "1",
+      "CodVia": "5008A",
+      "Pr": "PR 71 + 500.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Mosquera",
+      "Longitud": -74.179344,
+      "Latitud": 4.6987,
+      "GlobalID": "{BB13AA8B-0E6F-42A7-98C8-B5BE9EA1962B}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.17934399999996,
+      "y": 4.6986999998457675
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89636,
+      "IdPea": "13",
+      "Nombre": "CORZO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Bogotá (Fontibón) - Faca - Los Alpes",
+      "Electronic": "1",
+      "CodVia": "5008A",
+      "Pr": "PR 55 + 500.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Madrid",
+      "Longitud": -74.291145,
+      "Latitud": 4.748722,
+      "GlobalID": "{3BE46543-4014-4EDC-9174-230EBAA26964}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.29114499999997,
+      "y": 4.748721999844157
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89637,
+      "IdPea": "108",
+      "Nombre": "NEGUANJE",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Santa Marta - Riohacha - Paraguachón",
+      "Electronic": "0",
+      "CodVia": "9008",
+      "Pr": "PR 6 + 700.000",
+      "Departamento": "Magdalena",
+      "Municipio": "Santa Marta",
+      "Longitud": -74.109322,
+      "Latitud": 11.253063,
+      "GlobalID": "{82990717-9FCE-482A-ABF8-FCB4FEB8F8D2}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.10932199999996,
+      "y": 11.253062999638447
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89638,
+      "IdPea": "62",
+      "Nombre": "EL EBANAL",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Santa Marta - Riohacha - Paraguachón",
+      "Electronic": "0",
+      "CodVia": "9009",
+      "Pr": "PR 53 + 950.000",
+      "Departamento": "La Guajira",
+      "Municipio": "Riohacha",
+      "Longitud": -73.122124,
+      "Latitud": 11.276194,
+      "GlobalID": "{4409FDEA-29EE-4A1E-BE1B-7C15BF476E53}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.12212399999999,
+      "y": 11.276193999637716
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89639,
+      "IdPea": "63",
+      "Nombre": "ALTO PINO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Santa Marta - Riohacha - Paraguachón",
+      "Electronic": "0",
+      "CodVia": "9010",
+      "Pr": "PR 41 + 120.000",
+      "Departamento": "La Guajira",
+      "Municipio": "Manaure",
+      "Longitud": -72.542564,
+      "Latitud": 11.444818,
+      "GlobalID": "{27743CEB-1718-493C-831E-4ED921A8E0BF}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -72.54256399999997,
+      "y": 11.444817999632617
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89640,
+      "IdPea": "64",
+      "Nombre": "PARAGUACHÓN",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Santa Marta - Riohacha - Paraguachón",
+      "Electronic": "0",
+      "CodVia": "9010",
+      "Pr": "PR 84 + 450.000",
+      "Departamento": "La Guajira",
+      "Municipio": "Maicao",
+      "Longitud": -72.156624,
+      "Latitud": 11.367614,
+      "GlobalID": "{653AA59C-4535-414F-AED4-2CA88CBDEDED}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -72.15662399999997,
+      "y": 11.367613999634967
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89641,
+      "IdPea": "23",
+      "Nombre": "EL ROBLE",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Briceño - Tunja - Sogamoso",
+      "Electronic": "0",
+      "CodVia": "5501",
+      "Pr": "PR 36 + 660.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Sesquilé",
+      "Longitud": -73.839882,
+      "Latitud": 5.031285,
+      "GlobalID": "{55A8D228-F4AE-45CB-9F72-ECA8C9A81346}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.83988199999999,
+      "y": 5.031284999834948
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89642,
+      "IdPea": "25",
+      "Nombre": "ALBARRACÍN",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Briceño - Tunja - Sogamoso",
+      "Electronic": "0",
+      "CodVia": "5501",
+      "Pr": "PR 82 + 252.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Villapinzón",
+      "Longitud": -73.583504,
+      "Latitud": 5.290677,
+      "GlobalID": "{24EB5A3F-B604-4D47-83B3-42F32181FD67}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.58350399999995,
+      "y": 5.290676999826583
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89643,
+      "IdPea": "83",
+      "Nombre": "TUTA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Briceño - Tunja - Sogamoso",
+      "Electronic": "0",
+      "CodVia": "5502",
+      "Pr": "PR 12 + 90.000",
+      "Departamento": "Boyacá",
+      "Municipio": "Cómbita",
+      "Longitud": -73.278435,
+      "Latitud": 5.656912,
+      "GlobalID": "{F7170FFD-01B9-4AE5-9E00-8982EDAB6510}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.27843499999994,
+      "y": 5.656911999814684
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89644,
+      "IdPea": "47",
+      "Nombre": "LOS GARZONES 2",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Córdoba - Sucre",
+      "Electronic": "0",
+      "CodVia": "9004",
+      "Pr": "PR 6 + 130.000",
+      "Departamento": "Córdoba",
+      "Municipio": "Montería",
+      "Longitud": -75.836761,
+      "Latitud": 8.827783,
+      "GlobalID": "{6B96115A-0AAD-40EC-997A-F74C8984B329}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.83676099999997,
+      "y": 8.827782999713532
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89645,
+      "IdPea": "24",
+      "Nombre": "MACHETÁ",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Transversal del Sisga",
+      "Electronic": "1",
+      "CodVia": "5607",
+      "Pr": "PR 27 + 240.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Macheta",
+      "Longitud": -73.553398,
+      "Latitud": 5.077249,
+      "GlobalID": "{ED03BD32-D2E0-4D30-9228-8EDF3BED51CF}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.55339799999996,
+      "y": 5.077248999833484
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89646,
+      "IdPea": "67",
+      "Nombre": "ALTAMIRA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Santana - Mocoa - Neiva",
+      "Electronic": "0",
+      "CodVia": "4504",
+      "Pr": "PR 60 + 507.000",
+      "Departamento": "Huila",
+      "Municipio": "Altamira",
+      "Longitud": -75.700684,
+      "Latitud": 2.142885,
+      "GlobalID": "{A4F1DA94-3F00-4617-9E58-6540DF710589}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.70068399999997,
+      "y": 2.1428849999294233
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89647,
+      "IdPea": "51",
+      "Nombre": "LOS CAUCHOS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Santana - Mocoa - Neiva",
+      "Electronic": "0",
+      "CodVia": "4505",
+      "Pr": "PR 98 + 500.000",
+      "Departamento": "Huila",
+      "Municipio": "Rivera",
+      "Longitud": -75.301956,
+      "Latitud": 2.785578,
+      "GlobalID": "{B44F2C75-42A3-4D91-A805-D6C40F6A9E41}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.30195599999996,
+      "y": 2.785577999908316
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89648,
+      "IdPea": "96",
+      "Nombre": "CALAMAR",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Puerta de Hierro - Palmar de Varela y Carreto - Cruz del Viso",
+      "Electronic": "0",
+      "CodVia": "2515",
+      "Pr": "PR 131 + 76.000",
+      "Departamento": "Bolívar",
+      "Municipio": "Calamar",
+      "Longitud": -74.945015,
+      "Latitud": 10.208106,
+      "GlobalID": "{25A9E132-8D26-491A-B8C5-0C4065FAFD03}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.94501499999996,
+      "y": 10.20810599967049
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89649,
+      "IdPea": "91",
+      "Nombre": "EL CARMEN",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Puerta de Hierro - Palmar de Varela y Carreto - Cruz del Viso",
+      "Electronic": "0",
+      "CodVia": "2515",
+      "Pr": "PR 60 + 650.000",
+      "Departamento": "Bolívar",
+      "Municipio": "El Carmen de Bolívar",
+      "Longitud": -75.124916,
+      "Latitud": 9.682155,
+      "GlobalID": "{ADB34F83-7DDF-480A-9D92-687F19DD4519}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.12491599999998,
+      "y": 9.682154999686773
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89650,
+      "IdPea": "136",
+      "Nombre": "SOPÓ",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Perimetral de Oriente de Cundinamarca",
+      "Electronic": "1",
+      "CodVia": "50CN03",
+      "Pr": "PR 2 + 200.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Sopó",
+      "Longitud": -73.936084,
+      "Latitud": 4.841656,
+      "GlobalID": "{54E2427B-7A0A-4578-A958-16239DEE7E8F}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.93608399999994,
+      "y": 4.84165599984114
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89651,
+      "IdPea": "18",
+      "Nombre": "LA CABAÑA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Perimetral de Oriente de Cundinamarca",
+      "Electronic": "1",
+      "CodVia": "5009",
+      "Pr": "PR 21 + 650.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Guasca",
+      "Longitud": -73.945587,
+      "Latitud": 4.809454,
+      "GlobalID": "{BDFFEAAC-CC67-4E4D-9C95-FE5DEFE02450}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.94558699999999,
+      "y": 4.8094539998422
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89652,
+      "IdPea": "12",
+      "Nombre": "LOS PATIOS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Perimetral de Oriente de Cundinamarca",
+      "Electronic": "1",
+      "CodVia": "5009",
+      "Pr": "PR 0 + 0.000",
+      "Departamento": "Bogotá, D.C.",
+      "Municipio": "Bogotá, D.C.",
+      "Longitud": -74.01058,
+      "Latitud": 4.663374,
+      "GlobalID": "{E1D554B4-B7FF-4861-ABE3-A29F5A66DB30}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.01057999999995,
+      "y": 4.663373999846917
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89653,
+      "IdPea": "30",
+      "Nombre": "EL PLACER",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Rumichaca - Pasto",
+      "Electronic": "1",
+      "CodVia": "2501",
+      "Pr": "PR 0 + 0.000",
+      "Departamento": "Nariño",
+      "Municipio": "Tangua",
+      "Longitud": -77.428397,
+      "Latitud": 1.064573,
+      "GlobalID": "{209BA0FA-CCE0-4A30-B1A8-812B805F6559}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -77.42839699999996,
+      "y": 1.0645729999649511
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89654,
+      "IdPea": "221",
+      "Nombre": "ETD 10+850",
+      "Estado": "Suspendido",
+      "Proyecto": "Rumichaca - Pasto",
+      "Electronic": "0",
+      "CodVia": "",
+      "Pr": "PR 10 + 850.000",
+      "Departamento": "Nariño",
+      "Municipio": "Ipiales",
+      "Longitud": -77.58593,
+      "Latitud": 0.84743,
+      "GlobalID": "{5F0B8F55-4125-43FB-8EA7-FCE0D295412D}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -77.58592999999996,
+      "y": 0.8474299999720836
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89655,
+      "IdPea": "216",
+      "Nombre": "EL CONTADERO",
+      "Estado": "Suspendido",
+      "Proyecto": "Rumichaca - Pasto",
+      "Electronic": "1",
+      "CodVia": "3001",
+      "Pr": "PR 0 + 0.000",
+      "Departamento": "Nariño",
+      "Municipio": "Contadero",
+      "Longitud": -77.5132,
+      "Latitud": 0.93351,
+      "GlobalID": "{DAEB9D95-EC70-40D4-A2F4-715D465FEEA4}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -77.51319999999998,
+      "y": 0.9335099999692862
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89656,
+      "IdPea": "54",
+      "Nombre": "FLANDES",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP Neiva - Espinal - Girardot.",
+      "Electronic": "1",
+      "CodVia": "4507",
+      "Pr": "PR 155 + 270.000",
+      "Departamento": "Tolima",
+      "Municipio": "Espinal",
+      "Longitud": -74.861153,
+      "Latitud": 4.192099,
+      "GlobalID": "{F167813C-CB3A-4170-B0BF-B194AFE21913}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.86115299999994,
+      "y": 4.1920989998622815
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89657,
+      "IdPea": "53",
+      "Nombre": "EL PATÁ",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP Neiva - Espinal - Girardot.",
+      "Electronic": "1",
+      "CodVia": "4506",
+      "Pr": "PR 53 + 400.000",
+      "Departamento": "Huila",
+      "Municipio": "Aipe",
+      "Longitud": -75.203758,
+      "Latitud": 3.393787,
+      "GlobalID": "{7197EC9E-05F1-40B9-B540-60DA8F4B8F46}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.20375799999994,
+      "y": 3.393786999888366
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89658,
+      "IdPea": "52",
+      "Nombre": "NEIVA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP Neiva - Espinal - Girardot.",
+      "Electronic": "0",
+      "CodVia": "4506",
+      "Pr": "PR 3 + 300.000",
+      "Departamento": "Huila",
+      "Municipio": "Neiva",
+      "Longitud": -75.307259,
+      "Latitud": 2.977802,
+      "GlobalID": "{1FA774D4-4CC9-4631-965D-54C30BCAA298}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.30725899999999,
+      "y": 2.977801999902027
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89659,
+      "IdPea": "84",
+      "Nombre": "YUCAO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Malla vial del Meta",
+      "Electronic": "0",
+      "CodVia": "4008",
+      "Pr": "PR 99 + 180.000",
+      "Departamento": "Meta",
+      "Municipio": "Puerto López",
+      "Longitud": -72.169253,
+      "Latitud": 4.351317,
+      "GlobalID": "{71FF8C0B-41E4-4B02-A5D0-3251C59C3282}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -72.16925299999997,
+      "y": 4.351316999857098
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89660,
+      "IdPea": "59",
+      "Nombre": "CASETABLA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Malla vial del Meta",
+      "Electronic": "0",
+      "CodVia": "4008",
+      "Pr": "PR 16 + 230.000",
+      "Departamento": "Meta",
+      "Municipio": "Puerto López",
+      "Longitud": -72.835014,
+      "Latitud": 4.112715,
+      "GlobalID": "{A42FB208-3221-42B4-99CA-CF2DAA7D23E0}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -72.83501399999994,
+      "y": 4.11271499986487
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89661,
+      "IdPea": "58",
+      "Nombre": "LA LIBERTAD",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Malla vial del Meta",
+      "Electronic": "0",
+      "CodVia": "4007",
+      "Pr": "PR 17 + 570.000",
+      "Departamento": "Meta",
+      "Municipio": "Villavicencio",
+      "Longitud": -73.463287,
+      "Latitud": 4.05697,
+      "GlobalID": "{5318D88E-6800-4175-B2BC-5520D946AC99}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.46328699999998,
+      "y": 4.056969999866681
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89662,
+      "IdPea": "56",
+      "Nombre": "OCOA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Malla vial del Meta",
+      "Electronic": "0",
+      "CodVia": "6509",
+      "Pr": "PR 54 + 670.000",
+      "Departamento": "Meta",
+      "Municipio": "Acacías",
+      "Longitud": -73.775192,
+      "Latitud": 4.026259,
+      "GlobalID": "{3B732FC7-E476-405E-A902-31E4ED600F7D}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.77519199999995,
+      "y": 4.026258999867693
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89663,
+      "IdPea": "55",
+      "Nombre": "IRACÁ",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Malla vial del Meta",
+      "Electronic": "0",
+      "CodVia": "6509",
+      "Pr": "PR 6 + 800.000",
+      "Departamento": "Meta",
+      "Municipio": "Granada",
+      "Longitud": -73.706421,
+      "Latitud": 3.633037,
+      "GlobalID": "{9593B5CC-EEA4-4683-A8BB-869222DDA096}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.70642099999998,
+      "y": 3.6330369998805616
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89664,
+      "IdPea": "21",
+      "Nombre": "PIPIRAL",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Chirajara - Fundadores",
+      "Electronic": "1",
+      "CodVia": "4006",
+      "Pr": "KM 71 + 850.000",
+      "Departamento": "Meta",
+      "Municipio": "Villavicencio",
+      "Longitud": -73.72142,
+      "Latitud": 4.200048,
+      "GlobalID": "{FB223485-0252-46AC-9CBA-9C3EF6DE4604}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.72141999999997,
+      "y": 4.2000479998620195
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89665,
+      "IdPea": "20",
+      "Nombre": "NARANJAL",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Chirajara - Fundadores",
+      "Electronic": "1",
+      "CodVia": "4006",
+      "Pr": "KM 50 + 100.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Quetame",
+      "Longitud": -73.834808,
+      "Latitud": 4.279872,
+      "GlobalID": "{25ABB674-C4DF-403B-BB1D-AF25F21B2C7F}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.83480799999995,
+      "y": 4.2798719998594414
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89666,
+      "IdPea": "10",
+      "Nombre": "BOQUERÓN II",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Chirajara - Fundadores",
+      "Electronic": "1",
+      "CodVia": "4006",
+      "Pr": "KM 9 + 200.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Chipaque",
+      "Longitud": -74.05033,
+      "Latitud": 4.454584,
+      "GlobalID": "{630494F4-3043-4881-80FC-F2C2B3C1E87E}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.05032999999997,
+      "y": 4.454583999853744
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89667,
+      "IdPea": "9",
+      "Nombre": "BOQUERÓN I",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Chirajara - Fundadores",
+      "Electronic": "1",
+      "CodVia": "4006",
+      "Pr": "KM 4 + 100.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Chipaque",
+      "Longitud": -74.073395,
+      "Latitud": 4.452599,
+      "GlobalID": "{56F6D853-3CC7-449E-875D-D47B59E0C753}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.07339499999995,
+      "y": 4.452598999853764
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89668,
+      "IdPea": "111",
+      "Nombre": "ARMERO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "APP IP - Cambao - Manizales.",
+      "Electronic": "0",
+      "CodVia": "",
+      "Pr": "PR 55 + 850.000",
+      "Departamento": "Tolima",
+      "Municipio": "Lérida",
+      "Longitud": -74.914426,
+      "Latitud": 4.958352,
+      "GlobalID": "{3390B9D0-8DE8-4A03-8D34-2AFA32F54D18}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.91442599999993,
+      "y": 4.958351999837335
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89669,
+      "IdPea": "4",
+      "Nombre": "HONDA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "APP IP - Cambao - Manizales.",
+      "Electronic": "1",
+      "CodVia": "5007",
+      "Pr": "PR 35 + 100.000",
+      "Departamento": "Tolima",
+      "Municipio": "Honda",
+      "Longitud": -74.820282,
+      "Latitud": 5.201584,
+      "GlobalID": "{4BB31E92-6471-482C-9B01-2AB0764FCC03}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.82028199999996,
+      "y": 5.201583999829419
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89670,
+      "IdPea": "1",
+      "Nombre": "ALVARADO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "APP IP - Cambao - Manizales.",
+      "Electronic": "1",
+      "CodVia": "4305",
+      "Pr": "PR 19 + 855.000",
+      "Departamento": "Tolima",
+      "Municipio": "Alvarado",
+      "Longitud": -74.991661,
+      "Latitud": 4.507609,
+      "GlobalID": "{F8ED13F9-B113-4478-9E7E-40DDCC2ACE6F}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.99166099999997,
+      "y": 4.507608999852015
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89671,
+      "IdPea": "126",
+      "Nombre": "BRISAS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Honda - Puerto Salgar - Girardot",
+      "Electronic": "1",
+      "CodVia": "4501",
+      "Pr": "PR 10 + 200.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Puerto Salgar",
+      "Longitud": -74.639726,
+      "Latitud": 5.458545,
+      "GlobalID": "{922CBA79-872C-49C2-A3E0-92F7E8ECDE99}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.63972599999994,
+      "y": 5.458544999821141
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89672,
+      "IdPea": "124",
+      "Nombre": "CAMBAO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Honda - Puerto Salgar - Girardot",
+      "Electronic": "1",
+      "CodVia": "4509",
+      "Pr": "PR 5 + 900.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "San Juan de Río Seco",
+      "Longitud": -74.719094,
+      "Latitud": 4.946412,
+      "GlobalID": "{33DD7BAF-31BC-4849-9A5E-094DE448E41F}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.71909399999998,
+      "y": 4.946411999837744
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89673,
+      "IdPea": "135",
+      "Nombre": "GUATAQUÍ",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Honda - Puerto Salgar - Girardot",
+      "Electronic": "1",
+      "CodVia": "4508",
+      "Pr": "PR 46 + 500.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Guataquí",
+      "Longitud": -74.797319,
+      "Latitud": 4.564435,
+      "GlobalID": "{AA3FBAFF-D779-405A-8943-FE81A2A73ED3}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.79731899999996,
+      "y": 4.564434999850164
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89674,
+      "IdPea": "65",
+      "Nombre": "LOS ACACIOS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Pamplona - Cúcuta",
+      "Electronic": "1",
+      "CodVia": "5505",
+      "Pr": "PR 119 + 693.000",
+      "Departamento": "Norte de Santander",
+      "Municipio": "Los Patios",
+      "Longitud": -72.57132,
+      "Latitud": 7.721372,
+      "GlobalID": "{B3AC2930-7EAF-4E86-810F-CA493C0AD5FB}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -72.57131999999996,
+      "y": 7.721371999748465
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89675,
+      "IdPea": "144",
+      "Nombre": "PAMPLONITA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Pamplona - Cúcuta",
+      "Electronic": "0",
+      "CodVia": "5505",
+      "Pr": "PR 78 + 210.000",
+      "Departamento": "Norte de Santander",
+      "Municipio": "Pamplonita",
+      "Longitud": -72.619137,
+      "Latitud": 7.421408,
+      "GlobalID": "{F14C2AD5-FE37-429B-9F24-7AF6F636D46B}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -72.61913699999997,
+      "y": 7.42140799975802
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89676,
+      "IdPea": "85",
+      "Nombre": "EL PICACHO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Bucaramanga - Pamplona",
+      "Electronic": "0",
+      "CodVia": "6603",
+      "Pr": "PR 48 + 0.000",
+      "Departamento": "Santander",
+      "Municipio": "Piedecuesta",
+      "Longitud": -72.968979,
+      "Latitud": 7.107969,
+      "GlobalID": "{AE0F5A3E-0375-4927-B5C0-EED22CC30226}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -72.96897899999993,
+      "y": 7.1079689997680155
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89677,
+      "IdPea": "123",
+      "Nombre": "JUAN MINA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Cartagena - Barranquilla y Circunvalar de la Prosperidad",
+      "Electronic": "1",
+      "CodVia": "25AT04",
+      "Pr": "PR 20 + 300.000",
+      "Departamento": "Atlántico",
+      "Municipio": "Galapa",
+      "Longitud": -74.894495,
+      "Latitud": 10.929328,
+      "GlobalID": "{17565FC4-56D3-444F-B2B8-4ADE0FA288DC}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.89449499999995,
+      "y": 10.929327999648322
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89678,
+      "IdPea": "103",
+      "Nombre": "GALAPA 02",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Cartagena - Barranquilla y Circunvalar de la Prosperidad",
+      "Electronic": "1",
+      "CodVia": "25AT04",
+      "Pr": "PR 12 + 700.000",
+      "Departamento": "Atlántico",
+      "Municipio": "Galapa",
+      "Longitud": -74.844541,
+      "Latitud": 10.886767,
+      "GlobalID": "{B48BAFDA-356B-4DE3-B259-E0C7A4E18525}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.84454099999994,
+      "y": 10.88676699964965
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89679,
+      "IdPea": "106",
+      "Nombre": "PAPIROS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Cartagena - Barranquilla y Circunvalar de la Prosperidad",
+      "Electronic": "1",
+      "CodVia": "90A01",
+      "Pr": "PR 103 + 800.000",
+      "Departamento": "Atlántico",
+      "Municipio": "Puerto Colombia",
+      "Longitud": -74.889588,
+      "Latitud": 11.0127,
+      "GlobalID": "{B080B0BF-2288-4BA7-BA40-80E03FBB449B}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.88958799999995,
+      "y": 11.012699999645772
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89680,
+      "IdPea": "104",
+      "Nombre": "PUERTO COLOMBIA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Cartagena - Barranquilla y Circunvalar de la Prosperidad",
+      "Electronic": "1",
+      "CodVia": "90A01",
+      "Pr": "PR 93 + 600.000",
+      "Departamento": "Atlántico",
+      "Municipio": "Tubará",
+      "Longitud": -74.956105,
+      "Latitud": 10.967563,
+      "GlobalID": "{DF915C80-81F7-4E5F-912F-8D5D6FBFBBAF}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.95610499999998,
+      "y": 10.96756299964714
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89681,
+      "IdPea": "101",
+      "Nombre": "MARAHUACO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Cartagena - Barranquilla y Circunvalar de la Prosperidad",
+      "Electronic": "1",
+      "CodVia": "90A01",
+      "Pr": "PR 15 + 110.000",
+      "Departamento": "Bolívar",
+      "Municipio": "Cartagena",
+      "Longitud": -75.450559,
+      "Latitud": 10.574535,
+      "GlobalID": "{55702333-B829-4358-ADDB-54F2470C9B75}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.45055899999994,
+      "y": 10.57453499965918
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89682,
+      "IdPea": "115",
+      "Nombre": "LA LIZAMA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Bucaramanga - Barrancabermeja - Yondó",
+      "Electronic": "1",
+      "CodVia": "6601",
+      "Pr": "PR 18 + 100.000",
+      "Departamento": "Santander",
+      "Municipio": "Barrancabermeja",
+      "Longitud": -73.717392,
+      "Latitud": 7.083517,
+      "GlobalID": "{C8B2F28F-B447-4B33-8FE6-1027FCB2B8A5}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.71739199999996,
+      "y": 7.083516999768798
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89683,
+      "IdPea": "117",
+      "Nombre": "ZARAGOZA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "APP - Conexión Norte.",
+      "Electronic": "1",
+      "CodVia": "25AN17",
+      "Pr": "PR 21 + 310.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Zaragoza",
+      "Longitud": -74.894704,
+      "Latitud": 7.633288,
+      "GlobalID": "{235D30BC-F93D-42EE-867F-276D5352E092}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.89470399999993,
+      "y": 7.633287999751285
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89684,
+      "IdPea": "27",
+      "Nombre": "PUERTO BERRÍO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "APP Autopista al Río Magdalena 2.",
+      "Electronic": "1",
+      "CodVia": "6206",
+      "Pr": "PR 85 + 10.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Puerto Berrío",
+      "Longitud": -74.501381,
+      "Latitud": 6.496662,
+      "GlobalID": "{5B18B6FA-C830-4921-94DF-065E0236BDBD}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.50138099999998,
+      "y": 6.496661999787648
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89685,
+      "IdPea": "171",
+      "Nombre": "CIRILO",
+      "Estado": "Suspendido",
+      "Proyecto": "Autopista al Mar 2",
+      "Electronic": "0",
+      "CodVia": "9001",
+      "Pr": "PR 18 + 70.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Turbo",
+      "Longitud": -76.744636,
+      "Latitud": 8.212907,
+      "GlobalID": "{14D40ACD-1D2F-4A18-9861-594422EB299C}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -76.74463599999996,
+      "y": 8.212906999732878
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89686,
+      "IdPea": "185",
+      "Nombre": "ABURRÁ",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Autopista al Mar 1",
+      "Electronic": "1",
+      "CodVia": "6204A",
+      "Pr": "PR 45 + 300.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Medellín",
+      "Longitud": -75.651083,
+      "Latitud": 6.293192,
+      "GlobalID": "{90F2C414-7941-4DA4-AA35-2903ECDFED92}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.65108299999997,
+      "y": 6.293191999794158
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89687,
+      "IdPea": "128",
+      "Nombre": "IRRA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Autopista Conexión Pacífico 3",
+      "Electronic": "1",
+      "CodVia": "2903",
+      "Pr": "PR 36 + 750.000",
+      "Departamento": "Caldas",
+      "Municipio": "Neira",
+      "Longitud": -75.657461,
+      "Latitud": 5.257732,
+      "GlobalID": "{451F7E2B-1566-43CD-98B1-53A05304FF97}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.65746099999996,
+      "y": 5.257731999827606
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89688,
+      "IdPea": "79",
+      "Nombre": "ACAPULCO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Autopista Conexión Pacífico 3",
+      "Electronic": "1",
+      "CodVia": "2507",
+      "Pr": "PR 24 + 20.000",
+      "Departamento": "Caldas",
+      "Municipio": "Belalcázar",
+      "Longitud": -75.858871,
+      "Latitud": 4.999062,
+      "GlobalID": "{D251C30D-F0AF-49A9-BDBF-44DE82C4FDC0}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.85887099999997,
+      "y": 4.999061999836008
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89689,
+      "IdPea": "36",
+      "Nombre": "SUPIA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Autopista Conexión Pacífico 3",
+      "Electronic": "0",
+      "CodVia": "2508",
+      "Pr": "PR 81 + 510.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Caramanta",
+      "Longitud": -75.570252,
+      "Latitud": 5.540526,
+      "GlobalID": "{A335B205-7F6C-4D64-801E-E5B85A5CBC14}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.57025199999998,
+      "y": 5.540525999818469
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89690,
+      "IdPea": "127",
+      "Nombre": "GUAICO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Autopista Conexión Pacífico 3",
+      "Electronic": "1",
+      "CodVia": "5004B",
+      "Pr": "PR 9 + 235.000",
+      "Departamento": "Caldas",
+      "Municipio": "Risaralda",
+      "Longitud": -75.760278,
+      "Latitud": 5.105917,
+      "GlobalID": "{92CC569C-D9A0-4959-9BFF-D49CB4AD2D86}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.76027799999997,
+      "y": 5.1059169998325356
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89691,
+      "IdPea": "37",
+      "Nombre": "LA PINTADA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Autopista Conexión Pacífico 2",
+      "Electronic": "1",
+      "CodVia": "25B01",
+      "Pr": "PR 12 + 710.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Jericó",
+      "Longitud": -75.679156,
+      "Latitud": 5.812156,
+      "GlobalID": "{E032B97A-36EB-4BF4-9175-F810F91A4E31}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.67915599999998,
+      "y": 5.8121559998097005
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89692,
+      "IdPea": "38",
+      "Nombre": "PRIMAVERA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Autopista Conexión Pacífico 2",
+      "Electronic": "1",
+      "CodVia": "2509",
+      "Pr": "PR 38 + 800.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Santa Bárbara",
+      "Longitud": -75.594025,
+      "Latitud": 5.968797,
+      "GlobalID": "{0629527D-9CD8-43FC-A170-62264B63130E}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.59402499999999,
+      "y": 5.968796999804627
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89693,
+      "IdPea": "220",
+      "Nombre": "ANCÓN SUR",
+      "Estado": "Suspendido",
+      "Proyecto": "Autopista Conexión Pacífico 1",
+      "Electronic": "0",
+      "CodVia": "2509",
+      "Pr": "PR 54 + 700.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Caldas",
+      "Longitud": -75.63569,
+      "Latitud": 6.09106,
+      "GlobalID": "{4B681B72-EEB3-4B8B-AD08-B5EC848F5031}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.63568999999995,
+      "y": 6.091059999800666
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89694,
+      "IdPea": "39",
+      "Nombre": "AMAGÁ",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Autopista Conexión Pacífico 1",
+      "Electronic": "0",
+      "CodVia": "6003",
+      "Pr": "PR 89 + 396.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Caldas",
+      "Longitud": -75.659874,
+      "Latitud": 6.046949,
+      "GlobalID": "{7AA367F8-9F4D-4362-BE62-9CAC724C6BFD}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.65987399999995,
+      "y": 6.046948999802095
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89695,
+      "IdPea": "90",
+      "Nombre": "SAN ONOFRE",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Antioquia - Bolívar",
+      "Electronic": "1",
+      "CodVia": "9005",
+      "Pr": "PR 21 + 500.000",
+      "Departamento": "Sucre",
+      "Municipio": "San Onofre",
+      "Longitud": -75.393358,
+      "Latitud": 9.872531,
+      "GlobalID": "{D042A912-A180-4347-843C-CAB8C98E7277}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.39335799999998,
+      "y": 9.872530999680876
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89696,
+      "IdPea": "50",
+      "Nombre": "CAIMANERA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Antioquia - Bolívar",
+      "Electronic": "1",
+      "CodVia": "9004",
+      "Pr": "PR 41 + 150.000",
+      "Departamento": "Sucre",
+      "Municipio": "Coveñas",
+      "Longitud": -75.606506,
+      "Latitud": 9.465677,
+      "GlobalID": "{3CA6EF2F-65DF-4FEB-BC4F-3BDA14A46D9D}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.60650599999997,
+      "y": 9.465676999693523
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89697,
+      "IdPea": "49",
+      "Nombre": "MATA DE CAÑA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Antioquia - Bolívar",
+      "Electronic": "1",
+      "CodVia": "2103",
+      "Pr": "PR 32 + 500.000",
+      "Departamento": "Córdoba",
+      "Municipio": "Lorica",
+      "Longitud": -75.819862,
+      "Latitud": 9.091459,
+      "GlobalID": "{23ACF548-A35A-4176-B65F-E92A1CC34ED1}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.81986199999994,
+      "y": 9.091458999705232
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89698,
+      "IdPea": "139",
+      "Nombre": "SAN CARLOS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Antioquia - Bolívar",
+      "Electronic": "1",
+      "CodVia": "4514",
+      "Pr": "KM 9 + 660.000",
+      "Departamento": "Córdoba",
+      "Municipio": "San Carlos",
+      "Longitud": -75.716599,
+      "Latitud": 8.709985,
+      "GlobalID": "{9127042B-3609-4B3A-9B98-8CB10A7D155A}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.71659899999997,
+      "y": 8.70998499971724
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89699,
+      "IdPea": "46",
+      "Nombre": "CEDROS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Antioquia - Bolívar",
+      "Electronic": "1",
+      "CodVia": "7401",
+      "Pr": "PR 47 + 0.000",
+      "Departamento": "Córdoba",
+      "Municipio": "Montería",
+      "Longitud": -75.998909,
+      "Latitud": 8.819775,
+      "GlobalID": "{EDC2280A-B6AF-4390-9B51-E1FFB87AF79B}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.99890899999997,
+      "y": 8.819774999713763
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89700,
+      "IdPea": "45",
+      "Nombre": "PURGATORIO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Antioquia - Bolívar",
+      "Electronic": "1",
+      "CodVia": "2310",
+      "Pr": "PR 32 + 600.000",
+      "Departamento": "Córdoba",
+      "Municipio": "Montería",
+      "Longitud": -75.763725,
+      "Latitud": 8.630711,
+      "GlobalID": "{FB4E2D2D-2667-4090-BAED-6A2259A40213}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.76372499999997,
+      "y": 8.630710999719746
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89701,
+      "IdPea": "44",
+      "Nombre": "MANGUITOS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Antioquia - Bolívar",
+      "Electronic": "1",
+      "CodVia": "2513",
+      "Pr": "PR 52 + 200.000",
+      "Departamento": "Córdoba",
+      "Municipio": "Planeta Rica",
+      "Longitud": -75.530099,
+      "Latitud": 8.301572,
+      "GlobalID": "{A06F223A-2786-4588-8453-1A6FF8207FBC}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.53009899999995,
+      "y": 8.30157199973007
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89702,
+      "IdPea": "28",
+      "Nombre": "LA APARTADA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Antioquia - Bolívar",
+      "Electronic": "1",
+      "CodVia": "2513",
+      "Pr": "PR 11 + 800.000",
+      "Departamento": "Córdoba",
+      "Municipio": "La Apartada",
+      "Longitud": -75.30281,
+      "Latitud": 8.031508,
+      "GlobalID": "{68F758B1-CF16-4631-AE5B-A0353A3F22C2}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.30280999999997,
+      "y": 8.031507999738624
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89703,
+      "IdPea": "19",
+      "Nombre": "UNISABANA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Accesos Norte a Bogotá",
+      "Electronic": "1",
+      "CodVia": "45A04",
+      "Pr": "PR 5 + 700.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Chía",
+      "Longitud": -74.031464,
+      "Latitud": 4.855403,
+      "GlobalID": "{4E25DAA5-F908-4738-9D52-A601ACB2AD6A}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.03146399999997,
+      "y": 4.855402999840664
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89704,
+      "IdPea": "16",
+      "Nombre": "ANDES",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Accesos Norte a Bogotá",
+      "Electronic": "1",
+      "CodVia": "45A04",
+      "Pr": "PR 2 + 800.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Chía",
+      "Longitud": -74.033081,
+      "Latitud": 4.830003,
+      "GlobalID": "{88DEF0E4-3823-4F4F-A6AE-714190993EBF}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.03308099999998,
+      "y": 4.830002999841498
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89705,
+      "IdPea": "17",
+      "Nombre": "FUSCA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP - Accesos Norte a Bogotá",
+      "Electronic": "1",
+      "CodVia": "5501",
+      "Pr": "PR 3 + 900.000",
+      "Departamento": "Cundinamarca",
+      "Municipio": "Chía",
+      "Longitud": -74.028931,
+      "Latitud": 4.835358,
+      "GlobalID": "{0F883051-3D83-4414-BAF5-10B52FAEE1FD}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.02893099999994,
+      "y": 4.83535799984133
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89706,
+      "IdPea": "215",
+      "Nombre": "ARROYO DE PIEDRA",
+      "Estado": "Suspendido",
+      "Proyecto": "IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",
+      "Electronic": "0",
+      "CodVia": "9006",
+      "Pr": "PR 62 + 35.000",
+      "Departamento": "Atlántico",
+      "Municipio": "Repelón",
+      "Longitud": -75.066936,
+      "Latitud": 10.650256,
+      "GlobalID": "{5506C262-DA05-40B2-9B39-5D14D3D926F4}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.06693599999994,
+      "y": 10.650255999656899
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89707,
+      "IdPea": "175",
+      "Nombre": "NIQUÍA",
+      "Estado": "Suspendido",
+      "Proyecto": "IP - Vías del Nus",
+      "Electronic": "0",
+      "CodVia": "",
+      "Pr": "PR 2 + 200.000",
+      "Departamento": "Antioquia",
+      "Municipio": "Bello",
+      "Longitud": -75.526596,
+      "Latitud": 6.345101,
+      "GlobalID": "{1423E9EE-9948-429A-AEEE-DA5D93AF70AA}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.52659599999998,
+      "y": 6.345100999792507
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89708,
+      "IdPea": "166",
+      "Nombre": "MORRISON",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Troncal del Magdalena Sabana de Torres - Curumaní C2.",
+      "Electronic": "0",
+      "CodVia": "4514",
+      "Pr": "PR 40 + 200.000",
+      "Departamento": "Cesar",
+      "Municipio": "Río de Oro",
+      "Longitud": -73.560015,
+      "Latitud": 8.092349,
+      "GlobalID": "{02408E97-C650-42BE-BAFE-30A6F44F01A0}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.56001499999996,
+      "y": 8.092348999736728
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89709,
+      "IdPea": "162",
+      "Nombre": "AGUAS NEGRAS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.",
+      "Electronic": "0",
+      "CodVia": "4511",
+      "Pr": "PR 83 + 300.000",
+      "Departamento": "Santander",
+      "Municipio": "Puerto Parra",
+      "Longitud": -73.952462,
+      "Latitud": 6.645326,
+      "GlobalID": "{D240463B-35E3-44ED-8420-459740765E49}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.95246199999997,
+      "y": 6.645325999782869
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89710,
+      "IdPea": "161",
+      "Nombre": "ZAMBITO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.",
+      "Electronic": "0",
+      "CodVia": "4511",
+      "Pr": "PR 9 + 500.000",
+      "Departamento": "Santander",
+      "Municipio": "Cimitarra",
+      "Longitud": -74.456992,
+      "Latitud": 6.294714,
+      "GlobalID": "{DE09E7C7-F4BD-4082-A3DC-3C545446FC65}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.45699199999996,
+      "y": 6.294713999794129
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89711,
+      "IdPea": "153",
+      "Nombre": "PAILITAS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Troncal del Magdalena Sabana de Torres - Curumaní C2.",
+      "Electronic": "0",
+      "CodVia": "4515",
+      "Pr": "PR 28 + 600.000",
+      "Departamento": "Cesar",
+      "Municipio": "Pailitas",
+      "Longitud": -73.669722,
+      "Latitud": 8.852804,
+      "GlobalID": "{877E97F1-EBC4-4C12-9476-E87F5704BC60}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.66972199999998,
+      "y": 8.852803999712728
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89712,
+      "IdPea": "152",
+      "Nombre": "LA GÓMEZ",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Troncal del Magdalena Sabana de Torres - Curumaní C2.",
+      "Electronic": "0",
+      "CodVia": "4513",
+      "Pr": "PR 37 + 500.000",
+      "Departamento": "Santander",
+      "Municipio": "Sabana de Torres",
+      "Longitud": -73.546519,
+      "Latitud": 7.397176,
+      "GlobalID": "{450BC858-8C24-4E94-B3E6-3B94A1DB41CF}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.54651899999999,
+      "y": 7.397175999758811
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89713,
+      "IdPea": "94",
+      "Nombre": "TURBACO",
+      "Estado": "Suspendido",
+      "Proyecto": "IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",
+      "Electronic": "0",
+      "CodVia": "9005",
+      "Pr": "PR 96 + 500.000",
+      "Departamento": "Bolívar",
+      "Municipio": "Turbaco",
+      "Longitud": -75.443443,
+      "Latitud": 10.357028,
+      "GlobalID": "{1371A437-59AF-40E9-83A2-1707BCE0223D}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.44344299999995,
+      "y": 10.357027999665918
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89714,
+      "IdPea": "122",
+      "Nombre": "GALAPA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",
+      "Electronic": "0",
+      "CodVia": "9006",
+      "Pr": "PR 101 + 927.000",
+      "Departamento": "Atlántico",
+      "Municipio": "Baranoa",
+      "Longitud": -74.902122,
+      "Latitud": 10.837533,
+      "GlobalID": "{6DE6700F-63F1-4C6C-AE80-616099E32837}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.90212199999996,
+      "y": 10.83753299965114
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89715,
+      "IdPea": "92",
+      "Nombre": "GAMBOTE",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",
+      "Electronic": "0",
+      "CodVia": "9005",
+      "Pr": "PR 61 + 666.000",
+      "Departamento": "Bolívar",
+      "Municipio": "Arjona",
+      "Longitud": -75.264267,
+      "Latitud": 10.136159,
+      "GlobalID": "{12EDFD96-0414-4DA3-AE4F-EC016EC8A383}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.26426699999996,
+      "y": 10.136158999672691
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89716,
+      "IdPea": "102",
+      "Nombre": "BAYUNCA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",
+      "Electronic": "0",
+      "CodVia": "9006",
+      "Pr": "PR 19 + 630.000",
+      "Departamento": "Bolívar",
+      "Municipio": "Clemencia",
+      "Longitud": -75.365173,
+      "Latitud": 10.546992,
+      "GlobalID": "{BFDD9A95-58D1-4288-BB79-A37F6349D21D}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.36517299999997,
+      "y": 10.54699199966005
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89717,
+      "IdPea": "105",
+      "Nombre": "SABANAGRANDE",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",
+      "Electronic": "1",
+      "CodVia": "2516",
+      "Pr": "PR 64 + 850.000",
+      "Departamento": "Atlántico",
+      "Municipio": "Sabanagrande",
+      "Longitud": -74.759003,
+      "Latitud": 10.799603,
+      "GlobalID": "{AE467D37-DD7E-4595-B623-FD3CD0FF25A8}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.75900299999995,
+      "y": 10.799602999652295
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89718,
+      "IdPea": "93",
+      "Nombre": "PASACABALLOS",
+      "Estado": "Funcionamiento",
+      "Proyecto": "IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",
+      "Electronic": "0",
+      "CodVia": "90BLB",
+      "Pr": "PR 17 + 200.000",
+      "Departamento": "Bolívar",
+      "Municipio": "Turbaná",
+      "Longitud": -75.445772,
+      "Latitud": 10.244507,
+      "GlobalID": "{96A10F2C-54B7-4FA3-9A6A-AC63205F9D62}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.44577199999998,
+      "y": 10.244506999669387
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89719,
+      "IdPea": "71",
+      "Nombre": "PASO LA TORRE",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Nueva Malla Vial del Valle Accesos Cali y Palmira.",
+      "Electronic": "1",
+      "CodVia": "23VL02",
+      "Pr": "KM 1 + 750.000",
+      "Departamento": "Valle del Cauca",
+      "Municipio": "Yumbo",
+      "Longitud": -76.457651,
+      "Latitud": 3.627602,
+      "GlobalID": "{9551D73E-762D-4184-93E5-E4203A71CC4C}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -76.45765099999994,
+      "y": 3.627601999880704
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89720,
+      "IdPea": "68",
+      "Nombre": "VILLA RICA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Nueva Malla Vial del Valle Accesos Cali y Palmira.",
+      "Electronic": "1",
+      "CodVia": "2504",
+      "Pr": "PR 90 + 400.000",
+      "Departamento": "Cauca",
+      "Municipio": "Villa Rica",
+      "Longitud": -76.460045,
+      "Latitud": 3.151276,
+      "GlobalID": "{530BD7A3-5B46-4F98-B7C0-C36DAB6876A2}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -76.46004499999998,
+      "y": 3.1512759998963373
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89721,
+      "IdPea": "70",
+      "Nombre": "CENCAR",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Nueva Malla Vial del Valle Accesos Cali y Palmira.",
+      "Electronic": "1",
+      "CodVia": "23VL01",
+      "Pr": "KM 3 + 200.000",
+      "Departamento": "Valle del Cauca",
+      "Municipio": "Palmira",
+      "Longitud": -76.462683,
+      "Latitud": 3.557337,
+      "GlobalID": "{82D95773-5308-4A15-A0AA-221B88D9A51D}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -76.46268299999997,
+      "y": 3.557336999883059
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89722,
+      "IdPea": "73",
+      "Nombre": "ROZO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Nueva Malla Vial del Valle Accesos Cali y Palmira.",
+      "Electronic": "1",
+      "CodVia": "2505B",
+      "Pr": "KM 17 + 400.000",
+      "Departamento": "Valle del Cauca",
+      "Municipio": "Palmira",
+      "Longitud": -76.381091,
+      "Latitud": 3.643896,
+      "GlobalID": "{70A1EFA4-2F9A-4101-B7E3-C29B7039FB8C}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -76.38109099999997,
+      "y": 3.643895999880193
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89723,
+      "IdPea": "75",
+      "Nombre": "CERRITO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Nueva Malla Vial del Valle Accesos Cali y Palmira.",
+      "Electronic": "1",
+      "CodVia": "2505",
+      "Pr": "PR 44 + 900.000",
+      "Departamento": "Valle del Cauca",
+      "Municipio": "Ginebra",
+      "Longitud": -76.31918,
+      "Latitud": 3.713022,
+      "GlobalID": "{3246093B-3E84-43DB-8905-760AD24FDA5B}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -76.31917999999996,
+      "y": 3.7130219998779146
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89724,
+      "IdPea": "74",
+      "Nombre": "MEDIACANOA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Nueva Malla Vial del Valle Accesos Cali y Palmira.",
+      "Electronic": "1",
+      "CodVia": "2301",
+      "Pr": "PR 36 + 600.000",
+      "Departamento": "Valle del Cauca",
+      "Municipio": "Yotoco",
+      "Longitud": -76.411322,
+      "Latitud": 3.759912,
+      "GlobalID": "{F29683A9-CD82-4B32-AA5A-F9F6AC0BD7BA}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -76.41132199999998,
+      "y": 3.7599119998763997
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89725,
+      "IdPea": "72",
+      "Nombre": "CIAT",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Nueva Malla Vial del Valle Accesos Cali y Palmira.",
+      "Electronic": "1",
+      "CodVia": "2505",
+      "Pr": "PR 16 + 100.000",
+      "Departamento": "Valle del Cauca",
+      "Municipio": "Palmira",
+      "Longitud": -76.343279,
+      "Latitud": 3.523449,
+      "GlobalID": "{75B27BBF-748A-413F-9D55-24F5005537ED}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -76.34327899999994,
+      "y": 3.523448999884118
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89726,
+      "IdPea": "69",
+      "Nombre": "ESTAMBUL",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Nueva Malla Vial del Valle Accesos Cali y Palmira.",
+      "Electronic": "1",
+      "CodVia": "2505",
+      "Pr": "PR 5 + 100.000",
+      "Departamento": "Valle del Cauca",
+      "Municipio": "Palmira",
+      "Longitud": -76.443065,
+      "Latitud": 3.500739,
+      "GlobalID": "{63EEE1C4-BB09-4989-86BE-129ADD1A43B4}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -76.44306499999993,
+      "y": 3.5007389998849052
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89727,
+      "IdPea": "48",
+      "Nombre": "LOS GARZONES 1",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Córdoba - Sucre",
+      "Electronic": "0",
+      "CodVia": "2103",
+      "Pr": "PR 1 + 400.000",
+      "Departamento": "Córdoba",
+      "Municipio": "Cereté",
+      "Longitud": -75.824585,
+      "Latitud": 8.845198,
+      "GlobalID": "{CD8F2B00-6941-47C3-83DD-75633DED72CA}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.82458499999996,
+      "y": 8.845197999712962
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89728,
+      "IdPea": "89",
+      "Nombre": "LAS FLORES",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Córdoba - Sucre",
+      "Electronic": "0",
+      "CodVia": "2515",
+      "Pr": "PR 5 + 850.000",
+      "Departamento": "Sucre",
+      "Municipio": "Morroa",
+      "Longitud": -75.320053,
+      "Latitud": 9.318891,
+      "GlobalID": "{B1318769-8D54-4518-A99F-700D59B87100}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.32005299999997,
+      "y": 9.318890999698146
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89729,
+      "IdPea": "88",
+      "Nombre": "LA ESPERANZA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Córdoba - Sucre",
+      "Electronic": "0",
+      "CodVia": "25SC01",
+      "Pr": "PR 15 + 400.000",
+      "Departamento": "Sucre",
+      "Municipio": "Tolú Viejo",
+      "Longitud": -75.435951,
+      "Latitud": 9.430742,
+      "GlobalID": "{E62EA56E-6FD7-46D8-B4D3-97EFF158EEFB}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -75.43595099999999,
+      "y": 9.43074199969465
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89730,
+      "IdPea": "66",
+      "Nombre": "LA LOMA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Ruta del Sol - Sector 3",
+      "Electronic": "0",
+      "CodVia": "4516",
+      "Pr": "PR 41 + 800.000",
+      "Departamento": "Cesar",
+      "Municipio": "El Paso",
+      "Longitud": -73.639435,
+      "Latitud": 9.638003,
+      "GlobalID": "{688EB72A-4115-45A1-A094-FEBCA727A24D}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.63943499999993,
+      "y": 9.63800299968815
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89731,
+      "IdPea": "99",
+      "Nombre": "EL COPEY",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Ruta del Sol - Sector 3",
+      "Electronic": "1",
+      "CodVia": "4517",
+      "Pr": "PR 10 + 500.000",
+      "Departamento": "Cesar",
+      "Municipio": "El Copey",
+      "Longitud": -73.923826,
+      "Latitud": 10.060372,
+      "GlobalID": "{90642544-45D9-4C91-89D7-3C5CB9AB2256}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.92382599999996,
+      "y": 10.060371999675047
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89732,
+      "IdPea": "107",
+      "Nombre": "TUCURINCA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Ruta del Sol - Sector 3",
+      "Electronic": "1",
+      "CodVia": "4518",
+      "Pr": "PR 48 + 700.000",
+      "Departamento": "Magdalena",
+      "Municipio": "Aracataca",
+      "Longitud": -74.168495,
+      "Latitud": 10.608983,
+      "GlobalID": "{3DA97C47-AFA8-474F-85C4-3A6304F100DE}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.16849499999995,
+      "y": 10.608982999658119
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89733,
+      "IdPea": "100",
+      "Nombre": "VALENCIA",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Ruta del Sol - Sector 3",
+      "Electronic": "0",
+      "CodVia": "8003",
+      "Pr": "PR 87 + 500.000",
+      "Departamento": "Cesar",
+      "Municipio": "Valledupar",
+      "Longitud": -73.430756,
+      "Latitud": 10.259704,
+      "GlobalID": "{58D7E9A3-D857-4794-9F88-928A0184B6FD}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -73.43075599999997,
+      "y": 10.259703999668911
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89734,
+      "IdPea": "98",
+      "Nombre": "EL DIFÍCIL",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Ruta del Sol - Sector 3",
+      "Electronic": "0",
+      "CodVia": "8002",
+      "Pr": "PR 67 + 100.000",
+      "Departamento": "Magdalena",
+      "Municipio": "Nueva Granada",
+      "Longitud": -74.267754,
+      "Latitud": 9.831166,
+      "GlobalID": "{5EBB22F2-D14E-48DF-B7FB-D9B411E669A1}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.26775399999997,
+      "y": 9.831165999682176
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89735,
+      "IdPea": "95",
+      "Nombre": "PUENTE PLATO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "Ruta del Sol - Sector 3",
+      "Electronic": "1",
+      "CodVia": "8002",
+      "Pr": "PR 0 + 500.000",
+      "Departamento": "Magdalena",
+      "Municipio": "Plato",
+      "Longitud": -74.808983,
+      "Latitud": 9.791388,
+      "GlobalID": "{4FE0FEDE-5D36-4624-BC92-83D3BBBE2169}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -74.80898299999996,
+      "y": 9.791387999683394
+    }
+  },
+  {
+    "attributes": {
+      "OBJECTID": 89736,
+      "IdPea": "31",
+      "Nombre": "LOBOGUERRERO",
+      "Estado": "Funcionamiento",
+      "Proyecto": "APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.",
+      "Electronic": "0",
+      "CodVia": "4001",
+      "Pr": "PR 63 + 700.000",
+      "Departamento": "Valle del Cauca",
+      "Municipio": "Dagua",
+      "Longitud": -76.665594,
+      "Latitud": 3.763004,
+      "GlobalID": "{67906A77-7917-4E96-8C27-54FF36614FC2}",
+      "created_user": "PUBLICADOR",
+      "created_date": 1704789557000,
+      "last_edited_user": "PUBLICADOR",
+      "last_edited_date": 1704789557000
+    },
+    "geometry": {
+      "x": -76.66559399999994,
+      "y": 3.7630039998762785
+    }
+  }
+]

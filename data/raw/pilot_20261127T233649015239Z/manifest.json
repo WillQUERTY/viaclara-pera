@@ -1,0 +1,78 @@
+{
+  "capture_id": "pilot_20261127T233649015239Z",
+  "evidence": [
+    {
+      "id": "rutacostera_tariffs.html",
+      "source_url": "https://rutacostera.co/peajes/",
+      "final_url": "https://rutacostera.co/peajes/",
+      "path": "data/raw/pilot_20261127T233649015239Z/rutacostera_tariffs.html",
+      "retrieved_at": "2026-11-27T23:36:50.036190+00:00",
+      "sha256": "11ee02f79993b07bcc98dd2f7d1619d69e80de0d98cdbca0092fc584721db277",
+      "bytes": 231698
+    },
+    {
+      "id": "rutacostera_corridor.html",
+      "source_url": "https://rutacostera.co/conoce-la-ruta/",
+      "final_url": "https://rutacostera.co/conoce-la-ruta/",
+      "path": "data/raw/pilot_20261127T233649015239Z/rutacostera_corridor.html",
+      "retrieved_at": "2026-11-27T23:36:50.882522+00:00",
+      "sha256": "6fa754e3322ac77f7f31d1bdf0cb586a5c7abb7882a85e608e1fc289ddc531c0",
+      "bytes": 450716
+    },
+    {
+      "id": "rutacostera_uf1.html",
+      "source_url": "https://rutacostera.co/conoce-la-ruta/unidad-funcional-1/",
+      "final_url": "https://rutacostera.co/conoce-la-ruta/unidad-funcional-1/",
+      "path": "data/raw/pilot_20261127T233649015239Z/rutacostera_uf1.html",
+      "retrieved_at": "2026-11-27T23:36:51.651379+00:00",
+      "sha256": "18b71edb98ec7cab07b69435eeac755a8a00e5afe0913f0611d301c5fabba85b",
+      "bytes": 137578
+    },
+    {
+      "id": "rutacostera_uf6.html",
+      "source_url": "https://rutacostera.co/conoce-la-ruta/unidad-funcional-6/",
+      "final_url": "https://rutacostera.co/conoce-la-ruta/unidad-funcional-6/",
+      "path": "data/raw/pilot_20261127T233649015239Z/rutacostera_uf6.html",
+      "retrieved_at": "2026-11-27T23:36:52.302475+00:00",
+      "sha256": "016ff2fab92fcb0d579e405319a0ef0688a3d5eabab72e4ec3708f1cee625383",
+      "bytes": 140713
+    },
+    {
+      "id": "rutacostera_conditions.html",
+      "source_url": "https://rutacostera.co/conoce-la-ruta/estado/",
+      "final_url": "https://rutacostera.co/conoce-la-ruta/estado/",
+      "path": "data/raw/pilot_20261127T233649015239Z/rutacostera_conditions.html",
+      "retrieved_at": "2026-11-27T23:36:52.902542+00:00",
+      "sha256": "9cb69907303b6e815e5a9d20efc1816fff7a1e32406e2887e231037535219bce",
+      "bytes": 142093
+    },
+    {
+      "id": "rmsierramar_tariffs.html",
+      "source_url": "https://rmsierramar.com.co/servicios/peajes/",
+      "final_url": "https://rmsierramar.com.co/servicios/peajes/",
+      "path": "data/raw/pilot_20261127T233649015239Z/rmsierramar_tariffs.html",
+      "retrieved_at": "2026-11-27T23:36:53.581787+00:00",
+      "sha256": "35fd460f86ffd0d0092f9f5e2f5b66e528de63c89d81d6f4a70b31c6b4f8c38d",
+      "bytes": 215263
+    },
+    {
+      "id": "papiros_signed_20263040017945.pdf",
+      "source_url": "https://rutacostera.co/wp-content/uploads/2026/05/Resolucion-Prorroga-Papiros-Mayo-2026.pdf",
+      "final_url": "https://rutacostera.co/wp-content/uploads/2026/05/Resolucion-Prorroga-Papiros-Mayo-2026.pdf",
+      "path": "data/raw/pilot_20261127T233649015239Z/papiros_signed_20263040017945.pdf",
+      "retrieved_at": "2026-11-27T23:36:54.100456+00:00",
+      "sha256": "d58a630917534bd925ca67ceb2f26cc4dcdaddd275ce255e2d26b38e4673a4dc",
+      "bytes": 259268
+    },
+    {
+      "id": "papiros_ministry_draft.pdf",
+      "source_url": "https://mintransporte.gov.co/info/mintransporte/media/anexos/Kp16BQIN.pdf",
+      "final_url": "https://mintransporte.gov.co/info/mintransporte/media/anexos/Kp16BQIN.pdf",
+      "path": "data/raw/pilot_20261127T233649015239Z/papiros_ministry_draft.pdf",
+      "retrieved_at": "2026-11-27T23:36:54.685514+00:00",
+      "sha256": "87cac3bfdead6e8d997ffff058f0f8b535a68b586e0f46b7f1cc0865ea8889ac",
+      "bytes": 326827
+    }
+  ],
+  "errors": []
+}

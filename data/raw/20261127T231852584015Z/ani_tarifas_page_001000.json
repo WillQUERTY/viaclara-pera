@@ -1,0 +1,228 @@
+[{"idpeaje":"127","peaje":"GUAICO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"E2-II","valor":"9800"}
+,{"idpeaje":"127","peaje":"GUAICO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"E1-III","valor":"10000"}
+,{"idpeaje":"127","peaje":"GUAICO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"E2-III","valor":"9800"}
+,{"idpeaje":"127","peaje":"GUAICO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"E1-IV","valor":"10000"}
+,{"idpeaje":"127","peaje":"GUAICO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"E2-IV","valor":"9800"}
+,{"idpeaje":"127","peaje":"GUAICO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"E1-V","valor":"22400"}
+,{"idpeaje":"127","peaje":"GUAICO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"E2-V","valor":"22500"}
+,{"idpeaje":"127","peaje":"GUAICO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"E1-VI","valor":"28800"}
+,{"idpeaje":"127","peaje":"GUAICO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"E1-VII","valor":"32900"}
+,{"idpeaje":"127","peaje":"GUAICO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"E2-VII","valor":"33000"}
+,{"idpeaje":"128","peaje":"IRRA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"17600"}
+,{"idpeaje":"128","peaje":"IRRA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"21700"}
+,{"idpeaje":"128","peaje":"IRRA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"21700"}
+,{"idpeaje":"128","peaje":"IRRA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"21700"}
+,{"idpeaje":"128","peaje":"IRRA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"51600"}
+,{"idpeaje":"128","peaje":"IRRA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"64700"}
+,{"idpeaje":"128","peaje":"IRRA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"74600"}
+,{"idpeaje":"128","peaje":"IRRA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"9100"}
+,{"idpeaje":"128","peaje":"IRRA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"11100"}
+,{"idpeaje":"128","peaje":"IRRA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIIE","valor":"11100"}
+,{"idpeaje":"128","peaje":"IRRA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IVE","valor":"11100"}
+,{"idpeaje":"135","peaje":"GUATAQUÍ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"15300"}
+,{"idpeaje":"135","peaje":"GUATAQUÍ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"21400"}
+,{"idpeaje":"135","peaje":"GUATAQUÍ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"29400"}
+,{"idpeaje":"135","peaje":"GUATAQUÍ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"39400"}
+,{"idpeaje":"135","peaje":"GUATAQUÍ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"55600"}
+,{"idpeaje":"135","peaje":"GUATAQUÍ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"90100"}
+,{"idpeaje":"135","peaje":"GUATAQUÍ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"102900"}
+,{"idpeaje":"135","peaje":"GUATAQUÍ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"4600"}
+,{"idpeaje":"135","peaje":"GUATAQUÍ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"6400"}
+,{"idpeaje":"135","peaje":"GUATAQUÍ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIIE","valor":"8800"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"14800"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"23100"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"38800"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"57300"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"78000"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"78800"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EA","valor":"13100"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EG","valor":"9700"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"ER","valor":"12700"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"3000"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"15800"}
+,{"idpeaje":"136","peaje":"SOPÓ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIA","valor":"8300"}
+,{"idpeaje":"139","peaje":"SAN CARLOS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"19400"}
+,{"idpeaje":"139","peaje":"SAN CARLOS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"28500"}
+,{"idpeaje":"139","peaje":"SAN CARLOS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"28500"}
+,{"idpeaje":"139","peaje":"SAN CARLOS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"28500"}
+,{"idpeaje":"139","peaje":"SAN CARLOS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"30300"}
+,{"idpeaje":"139","peaje":"SAN CARLOS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"44300"}
+,{"idpeaje":"139","peaje":"SAN CARLOS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"44400"}
+,{"idpeaje":"140","peaje":"LABERINTO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"14700"}
+,{"idpeaje":"140","peaje":"LABERINTO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"16900"}
+,{"idpeaje":"140","peaje":"LABERINTO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"18700"}
+,{"idpeaje":"140","peaje":"LABERINTO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"24300"}
+,{"idpeaje":"140","peaje":"LABERINTO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"38100"}
+,{"idpeaje":"140","peaje":"LABERINTO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"53400"}
+,{"idpeaje":"140","peaje":"LABERINTO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"60700"}
+,{"idpeaje":"140","peaje":"LABERINTO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"2200"}
+,{"idpeaje":"140","peaje":"LABERINTO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"2200"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"21800"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"27100"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"32200"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"45800"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"64700"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"81500"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"94400"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"2400"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE3","valor":"2700"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE4","valor":"2700"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE1A","valor":"2700"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE1B","valor":"2700"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"2700"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIIE","valor":"12000"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IVE","valor":"12000"}
+,{"idpeaje":"144","peaje":"PAMPLONITA","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VE","valor":"26400"}
+,{"idpeaje":"148","peaje":"RANCHO CAMACHO","ultimofechacambiopeaje":"2025-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"19074"}
+,{"idpeaje":"148","peaje":"RANCHO CAMACHO","ultimofechacambiopeaje":"2025-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"23374"}
+,{"idpeaje":"148","peaje":"RANCHO CAMACHO","ultimofechacambiopeaje":"2025-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"29074"}
+,{"idpeaje":"148","peaje":"RANCHO CAMACHO","ultimofechacambiopeaje":"2025-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"36774"}
+,{"idpeaje":"148","peaje":"RANCHO CAMACHO","ultimofechacambiopeaje":"2025-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"55974"}
+,{"idpeaje":"148","peaje":"RANCHO CAMACHO","ultimofechacambiopeaje":"2025-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"69874"}
+,{"idpeaje":"148","peaje":"RANCHO CAMACHO","ultimofechacambiopeaje":"2025-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"80774"}
+,{"idpeaje":"149","peaje":"LA RENTA","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"18200"}
+,{"idpeaje":"149","peaje":"LA RENTA","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"22200"}
+,{"idpeaje":"149","peaje":"LA RENTA","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"27700"}
+,{"idpeaje":"149","peaje":"LA RENTA","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"35000"}
+,{"idpeaje":"149","peaje":"LA RENTA","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"53200"}
+,{"idpeaje":"149","peaje":"LA RENTA","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"66500"}
+,{"idpeaje":"149","peaje":"LA RENTA","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"76900"}
+,{"idpeaje":"150","peaje":"LA PAZ","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"22000"}
+,{"idpeaje":"150","peaje":"LA PAZ","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"27300"}
+,{"idpeaje":"150","peaje":"LA PAZ","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"32000"}
+,{"idpeaje":"150","peaje":"LA PAZ","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"45600"}
+,{"idpeaje":"150","peaje":"LA PAZ","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"64800"}
+,{"idpeaje":"150","peaje":"LA PAZ","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"81300"}
+,{"idpeaje":"150","peaje":"LA PAZ","ultimofechacambiopeaje":"2024-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"93800"}
+,{"idpeaje":"152","peaje":"LA GÓMEZ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"16300"}
+,{"idpeaje":"152","peaje":"LA GÓMEZ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"20500"}
+,{"idpeaje":"152","peaje":"LA GÓMEZ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"47600"}
+,{"idpeaje":"152","peaje":"LA GÓMEZ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"57100"}
+,{"idpeaje":"152","peaje":"LA GÓMEZ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"67200"}
+,{"idpeaje":"152","peaje":"LA GÓMEZ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EA","valor":"15000"}
+,{"idpeaje":"152","peaje":"LA GÓMEZ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EG","valor":"10600"}
+,{"idpeaje":"152","peaje":"LA GÓMEZ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"ER","valor":"14700"}
+,{"idpeaje":"152","peaje":"LA GÓMEZ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"8500"}
+,{"idpeaje":"152","peaje":"LA GÓMEZ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"10600"}
+,{"idpeaje":"153","peaje":"PAILITAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"14800"}
+,{"idpeaje":"153","peaje":"PAILITAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"16100"}
+,{"idpeaje":"153","peaje":"PAILITAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"32900"}
+,{"idpeaje":"153","peaje":"PAILITAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"42000"}
+,{"idpeaje":"153","peaje":"PAILITAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"47600"}
+,{"idpeaje":"153","peaje":"PAILITAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EA","valor":"15000"}
+,{"idpeaje":"153","peaje":"PAILITAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EG","valor":"10600"}
+,{"idpeaje":"153","peaje":"PAILITAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"ER","valor":"14700"}
+,{"idpeaje":"153","peaje":"PAILITAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"7400"}
+,{"idpeaje":"161","peaje":"ZAMBITO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"16300"}
+,{"idpeaje":"161","peaje":"ZAMBITO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"20500"}
+,{"idpeaje":"161","peaje":"ZAMBITO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"47600"}
+,{"idpeaje":"161","peaje":"ZAMBITO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"57100"}
+,{"idpeaje":"161","peaje":"ZAMBITO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"67200"}
+,{"idpeaje":"161","peaje":"ZAMBITO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EA","valor":"15000"}
+,{"idpeaje":"161","peaje":"ZAMBITO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EG","valor":"10600"}
+,{"idpeaje":"161","peaje":"ZAMBITO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"ER","valor":"14700"}
+,{"idpeaje":"161","peaje":"ZAMBITO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"8500"}
+,{"idpeaje":"161","peaje":"ZAMBITO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"10600"}
+,{"idpeaje":"162","peaje":"AGUAS NEGRAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"16300"}
+,{"idpeaje":"162","peaje":"AGUAS NEGRAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"20500"}
+,{"idpeaje":"162","peaje":"AGUAS NEGRAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"47600"}
+,{"idpeaje":"162","peaje":"AGUAS NEGRAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"57100"}
+,{"idpeaje":"162","peaje":"AGUAS NEGRAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"67200"}
+,{"idpeaje":"162","peaje":"AGUAS NEGRAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EA","valor":"15000"}
+,{"idpeaje":"162","peaje":"AGUAS NEGRAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EG","valor":"10600"}
+,{"idpeaje":"162","peaje":"AGUAS NEGRAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"ER","valor":"14700"}
+,{"idpeaje":"162","peaje":"AGUAS NEGRAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"8500"}
+,{"idpeaje":"162","peaje":"AGUAS NEGRAS","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"10600"}
+,{"idpeaje":"166","peaje":"MORRISON","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"14800"}
+,{"idpeaje":"166","peaje":"MORRISON","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"16100"}
+,{"idpeaje":"166","peaje":"MORRISON","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"32900"}
+,{"idpeaje":"166","peaje":"MORRISON","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"42000"}
+,{"idpeaje":"166","peaje":"MORRISON","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"47600"}
+,{"idpeaje":"166","peaje":"MORRISON","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EA","valor":"15000"}
+,{"idpeaje":"166","peaje":"MORRISON","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"EG","valor":"10600"}
+,{"idpeaje":"166","peaje":"MORRISON","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"ER","valor":"14700"}
+,{"idpeaje":"166","peaje":"MORRISON","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"7400"}
+,{"idpeaje":"166","peaje":"MORRISON","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"553"}
+,{"idpeaje":"171","peaje":"CIRILO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"13300"}
+,{"idpeaje":"171","peaje":"CIRILO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"14900"}
+,{"idpeaje":"171","peaje":"CIRILO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"14900"}
+,{"idpeaje":"171","peaje":"CIRILO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"14900"}
+,{"idpeaje":"171","peaje":"CIRILO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"30400"}
+,{"idpeaje":"171","peaje":"CIRILO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"39100"}
+,{"idpeaje":"171","peaje":"CIRILO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"43900"}
+,{"idpeaje":"171","peaje":"CIRILO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"6700"}
+,{"idpeaje":"171","peaje":"CIRILO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"9800"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"20300"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"22400"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"23800"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"34500"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"59800"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"75000"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"86500"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"2100"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2025-07-11T00:00:00.000","idcategoriatarifa":"IE1","valor":"1000"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"2100"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2025-07-11T00:00:00.000","idcategoriatarifa":"IIE1","valor":"1000"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIIE","valor":"7600"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IVE","valor":"10700"}
+,{"idpeaje":"173","peaje":"CABILDO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VE","valor":"18400"}
+,{"idpeaje":"176","peaje":"PANDEQUESO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"17700"}
+,{"idpeaje":"176","peaje":"PANDEQUESO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"19700"}
+,{"idpeaje":"176","peaje":"PANDEQUESO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"19700"}
+,{"idpeaje":"176","peaje":"PANDEQUESO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"19700"}
+,{"idpeaje":"176","peaje":"PANDEQUESO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"41000"}
+,{"idpeaje":"176","peaje":"PANDEQUESO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"55500"}
+,{"idpeaje":"176","peaje":"PANDEQUESO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"60300"}
+,{"idpeaje":"176","peaje":"PANDEQUESO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"1300"}
+,{"idpeaje":"176","peaje":"PANDEQUESO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE1","valor":"3700"}
+,{"idpeaje":"176","peaje":"PANDEQUESO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"1300"}
+,{"idpeaje":"176","peaje":"PANDEQUESO","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE1","valor":"3700"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"20300"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"22400"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"23800"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"34500"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"59800"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"75000"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"86500"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE","valor":"2100"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2025-07-11T00:00:00.000","idcategoriatarifa":"IE1","valor":"1000"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE","valor":"2100"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2025-07-11T00:00:00.000","idcategoriatarifa":"IIE1","valor":"1000"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIIE","valor":"7600"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IVE","valor":"10700"}
+,{"idpeaje":"178","peaje":"TRAPICHE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VE","valor":"18400"}
+,{"idpeaje":"179","peaje":"RIO GRANDE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"13300"}
+,{"idpeaje":"179","peaje":"RIO GRANDE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"14900"}
+,{"idpeaje":"179","peaje":"RIO GRANDE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"14900"}
+,{"idpeaje":"179","peaje":"RIO GRANDE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"14900"}
+,{"idpeaje":"179","peaje":"RIO GRANDE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"30400"}
+,{"idpeaje":"179","peaje":"RIO GRANDE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"39100"}
+,{"idpeaje":"179","peaje":"RIO GRANDE","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"43900"}
+,{"idpeaje":"180","peaje":"CHAPARRAL","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"13300"}
+,{"idpeaje":"180","peaje":"CHAPARRAL","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"14900"}
+,{"idpeaje":"180","peaje":"CHAPARRAL","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"14900"}
+,{"idpeaje":"180","peaje":"CHAPARRAL","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"14900"}
+,{"idpeaje":"180","peaje":"CHAPARRAL","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"30400"}
+,{"idpeaje":"180","peaje":"CHAPARRAL","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"39100"}
+,{"idpeaje":"180","peaje":"CHAPARRAL","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"43900"}
+,{"idpeaje":"185","peaje":"ABURRÁ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"I","valor":"27300"}
+,{"idpeaje":"185","peaje":"ABURRÁ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"II","valor":"31700"}
+,{"idpeaje":"185","peaje":"ABURRÁ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"III","valor":"31700"}
+,{"idpeaje":"185","peaje":"ABURRÁ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IV","valor":"31700"}
+,{"idpeaje":"185","peaje":"ABURRÁ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"V","valor":"71500"}
+,{"idpeaje":"185","peaje":"ABURRÁ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VI","valor":"91600"}
+,{"idpeaje":"185","peaje":"ABURRÁ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"VII","valor":"108200"}
+,{"idpeaje":"185","peaje":"ABURRÁ","ultimofechacambiopeaje":"2025-04-01T00:00:00.000","idcategoriatarifa":"EA","valor":"9000"}
+,{"idpeaje":"185","peaje":"ABURRÁ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IE1","valor":"2900"}
+,{"idpeaje":"185","peaje":"ABURRÁ","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"IIE1","valor":"3300"}
+,{"idpeaje":"215","peaje":"ARROYO DE PIEDRA","ultimofechacambiopeaje":"2026-01-10T00:00:00.000","idcategoriatarifa":"I","valor":"17400"}
+,{"idpeaje":"215","peaje":"ARROYO DE PIEDRA","ultimofechacambiopeaje":"2026-01-10T00:00:00.000","idcategoriatarifa":"II","valor":"22300"}
+,{"idpeaje":"215","peaje":"ARROYO DE PIEDRA","ultimofechacambiopeaje":"2026-01-10T00:00:00.000","idcategoriatarifa":"III","valor":"37400"}
+,{"idpeaje":"215","peaje":"ARROYO DE PIEDRA","ultimofechacambiopeaje":"2026-01-10T00:00:00.000","idcategoriatarifa":"IV","valor":"57300"}
+,{"idpeaje":"215","peaje":"ARROYO DE PIEDRA","ultimofechacambiopeaje":"2026-01-10T00:00:00.000","idcategoriatarifa":"V","valor":"74700"}
+,{"idpeaje":"220","peaje":"ANCÓN SUR","ultimofechacambiopeaje":"2026-01-16T00:00:00.000","idcategoriatarifa":"UNICA","valor":"4100"}
+,{"idpeaje":"221","peaje":"ETD 10+850","ultimofechacambiopeaje":"2023-02-01T00:00:00.000","idcategoriatarifa":"I","valor":"0"}
+,{"idpeaje":"221","peaje":"ETD 10+850","ultimofechacambiopeaje":"2023-02-01T00:00:00.000","idcategoriatarifa":"II","valor":"0"}
+,{"idpeaje":"221","peaje":"ETD 10+850","ultimofechacambiopeaje":"2023-02-01T00:00:00.000","idcategoriatarifa":"III","valor":"0"}
+,{"idpeaje":"221","peaje":"ETD 10+850","ultimofechacambiopeaje":"2023-02-01T00:00:00.000","idcategoriatarifa":"IV","valor":"0"}
+,{"idpeaje":"221","peaje":"ETD 10+850","ultimofechacambiopeaje":"2023-02-01T00:00:00.000","idcategoriatarifa":"V","valor":"0"}]

@@ -1,0 +1,6 @@
+{
+  "url": "https://hermes2.invias.gov.co/server/rest/services/MapaCarreteras/PosteReferencia/FeatureServer/0/query?f=json&where=codigotramo%3D%279006%27+AND+postereferencia+IN+%2819%2C20%2C101%2C102%29&outSR=4326&outFields=objectid%2Ccodigotramo%2Cpostereferencia%2Cdistancia%2Clado%2Cestado%2Cglobalid&returnGeometry=true&orderByFields=objectid",
+  "retrieved_at": "2026-11-28T00:52:09.129591+00:00",
+  "sha256": "b10f9fedd8c9dcf9a735475ce037786963f15d609f81421ecdedb1760b354726",
+  "bytes": 1615
+}

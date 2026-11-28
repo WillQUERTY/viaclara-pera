@@ -1,0 +1,227 @@
+{
+  "id" : "x6id-4v3g",
+  "name" : "Precios Combustibles (2017-1)",
+  "assetType" : "filter",
+  "attribution" : "Ministerio de Minas y Energía - MinEnergía, Bogotá D.C.",
+  "averageRating" : 0,
+  "category" : "Economía y Finanzas",
+  "createdAt" : 1590524252,
+  "description" : "En este conjunto de Datos se tiene los precios de venta del combustible reportados por las Estaciones de Servicio (EDS) acorde al precio regulado o de mercado.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 13261,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "CC_40_BY_SA",
+  "locked" : false,
+  "modifyingViewUid" : "exxm-uyfs",
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 37362966,
+  "provenance" : "community",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1624598241,
+  "publicationGroup" : 15201999,
+  "publicationStage" : "published",
+  "queryString" : "SELECT `departamentocodigo`, `departamentonombre`, `municipiocodigo`, `municipionombre`, `agente`, `bandera`, `direccion`, `producto`, `precio`, `estado`, `fecharegistro` WHERE `fecharegistro` > \"2015-01-01T00:00:00\" ORDER BY `fecharegistro` ASC NULL LAST",
+  "rowsUpdatedAt" : 1526414463,
+  "tableId" : 15201999,
+  "totalTimesRated" : 0,
+  "viewCount" : 9106,
+  "viewLastModified" : 1766186206,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1590525066,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 3760364,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1590525066,
+    "targetAudience" : "public",
+    "workflowId" : 2188,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1590525066,
+      "failureCount" : 0,
+      "startedAt" : 1590525066,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "yapu-ri6g",
+      "displayName" : "Santiago Merchán"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 543368167,
+    "name" : "departamentocodigo",
+    "dataTypeName" : "text",
+    "description" : "codigo del departamento",
+    "fieldName" : "departamentocodigo",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 64885502,
+    "width" : 169,
+    "format" : { }
+  }, {
+    "id" : 543368168,
+    "name" : "departamentonombre",
+    "dataTypeName" : "text",
+    "description" : "nombre del departamento",
+    "fieldName" : "departamentonombre",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 64885525,
+    "width" : 169,
+    "format" : { }
+  }, {
+    "id" : 543368169,
+    "name" : "municipiocodigo",
+    "dataTypeName" : "text",
+    "description" : "código del municipio",
+    "fieldName" : "municipiocodigo",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 64885526,
+    "width" : 169,
+    "format" : { }
+  }, {
+    "id" : 543368170,
+    "name" : "municipionombre",
+    "dataTypeName" : "text",
+    "description" : "nombre del municipio",
+    "fieldName" : "municipionombre",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 64885527,
+    "width" : 169,
+    "format" : { }
+  }, {
+    "id" : 543368171,
+    "name" : "agente",
+    "dataTypeName" : "text",
+    "fieldName" : "agente",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 64885585,
+    "width" : 169,
+    "format" : { }
+  }, {
+    "id" : 543368172,
+    "name" : "bandera",
+    "dataTypeName" : "text",
+    "fieldName" : "bandera",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 64885586,
+    "width" : 169,
+    "format" : { }
+  }, {
+    "id" : 543368173,
+    "name" : "direccion",
+    "dataTypeName" : "text",
+    "fieldName" : "direccion",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 64885587,
+    "width" : 169,
+    "format" : { }
+  }, {
+    "id" : 543368174,
+    "name" : "producto",
+    "dataTypeName" : "text",
+    "fieldName" : "producto",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 64885613,
+    "width" : 169,
+    "format" : { }
+  }, {
+    "id" : 543368175,
+    "name" : "precio",
+    "dataTypeName" : "number",
+    "fieldName" : "precio",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 64885614,
+    "width" : 168,
+    "format" : { }
+  }, {
+    "id" : 543368176,
+    "name" : "estado",
+    "dataTypeName" : "number",
+    "fieldName" : "estado",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 64885615,
+    "width" : 168,
+    "format" : { }
+  }, {
+    "id" : 543368177,
+    "name" : "fecharegistro",
+    "dataTypeName" : "calendar_date",
+    "fieldName" : "fecharegistro",
+    "position" : 11,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 64885616,
+    "width" : 168,
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Creative Commons Attribution | Share Alike 4.0 International",
+    "logoUrl" : "images/licenses/cc30bysa.png",
+    "termsLink" : "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Información de la Entidad" : {
+        "Municipio" : "Bogotá D.C.",
+        "Nombre de la Entidad" : "Ministerio de Minas y Energía",
+        "Orden" : "Nacional",
+        "Sector" : "Minas y Energía",
+        "Área o dependencia" : "MINISTERIO DE MINAS Y ENERGÍA",
+        "Departamento" : "Bogotá D.C."
+      },
+      "Información de Datos" : {
+        "Cobertura Geográfica" : "Nacional",
+        "Idioma" : "Español",
+        "Frecuencia de Actualización" : "Mensual"
+      }
+    },
+    "rowLabel" : "El precio por estación EDS y por producto  ",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "yapu-ri6g",
+    "displayName" : "Santiago Merchán",
+    "screenName" : "Santiago Merchán",
+    "type" : "interactive"
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "srxm-dgnd",
+    "displayName" : "Ministerio de Minas y Energia",
+    "screenName" : "Ministerio de Minas y Energia",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "precio", "combustible", "gasolina", "minminas", "ministerio", "minas", "energía" ],
+  "flags" : [ "calculatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType", "soqlBasedView" ]
+}

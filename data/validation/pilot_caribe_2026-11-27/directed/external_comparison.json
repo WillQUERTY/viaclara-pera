@@ -1,0 +1,39 @@
+{
+  "independent_shortest_distance_validation": "not_established_by_a_fastest_route_reference",
+  "comparisons": [
+    {
+      "origin": "cartagena",
+      "destination": "barranquilla",
+      "native_distance_m": 111942,
+      "external_distance_m": 120298.6,
+      "difference_m": -8356.6,
+      "absolute_relative_difference_percent": 6.9465,
+      "external_source_sha256": "215256998977bd1e2df948ca8d8bb1206abb25ecda6165f570de3533fe4ae9b2",
+      "external_source_data_version": null,
+      "native_objective": "shortest_distance_in_admitted_graph",
+      "external_objective": "OSRM route service: fastest/profile weighting",
+      "external_weight_name": "routability",
+      "comparison_is_same_objective": false,
+      "result": "different_objectives_no_distance_equality_expected",
+      "limits": "Not an independent validation of shortest distance. External network version absent; endpoints are nearby source nodes, not identical coordinates.",
+      "service_documentation": "https://project-osrm.org/docs/v5.24.0/api/#route-service"
+    },
+    {
+      "origin": "barranquilla",
+      "destination": "cartagena",
+      "native_distance_m": 112116,
+      "external_distance_m": 118559.1,
+      "difference_m": -6443.1,
+      "absolute_relative_difference_percent": 5.4345,
+      "external_source_sha256": "a87c1abb5be737d1c647e45fdc2258e10c7b4c785a7b90f60d63444c3be39b79",
+      "external_source_data_version": null,
+      "native_objective": "shortest_distance_in_admitted_graph",
+      "external_objective": "OSRM route service: fastest/profile weighting",
+      "external_weight_name": "routability",
+      "comparison_is_same_objective": false,
+      "result": "different_objectives_no_distance_equality_expected",
+      "limits": "Not an independent validation of shortest distance. External network version absent; endpoints are nearby source nodes, not identical coordinates.",
+      "service_documentation": "https://project-osrm.org/docs/v5.24.0/api/#route-service"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "capture_id": "routing_reference_20261127T235123443265Z",
+  "purpose": "independent driving-model reference for validation only; not PERA production routing",
+  "evidence": [
+    {
+      "id": "cordialidad_forward",
+      "path": "data/raw/routing_reference_20261127T235123443265Z/cordialidad_forward.json",
+      "source_url": "https://router.project-osrm.org/route/v1/driving/-75.44887488,10.40723901;-74.83378412,10.94195082?overview=full&geometries=geojson&steps=true&annotations=distance%2Cduration%2Cnodes&generate_hints=false&radiuses=25%3B25",
+      "retrieved_at": "2026-11-27T23:51:24.545048+00:00",
+      "sha256": "215256998977bd1e2df948ca8d8bb1206abb25ecda6165f570de3533fe4ae9b2",
+      "bytes": 146913,
+      "profile": "driving",
+      "data_version": null,
+      "distance_m": 120298.6,
+      "estimated_duration_s": 5197.4,
+      "snapping_distances_m": [
+        0.8603328064,
+        0.218630184
+      ]
+    },
+    {
+      "id": "cordialidad_reverse",
+      "path": "data/raw/routing_reference_20261127T235123443265Z/cordialidad_reverse.json",
+      "source_url": "https://router.project-osrm.org/route/v1/driving/-74.83378412,10.94195082;-75.44887488,10.40723901?overview=full&geometries=geojson&steps=true&annotations=distance%2Cduration%2Cnodes&generate_hints=false&radiuses=25%3B25",
+      "retrieved_at": "2026-11-27T23:51:26.627877+00:00",
+      "sha256": "a87c1abb5be737d1c647e45fdc2258e10c7b4c785a7b90f60d63444c3be39b79",
+      "bytes": 147691,
+      "profile": "driving",
+      "data_version": null,
+      "distance_m": 118559.1,
+      "estimated_duration_s": 5067.6,
+      "snapping_distances_m": [
+        0.218630184,
+        0.8603328064
+      ]
+    },
+    {
+      "id": "via_al_mar_forward",
+      "path": "data/raw/routing_reference_20261127T235123443265Z/via_al_mar_forward.json",
+      "source_url": "https://router.project-osrm.org/route/v1/driving/-75.51546189,10.45204841;-74.84091682,11.00946564?overview=full&geometries=geojson&steps=true&annotations=distance%2Cduration%2Cnodes&generate_hints=false&radiuses=25%3B25",
+      "retrieved_at": "2026-11-27T23:51:28.717246+00:00",
+      "sha256": "6c797ff049090778b6eb7a5b0b92d732e5769010ef579ec2cdf626918233bd21",
+      "bytes": 106528,
+      "profile": "driving",
+      "data_version": null,
+      "distance_m": 115496.3,
+      "estimated_duration_s": 6460.8,
+      "snapping_distances_m": [
+        2.030731498,
+        0.3109817362
+      ]
+    },
+    {
+      "id": "via_al_mar_reverse",
+      "path": "data/raw/routing_reference_20261127T235123443265Z/via_al_mar_reverse.json",
+      "source_url": "https://router.project-osrm.org/route/v1/driving/-74.84091682,11.00946564;-75.51546189,10.45204841?overview=full&geometries=geojson&steps=true&annotations=distance%2Cduration%2Cnodes&generate_hints=false&radiuses=25%3B25",
+      "retrieved_at": "2026-11-27T23:51:30.788749+00:00",
+      "sha256": "31e6c59ceaa6b312db77fe10fbcfa29bab58b7c65726d71fe651ff143aed4324",
+      "bytes": 100724,
+      "profile": "driving",
+      "data_version": null,
+      "distance_m": 112025.4,
+      "estimated_duration_s": 6301.2,
+      "snapping_distances_m": [
+        0.3109817362,
+        2.030731498
+      ]
+    }
+  ],
+  "errors": []
+}

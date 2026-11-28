@@ -1,0 +1,4070 @@
+[
+  {
+    "relation_id": "3160380",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3160390",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "3160398",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3160400",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3160402",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3160403",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3160404",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "3160405",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "3160406",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "3160407",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3160416",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3160417",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3160419",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3160421",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3160423",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3185424",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3185427",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3185429",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3185432",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3283349",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3283355",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3390200",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3432534",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3432537",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "3475359",
+    "status": "compiled",
+    "restriction": "only_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "5591075",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "5591883",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "5593419",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "5593495",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "5643821",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "5865743",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "5865747",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "5865757",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "5865758",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "5883725",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "6042964",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "7989341",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "7989342",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "7989343",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "7989344",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "7996058",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "7997296",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "7999205",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "7999360",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8001673",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8001674",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8007101",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8008272",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8015500",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8015637",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8016569",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8016589",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8016590",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8017892",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8018306",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018427",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018486",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018542",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018543",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018544",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018545",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018806",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018810",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8018811",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018813",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018814",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018815",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8018816",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018817",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8018818",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8020765",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8020766",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8020861",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8021694",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8021985",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8021986",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8021987",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8021988",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8024509",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8024510",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8024606",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8024607",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8025120",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8025121",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8025124",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8025132",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8025133",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8025134",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8025135",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8025136",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8025142",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8025975",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8026969",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8027256",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8027257",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8027396",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8027397",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8027398",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8027400",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8027531",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8027532",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8027900",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8031237",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8031239",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8035376",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8035377",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8035378",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8035455",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8035571",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8035572",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8035577",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8036468",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8037510",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "8037511",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8102916",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "8166944",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "9423897",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "9423898",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "9423900",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "9423901",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "9481346",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "9481347",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "9481366",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "9485774",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "9526280",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "9526281",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "10595524",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "10595525",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "10595526",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "10755945",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "10755946",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "10755947",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "10868124",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "10868125",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "11291360",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "11291361",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "11291367",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "11291368",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12405129",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12405185",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12416810",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12417042",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12417177",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12417209",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12417264",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12417276",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12417286",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12417293",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12417542",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12417802",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12418133",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12418143",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12420567",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12421841",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12421951",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12422411",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12422417",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12426730",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12428334",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12432173",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12432332",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12432364",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12432841",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12434155",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12436595",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12449695",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12450024",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12450027",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12450189",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12450384",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12450414",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12450574",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12454912",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12454952",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12454969",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12455177",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12455309",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12458292",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12459450",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12459461",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12459467",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12461822",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12700857",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12748257",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12748259",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12748262",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12864432",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12890163",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12907130",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12907131",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12916298",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12922553",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12922733",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12929306",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12930818",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12932320",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12932321",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12932322",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12932323",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12935645",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12935646",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12935647",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12935648",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "12953857",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12953858",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "12981425",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13018118",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13237956",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13259789",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13398564",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13398567",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13398568",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13398670",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13398671",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13399050",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13399052",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13399226",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13399254",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13399255",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13399351",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13399352",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13399353",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13399393",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13401676",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13401731",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13401732",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13401733",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13401806",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13401807",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13401985",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 2
+  },
+  {
+    "relation_id": "13401986",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 2
+  },
+  {
+    "relation_id": "13402022",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402023",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402025",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402026",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402027",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402028",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402029",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402030",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402033",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 2
+  },
+  {
+    "relation_id": "13402063",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402068",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402069",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402124",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402127",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402128",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402220",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402221",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402222",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402223",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402276",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402278",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402279",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402282",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402283",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402284",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402285",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402286",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402287",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402307",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402308",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402309",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402310",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402311",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402312",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402313",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402314",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402327",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402328",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402329",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402330",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402331",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402332",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402333",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402334",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402359",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402360",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402361",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402362",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402363",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402422",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402424",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402425",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402426",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402427",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402428",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13402445",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402461",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402462",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402642",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402643",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402990",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13402991",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13403076",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13403077",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13403112",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13403291",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13403292",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13403350",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13403355",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13403356",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13405227",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 2
+  },
+  {
+    "relation_id": "13405228",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 2
+  },
+  {
+    "relation_id": "13405334",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13405335",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13405615",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13405735",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13405736",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13405737",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13405837",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13405987",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13405988",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13406185",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13406186",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13408658",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13409026",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13409165",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13409469",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13409632",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13409683",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13409684",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13409844",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13410100",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13410140",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13410141",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13410236",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13410238",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13418542",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13418804",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13418805",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13418806",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13418807",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13419001",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13419002",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13419059",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13419129",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13419284",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13419304",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13419305",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13419401",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13419448",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13419665",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13420137",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13420168",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13420217",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13420283",
+    "status": "no_admitted_transition",
+    "restriction": "no_straight_on",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13420298",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13420299",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13422472",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13422776",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13422789",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13422839",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13422859",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13422942",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13422966",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13423352",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13423578",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13425901",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13425902",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13425903",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13426024",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13426132",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13426148",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13426298",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13426299",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13426300",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13426303",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13426776",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13426804",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13427037",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13427069",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13427070",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13427088",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13427191",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13427192",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13427216",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13429406",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13429407",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13429408",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13429409",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13429413",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13429578",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13430277",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13430392",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13430433",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13430540",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13430628",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13430667",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13430684",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13430685",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13430692",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13433200",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13433338",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13433673",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13494783",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13604263",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13694557",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13694558",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13694747",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13695174",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13699158",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13715921",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13715961",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13716044",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13716260",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13720860",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13722050",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13725981",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13725982",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13733547",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13733573",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13733806",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13733807",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13744632",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13744668",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13744966",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "13745155",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13745156",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13745157",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13745158",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13748592",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13812108",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13812110",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "13928837",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14116605",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14116606",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14116610",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14116611",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14116612",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14118290",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14118291",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14118292",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14118657",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14118667",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14118668",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14118669",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14118670",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14118672",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14118674",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14135533",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14141235",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14141236",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14142858",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14153601",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14162669",
+    "status": "compiled",
+    "restriction": "only_right_turn",
+    "forbidden_path_count": 2
+  },
+  {
+    "relation_id": "14162741",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14169847",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14169848",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14184360",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14187555",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14187562",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14187563",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14187564",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14208703",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14247729",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14247730",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14250052",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14250402",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14251739",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14278154",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14280476",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "14280479",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14280482",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14300090",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14306596",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14318912",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14340630",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14340631",
+    "status": "compiled",
+    "restriction": "no_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14340632",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "14340633",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "15047360",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "15047361",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "15093856",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "15776923",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "15776926",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "15776927",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "15898170",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "15902225",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "15902226",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "15902227",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "15902228",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "15954149",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "15982381",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "15982383",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "15982384",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "15988428",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "15988429",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "15988430",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "16009060",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "16275574",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "16275575",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "16385310",
+    "status": "compiled",
+    "restriction": "only_right_turn",
+    "forbidden_path_count": 2
+  },
+  {
+    "relation_id": "16389049",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "16389352",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "16791038",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "16858206",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17024457",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17024458",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17139578",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17139579",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17139580",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17139581",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17338857",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17343367",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17349756",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17369651",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17369652",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17370105",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17370900",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17371135",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17371180",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17371181",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17372281",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17372282",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17372283",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17372284",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17374457",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17374614",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17376515",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17376805",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17383332",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17383663",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17383664",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17383773",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17388242",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17388243",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17392426",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17468417",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17547062",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17604940",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17605515",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17608023",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17608024",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "17608025",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17608026",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17666304",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17666309",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17687527",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17687528",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17687529",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17726440",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17726441",
+    "status": "compiled",
+    "restriction": "only_straight_on",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17797523",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "17800290",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18214056",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18254809",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18454145",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18454271",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18486574",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18563071",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18563072",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18563073",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18582397",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "18582398",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "18582440",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18585330",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18585409",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18585410",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18587128",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18587131",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18587134",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18587137",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18589623",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18589624",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18589625",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18594582",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18594583",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18621906",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "18621907",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "18633595",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18635036",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "18637190",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18651367",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18651983",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "18651984",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "19206035",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "19260204",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "19287889",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "19558474",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "19558475",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "19558479",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "19558480",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "19744456",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "19853148",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "19853272",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "19853348",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "19853416",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "19853457",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "19963315",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "19965707",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "19965708",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "19980915",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "20035274",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "20035275",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "20038820",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "20121660",
+    "status": "compiled",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "20290297",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "20374703",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "20379781",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "20524889",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "20524890",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "20601073",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "20601074",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "20601075",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "20601080",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "20773096",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "20773389",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "20773390",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "20773652",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065753",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065754",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065769",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065770",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065771",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065772",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065773",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065774",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065775",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065778",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065781",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065782",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065783",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065787",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065788",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065789",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065790",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065791",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065792",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065793",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065794",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065795",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065796",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065799",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065800",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065801",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21065803",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065804",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065805",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065806",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065807",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065808",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065809",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065810",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065828",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21065829",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21086729",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21086730",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21086731",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21122500",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21253793",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21253795",
+    "status": "no_admitted_transition",
+    "restriction": "no_right_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21253800",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21253804",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21253805",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21253806",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21254036",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21254037",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21254038",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21254039",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21254185",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21254186",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21254187",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21254188",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21399562",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21399563",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21399564",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21399565",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21399566",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21399567",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21399568",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21399569",
+    "status": "compiled",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21478982",
+    "status": "no_admitted_transition",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21599404",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21599406",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21599407",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  },
+  {
+    "relation_id": "21599408",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21599410",
+    "status": "no_admitted_transition",
+    "restriction": "no_left_turn",
+    "forbidden_path_count": 0
+  },
+  {
+    "relation_id": "21659752",
+    "status": "compiled",
+    "restriction": "no_u_turn",
+    "forbidden_path_count": 1
+  }
+]

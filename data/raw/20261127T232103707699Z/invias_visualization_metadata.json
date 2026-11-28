@@ -1,0 +1,191 @@
+{
+  "id" : "ax36-cggc",
+  "name" : "Peajes",
+  "assetType" : "map",
+  "attribution" : "Instituto Nacional de Vías - INVÍAS, Bogotá D.C.",
+  "attributionLink" : "https://inviasopendata-invias.opendata.arcgis.com/datasets/invias::peajes-1/about",
+  "averageRating" : 0,
+  "category" : "Transporte",
+  "createdAt" : 1738008510,
+  "description" : "Peajes registrados sobre La Red Vial Nacional",
+  "diciBackend" : false,
+  "displayType" : "visualization_canvas_map",
+  "downloadCount" : 72,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "CC_40_BY_SA",
+  "locked" : false,
+  "modifyingViewUid" : "68qj-5xux",
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41076820,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1738008559,
+  "publicationGroup" : 19669743,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1795100437,
+  "rowsUpdatedBy" : "ajp8-pk3v",
+  "tableId" : 19669743,
+  "totalTimesRated" : 0,
+  "viewCount" : 2100,
+  "viewLastModified" : 1779124462,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1738860811,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 6734130,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1738847739,
+    "targetAudience" : "public",
+    "workflowId" : 2188,
+    "reviewer" : {
+      "id" : "r4qn-dwdd",
+      "displayName" : "Ministerio de Tecnologías de la Información y las Comunicaciones - Datos Abiertos"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1738860811,
+      "failureCount" : 0,
+      "startedAt" : 1738860811,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "e4g7-dtub",
+      "displayName" : "Instituto Nacional de Vías"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ ],
+  "displayFormat" : {
+    "visualizationCanvasMetadata" : {
+      "vifs" : [ {
+        "configuration" : {
+          "viewSourceDataLink" : true,
+          "mapCenterAndZoom" : {
+            "center" : {
+              "lng" : -75.0189111237932,
+              "lat" : 6.221393134107089
+            },
+            "zoom" : 6.128449468932843
+          },
+          "basemapOptions" : {
+            "maxClusteringZoomLevel" : 1,
+            "searchBoundaryLowerRightLongitude" : -72.15662399999997,
+            "searchBoundaryUpperLeftLongitude" : -77.42839699999996,
+            "searchBoundaryUpperLeftLatitude" : 11.606513783000025,
+            "navigationControl" : true,
+            "basemapStyle" : "mapbox://styles/mapbox/basic-v9",
+            "geoCoderControl" : true,
+            "geoLocateControl" : true,
+            "searchBoundaryLowerRightLatitude" : 1.0645730000000526,
+            "maxClusterSize" : 36
+          },
+          "mapPitchAndBearing" : {
+            "bearing" : 0,
+            "pitch" : 0
+          },
+          "datasetMetadata" : false,
+          "panAndZoom" : true,
+          "showMultiplePointsSymbolInLegend" : true,
+          "locateUser" : false
+        },
+        "series" : [ {
+          "unit" : {
+            "other" : "Peajes",
+            "one" : "Peaje"
+          },
+          "visible" : true,
+          "color" : {
+            "primary" : "#eb6900"
+          },
+          "mapOptions" : {
+            "mapFlyoutTitleColumnName" : "nombre_peaje",
+            "mapType" : "pointMap",
+            "additionalFlyoutColumns" : [ "sector" ]
+          },
+          "showLegend" : true,
+          "type" : "map",
+          "dataSource" : {
+            "measure" : {
+              "aggregationFunction" : "count"
+            },
+            "name" : "Peajes",
+            "type" : "socrata.soql",
+            "datasetUid" : "68qj-5xux",
+            "dimension" : {
+              "columnName" : "point"
+            }
+          },
+          "primary" : true
+        } ],
+        "format" : {
+          "type" : "visualization_interchange_format",
+          "version" : 8
+        },
+        "description" : "",
+        "id" : "28deeda3-117f-4fd4-ac93-c7cca36b8bb8",
+        "title" : "Mapa Peajes",
+        "currentMapLayerIndex" : 0
+      } ],
+      "version" : 1
+    }
+  },
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Creative Commons Attribution | Share Alike 4.0 International",
+    "logoUrl" : "images/licenses/cc30bysa.png",
+    "termsLink" : "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Información de la Entidad" : {
+        "Municipio" : "Bogotá D.C.",
+        "Nombre de la Entidad" : "Instituto Nacional de Vías - INVÍAS, Bogotá D.C.",
+        "DIVIPOLA Municipio" : "11001",
+        "Orden" : "Nacional",
+        "Sector" : "Transporte",
+        "Departamento" : "Bogotá D.C."
+      },
+      "Información de Datos" : {
+        "Cobertura Geográfica" : "Nacional",
+        "Idioma" : "Español",
+        "Frecuencia de Actualización" : "Anual"
+      }
+    }
+  },
+  "owner" : {
+    "id" : "ajp8-pk3v",
+    "displayName" : "Instituto Nacional de Vías - INVIAS",
+    "profileImageUrlLarge" : "/api/users/ajp8-pk3v/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ajp8-pk3v/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ajp8-pk3v/profile_images/TINY",
+    "screenName" : "Instituto Nacional de Vías - INVIAS",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "ajp8-pk3v",
+    "displayName" : "Instituto Nacional de Vías - INVIAS",
+    "profileImageUrlLarge" : "/api/users/ajp8-pk3v/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ajp8-pk3v/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ajp8-pk3v/profile_images/TINY",
+    "screenName" : "Instituto Nacional de Vías - INVIAS",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "source_municipality_code": "08001",
+    "name": "BARRANQUILLA",
+    "longitude": "-74.815546",
+    "latitude": "10.977961",
+    "approved_as_road_access_point": false
+  },
+  {
+    "source_municipality_code": "13001",
+    "name": "CARTAGENA DE INDIAS",
+    "longitude": "-75.496269",
+    "latitude": "10.385126",
+    "approved_as_road_access_point": false
+  },
+  {
+    "source_municipality_code": "20001",
+    "name": "VALLEDUPAR",
+    "longitude": "-73.259398",
+    "latitude": "10.460472",
+    "approved_as_road_access_point": false
+  },
+  {
+    "source_municipality_code": "44001",
+    "name": "RIOHACHA",
+    "longitude": "-72.911795",
+    "latitude": "11.528588",
+    "approved_as_road_access_point": false
+  },
+  {
+    "source_municipality_code": "47001",
+    "name": "SANTA MARTA",
+    "longitude": "-74.199829",
+    "latitude": "11.204679",
+    "approved_as_road_access_point": false
+  }
+]

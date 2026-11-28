@@ -1,0 +1,513 @@
+{
+  "id" : "7gj8-j6i3",
+  "name" : "Tarifas de Peajes ANI",
+  "assetType" : "dataset",
+  "attribution" : "Agencia Nacional de Infraestructura - ANI, Bogotá D.C.",
+  "attributionLink" : "https://www.ani.gov.co",
+  "averageRating" : 0,
+  "category" : "Transporte",
+  "createdAt" : 1616592063,
+  "description" : "Tarifas de Peajes de la ANI.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 2456,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "CC_40_BY_SA",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 36784206,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1616592172,
+  "publicationGroup" : 18164127,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1788379684,
+  "rowsUpdatedBy" : "vnfh-vh47",
+  "tableId" : 18164127,
+  "totalTimesRated" : 0,
+  "viewCount" : 27920,
+  "viewLastModified" : 1788379682,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1616593137,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 3412107,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1616592173,
+    "targetAudience" : "public",
+    "workflowId" : 2188,
+    "reviewer" : {
+      "id" : "r4qn-dwdd",
+      "displayName" : "Ministerio de Tecnologías de la Información y las Comunicaciones - Datos Abiertos"
+    },
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1616593137,
+      "failureCount" : 0,
+      "startedAt" : 1616593137,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "vnfh-vh47",
+      "displayName" : "ANI"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 531761570,
+    "name" : "IdPeaje",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "idpeaje",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 133845427,
+    "cachedContents" : {
+      "non_null" : "1228",
+      "largest" : "221",
+      "null" : "0",
+      "top" : [ {
+        "item" : "127",
+        "count" : "20"
+      }, {
+        "item" : "115",
+        "count" : "17"
+      }, {
+        "item" : "144",
+        "count" : "16"
+      }, {
+        "item" : "82",
+        "count" : "16"
+      }, {
+        "item" : "12",
+        "count" : "16"
+      }, {
+        "item" : "45",
+        "count" : "16"
+      }, {
+        "item" : "39",
+        "count" : "15"
+      }, {
+        "item" : "173",
+        "count" : "14"
+      }, {
+        "item" : "178",
+        "count" : "14"
+      }, {
+        "item" : "20",
+        "count" : "14"
+      }, {
+        "item" : "15",
+        "count" : "13"
+      }, {
+        "item" : "50",
+        "count" : "13"
+      }, {
+        "item" : "40",
+        "count" : "13"
+      }, {
+        "item" : "106",
+        "count" : "13"
+      }, {
+        "item" : "10",
+        "count" : "12"
+      }, {
+        "item" : "24",
+        "count" : "12"
+      }, {
+        "item" : "136",
+        "count" : "12"
+      }, {
+        "item" : "64",
+        "count" : "12"
+      }, {
+        "item" : "44",
+        "count" : "12"
+      }, {
+        "item" : "9",
+        "count" : "12"
+      } ],
+      "smallest" : "1",
+      "count" : "1228",
+      "cardinality" : "1228"
+    },
+    "format" : { }
+  }, {
+    "id" : 531761571,
+    "name" : "Peaje",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "peaje",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 133845428,
+    "cachedContents" : {
+      "non_null" : "1228",
+      "largest" : "ZARAGOZA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "GUAICO",
+        "count" : "20"
+      }, {
+        "item" : "LA LIZAMA",
+        "count" : "17"
+      }, {
+        "item" : "LOS PATIOS",
+        "count" : "16"
+      }, {
+        "item" : "SAN PEDRO",
+        "count" : "16"
+      }, {
+        "item" : "PURGATORIO",
+        "count" : "16"
+      }, {
+        "item" : "PAMPLONITA",
+        "count" : "16"
+      }, {
+        "item" : "AMAGÁ",
+        "count" : "15"
+      }, {
+        "item" : "NARANJAL",
+        "count" : "14"
+      }, {
+        "item" : "CABILDO",
+        "count" : "14"
+      }, {
+        "item" : "TRAPICHE",
+        "count" : "14"
+      }, {
+        "item" : "LAS PALMAS",
+        "count" : "13"
+      }, {
+        "item" : "CAIMANERA",
+        "count" : "13"
+      }, {
+        "item" : "PAPIROS",
+        "count" : "13"
+      }, {
+        "item" : "SIBERIA",
+        "count" : "13"
+      }, {
+        "item" : "PARAGUACHÓN",
+        "count" : "12"
+      }, {
+        "item" : "BOQUERÓN I",
+        "count" : "12"
+      }, {
+        "item" : "MACHETÁ",
+        "count" : "12"
+      }, {
+        "item" : "SOPÓ",
+        "count" : "12"
+      }, {
+        "item" : "MANGUITOS",
+        "count" : "12"
+      }, {
+        "item" : "BOQUERÓN II",
+        "count" : "12"
+      } ],
+      "smallest" : "ABURRÁ",
+      "count" : "1228",
+      "cardinality" : "1228"
+    },
+    "format" : { }
+  }, {
+    "id" : 531761572,
+    "name" : "UltimoFechaCambioPeaje",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "ultimofechacambiopeaje",
+    "position" : 3,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 133845429,
+    "cachedContents" : {
+      "non_null" : "1228",
+      "largest" : "2026-05-01T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2026-01-16T00:00:00.000",
+        "count" : "890"
+      }, {
+        "item" : "2026-01-10T00:00:00.000",
+        "count" : "70"
+      }, {
+        "item" : "2026-01-09T00:00:00.000",
+        "count" : "55"
+      }, {
+        "item" : "2026-01-20T00:00:00.000",
+        "count" : "50"
+      }, {
+        "item" : "2026-01-15T00:00:00.000",
+        "count" : "29"
+      }, {
+        "item" : "2024-01-16T00:00:00.000",
+        "count" : "23"
+      }, {
+        "item" : "2025-09-22T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2025-01-16T00:00:00.000",
+        "count" : "20"
+      }, {
+        "item" : "2025-04-01T00:00:00.000",
+        "count" : "13"
+      }, {
+        "item" : "2026-01-01T00:00:00.000",
+        "count" : "12"
+      }, {
+        "item" : "2025-11-16T00:00:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2026-03-28T00:00:00.000",
+        "count" : "7"
+      }, {
+        "item" : "2023-02-01T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2025-01-01T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2025-07-11T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2024-11-16T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2026-05-01T00:00:00.000",
+        "count" : "3"
+      }, {
+        "item" : "2024-01-20T00:00:00.000",
+        "count" : "3"
+      }, {
+        "item" : "2021-01-16T00:00:00.000",
+        "count" : "3"
+      }, {
+        "item" : "2025-02-01T00:00:00.000",
+        "count" : "1"
+      } ],
+      "smallest" : "2021-01-16T00:00:00.000",
+      "count" : "1228",
+      "cardinality" : "1228"
+    },
+    "format" : { }
+  }, {
+    "id" : 531761573,
+    "name" : "IdCategoriaTarifa",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "idcategoriatarifa",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 133845430,
+    "cachedContents" : {
+      "non_null" : "1228",
+      "largest" : "VIII",
+      "null" : "0",
+      "top" : [ {
+        "item" : "V",
+        "count" : "128"
+      }, {
+        "item" : "II",
+        "count" : "127"
+      }, {
+        "item" : "I",
+        "count" : "127"
+      }, {
+        "item" : "IV",
+        "count" : "127"
+      }, {
+        "item" : "III",
+        "count" : "127"
+      }, {
+        "item" : "VI",
+        "count" : "86"
+      }, {
+        "item" : "VII",
+        "count" : "83"
+      }, {
+        "item" : "IE",
+        "count" : "82"
+      }, {
+        "item" : "IIE",
+        "count" : "62"
+      }, {
+        "item" : "EA",
+        "count" : "46"
+      }, {
+        "item" : "ER",
+        "count" : "42"
+      }, {
+        "item" : "EG",
+        "count" : "42"
+      }, {
+        "item" : "IIIE",
+        "count" : "25"
+      }, {
+        "item" : "IVE",
+        "count" : "22"
+      }, {
+        "item" : "IE1",
+        "count" : "12"
+      }, {
+        "item" : "EC",
+        "count" : "11"
+      }, {
+        "item" : "IIE1",
+        "count" : "11"
+      }, {
+        "item" : "VE",
+        "count" : "10"
+      }, {
+        "item" : "IEE",
+        "count" : "8"
+      }, {
+        "item" : "IEEE",
+        "count" : "6"
+      } ],
+      "smallest" : "E1-III",
+      "count" : "1228",
+      "cardinality" : "1228"
+    },
+    "format" : { }
+  }, {
+    "id" : 531761574,
+    "name" : "Valor",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "valor",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 133845431,
+    "cachedContents" : {
+      "non_null" : "1228",
+      "largest" : "195200",
+      "null" : "0",
+      "top" : [ {
+        "item" : "9700",
+        "count" : "25"
+      }, {
+        "item" : "0",
+        "count" : "20"
+      }, {
+        "item" : "29100",
+        "count" : "20"
+      }, {
+        "item" : "13300",
+        "count" : "19"
+      }, {
+        "item" : "21800",
+        "count" : "17"
+      }, {
+        "item" : "19300",
+        "count" : "12"
+      }, {
+        "item" : "14800",
+        "count" : "12"
+      }, {
+        "item" : "15000",
+        "count" : "10"
+      }, {
+        "item" : "17500",
+        "count" : "10"
+      }, {
+        "item" : "12500",
+        "count" : "10"
+      }, {
+        "item" : "9900",
+        "count" : "10"
+      }, {
+        "item" : "14700",
+        "count" : "10"
+      }, {
+        "item" : "14900",
+        "count" : "10"
+      }, {
+        "item" : "15700",
+        "count" : "10"
+      }, {
+        "item" : "16100",
+        "count" : "10"
+      }, {
+        "item" : "18400",
+        "count" : "10"
+      }, {
+        "item" : "31100",
+        "count" : "9"
+      }, {
+        "item" : "10600",
+        "count" : "9"
+      }, {
+        "item" : "16200",
+        "count" : "9"
+      }, {
+        "item" : "19700",
+        "count" : "9"
+      } ],
+      "smallest" : "0",
+      "count" : "1228",
+      "cardinality" : "1228"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Creative Commons Attribution | Share Alike 4.0 International",
+    "logoUrl" : "images/licenses/cc30bysa.png",
+    "termsLink" : "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Información de la Entidad" : {
+        "Municipio" : "Bogotá D.C.",
+        "Nombre de la Entidad" : "Agencia Nacional de Infraestructura - ANI, Bogotá D.C.",
+        "DIVIPOLA Municipio" : "11001",
+        "Orden" : "Nacional",
+        "Sector" : "Transporte",
+        "Área o dependencia" : "Vicepresidencia de Planeación Riesgos y Entorno",
+        "Departamento" : "Bogotá D.C."
+      },
+      "Información de Datos" : {
+        "Cobertura Geográfica" : "Nacional",
+        "Idioma" : "Español",
+        "Frecuencia de Actualización" : "Anual"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "vnfh-vh47",
+    "displayName" : "ANI",
+    "profileImageUrlLarge" : "/api/users/vnfh-vh47/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/vnfh-vh47/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/vnfh-vh47/profile_images/TINY",
+    "screenName" : "ANI",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "vnfh-vh47",
+    "displayName" : "ANI",
+    "profileImageUrlLarge" : "/api/users/vnfh-vh47/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/vnfh-vh47/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/vnfh-vh47/profile_images/TINY",
+    "screenName" : "ANI",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

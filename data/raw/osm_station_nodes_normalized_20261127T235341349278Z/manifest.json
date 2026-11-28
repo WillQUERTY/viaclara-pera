@@ -1,0 +1,49 @@
+{
+  "capture_id": "osm_station_nodes_normalized_20261127T235341349278Z",
+  "evidence": [
+    {
+      "id": "BAYUNCA",
+      "path": "data/raw/osm_station_nodes_normalized_20261127T235341349278Z/bayunca.json",
+      "source_url": "https://api.openstreetmap.org/api/0.6/node/12997684780.json",
+      "retrieved_at": "2026-11-27T23:53:41.981870+00:00",
+      "sha256": "bd4f1b5cf6330f7da3d6eea3f77a30d585bbcb162cb02aa3d233e97f2ec139f5",
+      "bytes": 433,
+      "nearest_node_to_station_m": 9.827883463519436
+    },
+    {
+      "id": "MARAHUACO",
+      "path": "data/raw/osm_station_nodes_normalized_20261127T235341349278Z/marahuaco.json",
+      "source_url": "https://api.openstreetmap.org/api/0.6/node/13652852170.json",
+      "retrieved_at": "2026-11-27T23:53:45.343314+00:00",
+      "sha256": "1f3900ded1bee437fafbacd2ab75c93014544346b0463f702f053842099acd3c",
+      "bytes": 436,
+      "nearest_node_to_station_m": 16.370030105552996
+    },
+    {
+      "id": "PUERTO COLOMBIA",
+      "path": "data/raw/osm_station_nodes_normalized_20261127T235341349278Z/puerto_colombia.json",
+      "source_url": "https://api.openstreetmap.org/api/0.6/node/13641052700.json",
+      "retrieved_at": "2026-11-27T23:53:47.012815+00:00",
+      "sha256": "82e64d17233f79b52416c2b9eed288023710e1dc6b347fe1e390938e586614ea",
+      "bytes": 436,
+      "nearest_node_to_station_m": 38.32314224610703
+    },
+    {
+      "id": "PAPIROS",
+      "path": "data/raw/osm_station_nodes_normalized_20261127T235341349278Z/papiros.json",
+      "source_url": "https://api.openstreetmap.org/api/0.6/node/6530775989.json",
+      "retrieved_at": "2026-11-27T23:53:48.335805+00:00",
+      "sha256": "cdb5f38ae129bb00127e81c25d6a5d0773375119423726d3120d1e65603b73ef",
+      "bytes": 435,
+      "nearest_node_to_station_m": 5.33755303401477
+    }
+  ],
+  "errors": [
+    {
+      "station": "GALAPA",
+      "source_url": "https://api.openstreetmap.org/api/0.6/node/11232382610.json",
+      "error": "HTTP Error 410: Gone"
+    }
+  ],
+  "supersedes_input_format_error": "Float integral IDs must be normalized before interpolating an OSM node URL; previous .0 suffix requests were invalid"
+}

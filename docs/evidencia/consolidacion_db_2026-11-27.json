@@ -1,0 +1,27 @@
+{
+  "already_imported": false,
+  "input_sha256": "691048b0cffbde4c63af5ae408da4f61a9b15d6d4389e5911f4123bbbf869286",
+  "counts": {
+    "source_document": 58,
+    "source_record": 2748,
+    "territorial_unit": 1122,
+    "territorial_coordinate_observation": 1122,
+    "city": 5,
+    "toll_station": 6,
+    "station_observation": 306,
+    "tariff_observation": 5524,
+    "tariff_reference": 5,
+    "road_feature_observation": 73,
+    "fuel_price_observation": 4,
+    "fuel_price_reference": 0,
+    "quality_issue": 13,
+    "revision_node": 0,
+    "revision_edge": 0
+  },
+  "approved_reference_tariffs": 5,
+  "published_revisions": 0,
+  "active_graph_edges": 0,
+  "foreign_key_errors": [],
+  "integrity_check": "ok",
+  "database": "C:\\repos\\pera_mobile\\data\\pera.sqlite3"
+}

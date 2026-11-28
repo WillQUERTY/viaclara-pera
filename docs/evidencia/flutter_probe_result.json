@@ -1,0 +1,23 @@
+{
+  "verified_at": "2026-11-27T23:25:07.055057+00:00",
+  "flutter": "3.44.6",
+  "dart": "3.12.2",
+  "android_sdk": "36.1.0",
+  "widget_and_http_tests_passed": 2,
+  "flutter_analyze": "No issues found",
+  "debug_apk_built": true,
+  "apk_path": "spikes/flutter_probe/build/app/outputs/flutter-apk/app-debug.apk",
+  "apk_bytes": 161479553,
+  "apk_sha256": "6d2c3d25f631b8395ab6b7a4675031a927bd009a1391324cd4bbc33fa8cdfcdd",
+  "available_emulator": "Pixel_9_Pro_2",
+  "packages": {
+    "flutter_map": "8.3.2",
+    "latlong2": "0.10.1",
+    "http": "1.6.0",
+    "flutter_riverpod": "3.5.0",
+    "fl_chart": "1.3.1"
+  },
+  "executed_on_android_emulator": true,
+  "executed_on_physical_device": false,
+  "runtime_evidence": "docs/evidencia/android_runtime_probe.json"
+}

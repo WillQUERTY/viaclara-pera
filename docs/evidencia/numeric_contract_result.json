@@ -1,0 +1,6 @@
+{
+  "native_module": "C:\\repos\\pera_mobile\\.local\\numeric_build\\Release\\pera_numeric_probe.cp312-win_amd64.pyd",
+  "decimal_comparisons": 1006,
+  "invalid_cases_rejected": 7,
+  "status": "passed"
+}

@@ -1,0 +1,38 @@
+[√] Flutter (Channel stable, 3.44.6, on Microsoft Windows [Version 10.0.26300.10075], locale en-US) [544ms]
+    • Flutter version 3.44.6 on channel stable at C:\flutter\src\flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision ee80f08bbf (5 months ago), 2026-07-08 15:02:06 -0700
+    • Engine revision 83675ed276
+    • Dart version 3.12.2
+    • DevTools version 2.57.0
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, enable-swift-package-manager, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+
+[√] Windows Version (Windows 11 or higher, 26H2, 2009) [1,215ms]
+
+[√] Android toolchain - develop for Android devices (Android SDK version 36.1.0) [2.3s]
+    • Android SDK at C:\Users\<usuario>\AppData\Local\Android\sdk
+    • Emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+    • Platform android-36, build-tools 36.1.0
+    • Java binary at: C:\Program Files\Android\Android Studio1\jbr\bin\java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    • Java version OpenJDK Runtime Environment (build 21.0.8+-14196175-b1038.72)
+    • All Android licenses accepted.
+
+[√] Chrome - develop for the web [124ms]
+    • Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[√] Visual Studio - develop Windows apps (Visual Studio Community 2026 18.10.3) [122ms]
+    • Visual Studio at C:\Program Files\Microsoft Visual Studio\18\Community
+    • Visual Studio Community 2026 version 18.10.12224.181
+    • Windows 10 SDK version 10.0.26100.0
+
+[√] Connected device (3 available) [453ms]
+    • Windows (desktop) • windows • windows-x64    • Microsoft Windows [Version 10.0.26300.10075]
+    • Chrome (web)      • chrome  • web-javascript • Google Chrome 158.0.8127.37
+    • Edge (web)        • edge    • web-javascript • Microsoft Edge 158.0.4370.45
+
+[√] Network resources [551ms]
+    • All expected network resources are available.
+
+• No issues found!

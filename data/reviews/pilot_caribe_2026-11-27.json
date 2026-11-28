@@ -1,0 +1,122 @@
+{
+  "as_of": "2026-11-27",
+  "reviewer": "Codex; text and visual source review",
+  "scope": "ordinary category I, reference facts only; no route release",
+  "pdf_reviews": [
+    {
+      "source_id": "papiros_signed_20263040017945.pdf",
+      "reviewed_sha256": "d58a630917534bd925ca67ceb2f26cc4dcdaddd275ce255e2d26b38e4673a4dc",
+      "document_number": "20263040017945",
+      "document_date": "2026-05-11",
+      "pages_reviewed": [
+        1,
+        8,
+        9
+      ],
+      "publication_type": "numbered_signed_resolution",
+      "finding": "Category I and II collection suspended for 12 months from 2026-05-12; signed article and operator page support zero on review date",
+      "interval_start": "2026-05-12",
+      "interval_end_exclusive": "2027-05-12",
+      "categories": [
+        "I",
+        "II"
+      ]
+    },
+    {
+      "source_id": "caribe_final_20263040027835.pdf",
+      "reviewed_sha256": "40d32c8bb258775a3f735c8f2145f1705c3a03c20b34dba0fbd9b2c7b57d4c7a",
+      "document_number": "20263040027835",
+      "document_date": "2026-07-21",
+      "pages_reviewed": [
+        1,
+        17,
+        21,
+        23
+      ],
+      "publication_type": "numbered_signed_resolution",
+      "finding": "Category I final user tariffs, inclusive of FOSEVI and rounding: Bayunca 12600 COP; Galapa 13300 COP"
+    },
+    {
+      "source_id": "papiros_ministry_draft.pdf",
+      "reviewed_sha256": "87cac3bfdead6e8d997ffff058f0f8b535a68b586e0f46b7f1cc0865ea8889ac",
+      "publication_type": "draft_with_RAD_S_placeholders",
+      "pages_reviewed": [
+        1,
+        8,
+        9
+      ],
+      "status": "rejected_as_final_authority",
+      "finding": "Official domain alone does not make a draft the enacted resolution"
+    }
+  ],
+  "caribe_category_I": [
+    {
+      "name": "BAYUNCA",
+      "amount_cop": 12600,
+      "pdf_page": 17,
+      "article": 2,
+      "authoritative_sector": "Bayunca - Clemencia",
+      "pr": "19+630"
+    },
+    {
+      "name": "GALAPA",
+      "amount_cop": 13300,
+      "pdf_page": 21,
+      "article": 6,
+      "authoritative_sector": "Cruce Caracoli - Barranquilla",
+      "pr": "101+651"
+    }
+  ],
+  "rejected_uses": [
+    {
+      "id": "RV01",
+      "use": "Treat 146.6 km whole-project length as road 90A01 distance",
+      "reason": "Includes a separate 36.7 km road; operator identifies 109.9 km for 90A01"
+    },
+    {
+      "id": "RV02",
+      "use": "Sum all multipart road shapes as a single vehicle traversal",
+      "reason": "Shapes contain parallel carriageways, bridges and links; total physical line length is not trip length"
+    },
+    {
+      "id": "RV03",
+      "use": "Treat the original ruta IN (90,80,88) filter as complete coverage of these corridors",
+      "reason": "Feature 560 has codigotramo 90A01 but blank ruta; capture by road code recovers it"
+    },
+    {
+      "id": "RV04",
+      "use": "Use stale INVÍAS values for Marahuaco, Puerto Colombia, Papiros, Laureano Gomez or Tasajera as current quotes",
+      "reason": "Operator observations or signed suspension conflict with the old values; no silent overwrite of originals"
+    },
+    {
+      "id": "RV05",
+      "use": "Use Bayunca sector Los Llanos - Taraza from INVÍAS row",
+      "reason": "Signed resolution identifies Bayunca - Clemencia; reject the copied sector field while keeping the source record"
+    },
+    {
+      "id": "RV06",
+      "use": "Merge Galapa and Galapa 02 by similar name",
+      "reason": "Different corridors, coordinates, identifiers and tariffs"
+    },
+    {
+      "id": "RV07",
+      "use": "Add FOSEVI again to final user tariffs",
+      "reason": "Signed category I table already includes the contribution and final rounding"
+    },
+    {
+      "id": "RV08",
+      "use": "Use outdated Papiros footnote ending in 2025 or the unnumbered draft as current authority",
+      "reason": "The reviewed signed May 2026 resolution is the applicable evidence for the review date"
+    },
+    {
+      "id": "RV09",
+      "use": "Sum every toll as an independent static cost for all vehicles and routes",
+      "reason": "Operator describes benefits dependent on prior payment, direction and elapsed time; ordinary Dijkstra weights cannot silently encode these rules"
+    },
+    {
+      "id": "RV10",
+      "use": "Use polyline order as traffic direction or close geometry gaps by proximity",
+      "reason": "No validated direction field; spatial connection is separate from legal/operational driving permission"
+    }
+  ]
+}

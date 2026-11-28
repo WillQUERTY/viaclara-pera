@@ -1,0 +1,17 @@
+.venv/
+.venv-validation/
+__pycache__/
+.pytest_cache/
+.dart_tool/
+.gradle/
+.idea/
+build/
+.local/
+*.pyc
+*.iml
+**/android/local.properties
+*.sqlite3-wal
+*.sqlite3-shm
+data/*.sqlite3
+
+

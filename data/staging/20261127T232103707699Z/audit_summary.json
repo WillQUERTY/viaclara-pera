@@ -1,0 +1,160 @@
+{
+  "capture_id": "20261127T232103707699Z",
+  "status": "audit_only",
+  "errors": [],
+  "datasets": {
+    "dane_municipios": {
+      "resource": "gdxc-w37w",
+      "rows": 1122,
+      "license_id": "CC_40_BY_SA",
+      "rows_updated_at": 1737751472,
+      "complete_count_check": true
+    },
+    "ani_tarifas": {
+      "resource": "7gj8-j6i3",
+      "rows": 1228,
+      "license_id": "CC_40_BY_SA",
+      "rows_updated_at": 1788379684,
+      "complete_count_check": true
+    },
+    "invias_peajes": {
+      "resource": "68qj-5xux",
+      "rows": 179,
+      "license_id": "CC_40_BY_SA",
+      "rows_updated_at": 1795100437,
+      "complete_count_check": true
+    },
+    "ani_peajes": {
+      "matching_count": 125,
+      "captured": 125,
+      "where": "1=1",
+      "complete_identity_set": true,
+      "output_crs": 4326,
+      "source_crs": {
+        "wkid": 4686,
+        "latestWkid": 4686,
+        "xyTolerance": 8.983152841195213e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 999999999.9999999,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    },
+    "invias_corredores_sample": {
+      "matching_count": 59,
+      "captured": 59,
+      "where": "ruta IN ('90','80','88')",
+      "complete_identity_set": true,
+      "output_crs": 4326,
+      "source_crs": {
+        "wkid": 9377,
+        "latestWkid": 9377,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -618700,
+        "falseY": -8436100,
+        "xyUnits": 10000,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      }
+    }
+  },
+  "ani_legacy_count": {
+    "count": 0
+  },
+  "fuel_sources": {
+    "gjy9-tpph": {
+      "rows_updated_at": 1672449168,
+      "latest_observed_period": [
+        {
+          "latest": "2022"
+        }
+      ],
+      "approved_as_current": false
+    },
+    "x6id-4v3g": {
+      "rows_updated_at": 1526414463,
+      "latest_observed_period": [
+        {
+          "latest": "2018-05-13T00:00:00.000"
+        }
+      ],
+      "approved_as_current": false
+    }
+  },
+  "ani_join": {
+    "locations": 125,
+    "locations_with_id_match": 117,
+    "locations_with_id_and_name_match": 117,
+    "distinct_rate_tolls": 129,
+    "duplicate_toll_category_keys": 0,
+    "location_id_duplicates": {},
+    "rate_change_dates": [
+      "2021-01-16T00:00:00.000",
+      "2023-02-01T00:00:00.000",
+      "2024-01-16T00:00:00.000",
+      "2024-01-20T00:00:00.000",
+      "2024-11-16T00:00:00.000",
+      "2025-01-01T00:00:00.000",
+      "2025-01-16T00:00:00.000",
+      "2025-02-01T00:00:00.000",
+      "2025-04-01T00:00:00.000",
+      "2025-07-11T00:00:00.000",
+      "2025-09-22T00:00:00.000",
+      "2025-11-16T00:00:00.000",
+      "2026-01-01T00:00:00.000",
+      "2026-01-09T00:00:00.000",
+      "2026-01-10T00:00:00.000",
+      "2026-01-15T00:00:00.000",
+      "2026-01-16T00:00:00.000",
+      "2026-01-20T00:00:00.000",
+      "2026-03-28T00:00:00.000",
+      "2026-05-01T00:00:00.000"
+    ]
+  },
+  "invias_quality": {
+    "zero_category_i": 9,
+    "missing_category_i": 0,
+    "has_effective_date_field": false,
+    "zero_values_approved_as_free": false
+  },
+  "roads_quality": {
+    "captured": 59,
+    "review_status_values": {
+      "1": 1,
+      "No Revisado": 58
+    },
+    "direction_field_in_source": false,
+    "routable_graph_built": false
+  },
+  "territorial_sample": [
+    {
+      "code": "08001",
+      "name": "BARRANQUILLA"
+    },
+    {
+      "code": "13001",
+      "name": "CARTAGENA DE INDIAS"
+    },
+    {
+      "code": "20001",
+      "name": "VALLEDUPAR"
+    },
+    {
+      "code": "44001",
+      "name": "RIOHACHA"
+    },
+    {
+      "code": "47001",
+      "name": "SANTA MARTA"
+    }
+  ]
+}

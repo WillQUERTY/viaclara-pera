@@ -1,0 +1,241 @@
+{
+  "id" : "gjy9-tpph",
+  "name" : "precio mes combustible",
+  "assetType" : "filter",
+  "attribution" : "Ministerio de Minas y Energía - MinEnergía, Bogotá D.C.",
+  "averageRating" : 0,
+  "category" : "Minas y Energía",
+  "createdAt" : 1652116867,
+  "description" : "conjunto de datos  que representa el valor promedio del mes  de los diferentes productos de combustibles en cada estacion de servicio de colombia.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 3346,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "CC_40_BY_SA",
+  "locked" : false,
+  "modifyingViewUid" : "6vrh-a897",
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 38466893,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1669727119,
+  "publicationGroup" : 18580236,
+  "publicationStage" : "published",
+  "queryString" : "SELECT `periodo`, `mes`, `codigo_departamento`, `departamento`, `codigo_municipio`, `municipio`, `nombre_comercial`, `bandera`, `direccion`, `producto`, `precio`, `estado` WHERE (`periodo` = 2022) and (`mes` = 2) and (`codigo_departamento` = 11) ORDER BY `codigo_departamento` DESC NULL LAST",
+  "rowsUpdatedAt" : 1672449168,
+  "tableId" : 18580236,
+  "totalTimesRated" : 0,
+  "viewCount" : 13619,
+  "viewLastModified" : 1779122503,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1669753280,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 5131196,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1669727120,
+    "targetAudience" : "public",
+    "workflowId" : 2188,
+    "reviewer" : {
+      "id" : "vc9x-zjzh",
+      "displayName" : "soporteccc"
+    },
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1669753280,
+      "failureCount" : 0,
+      "startedAt" : 1669753280,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "srxm-dgnd",
+      "displayName" : "Ministerio de Minas y Energia"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 560183565,
+    "name" : "Periodo",
+    "dataTypeName" : "number",
+    "description" : "Año al que corresponde el dato",
+    "fieldName" : "periodo",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141326789,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 560183566,
+    "name" : "Mes",
+    "dataTypeName" : "number",
+    "description" : "Mes al que corresponde el dato",
+    "fieldName" : "mes",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141326790,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 560183567,
+    "name" : "Codigo_departamento",
+    "dataTypeName" : "number",
+    "description" : "codigo dane del departamento de la estacion de servicio",
+    "fieldName" : "codigo_departamento",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141326791,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 560183568,
+    "name" : "Departamento",
+    "dataTypeName" : "text",
+    "description" : "nombre del departamente ",
+    "fieldName" : "departamento",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 141326792,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 560183569,
+    "name" : "Codigo_municipio",
+    "dataTypeName" : "number",
+    "description" : "codigo dane del municipiode la estacion de servicio",
+    "fieldName" : "codigo_municipio",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141326793,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 560183570,
+    "name" : "Municipio",
+    "dataTypeName" : "text",
+    "description" : "nombre del municipio",
+    "fieldName" : "municipio",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 141326794,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 560183571,
+    "name" : "Nombre_comercial",
+    "dataTypeName" : "text",
+    "description" : "nombre comercial de la estacion de servicio ",
+    "fieldName" : "nombre_comercial",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 141326795,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 560183572,
+    "name" : "Bandera",
+    "dataTypeName" : "text",
+    "fieldName" : "bandera",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 141326796,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 560183573,
+    "name" : "Direccion",
+    "dataTypeName" : "text",
+    "description" : "direccion donde esta ubicada la estación de servicio",
+    "fieldName" : "direccion",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 141326797,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 560183574,
+    "name" : "Producto",
+    "dataTypeName" : "text",
+    "description" : "Producto ofertado en la estacion de servicio",
+    "fieldName" : "producto",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 141326798,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 560183575,
+    "name" : "Precio",
+    "dataTypeName" : "number",
+    "description" : "precio promedio del mes para el producto en la estación de servicio",
+    "fieldName" : "precio",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141326799,
+    "width" : 100,
+    "format" : { }
+  }, {
+    "id" : 560183576,
+    "name" : "Estado",
+    "dataTypeName" : "text",
+    "description" : "estado del producto",
+    "fieldName" : "estado",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 141326800,
+    "width" : 100,
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Creative Commons Attribution | Share Alike 4.0 International",
+    "logoUrl" : "images/licenses/cc30bysa.png",
+    "termsLink" : "http://creativecommons.org/licenses/by-sa/4.0/legalcode"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Información de la Entidad" : {
+        "Municipio" : "Bogotá D.C.",
+        "Nombre de la Entidad" : "Ministerio de Minas y Energía - MinEnergía, Bogotá D.C.",
+        "DIVIPOLA Municipio" : "11001",
+        "Orden" : "Nacional",
+        "Sector" : "Minas y Energía",
+        "Departamento" : "Bogotá D.C."
+      },
+      "Información de Datos" : {
+        "Cobertura Geográfica" : "Nacional",
+        "Idioma" : "Español",
+        "Frecuencia de Actualización" : "Mensual"
+      }
+    }
+  },
+  "owner" : {
+    "id" : "srxm-dgnd",
+    "displayName" : "Ministerio de Minas y Energia",
+    "screenName" : "Ministerio de Minas y Energia",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "srxm-dgnd",
+    "displayName" : "Ministerio de Minas y Energia",
+    "screenName" : "Ministerio de Minas y Energia",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "calculatedView", "ownerMayBeContacted", "restorable", "restorePossibleForType", "soqlBasedView" ]
+}

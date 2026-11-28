@@ -1,0 +1,32 @@
+{
+  "capture_id": "osm_station_nodes_20261127T235240181177Z",
+  "evidence": [
+    {
+      "id": "PAPIROS",
+      "path": "data/raw/osm_station_nodes_20261127T235240181177Z/papiros.json",
+      "source_url": "https://api.openstreetmap.org/api/0.6/node/6530775989.json",
+      "retrieved_at": "2026-11-27T23:52:47.480268+00:00",
+      "sha256": "ff4cd103bb5b49ce70bb77e56d52c5cacf4136ef136ba21fd2408d00f4cc1bb5",
+      "bytes": 435,
+      "nearest_node_to_station_m": 5.33755303401477
+    }
+  ],
+  "errors": [
+    {
+      "station": "BAYUNCA",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "station": "GALAPA",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "station": "MARAHUACO",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "station": "PUERTO COLOMBIA",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
+}
