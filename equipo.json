@@ -10,7 +10,7 @@
   "fecha_limite": "2026-12-01 11:59 America/Bogota",
   "api_produccion": "http://155.133.22.12:8765",
   "swagger_docs": "http://155.133.22.12:8765/docs",
-  "repositorio_url": null,
+  "repositorio_url": "https://github.com/WillQUERTY/viaclara-pera",
   "youtube_url": null,
   "grupo": "5",
   "iniciales_archivos": "DN-WP-EO",

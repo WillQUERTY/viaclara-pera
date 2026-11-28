@@ -30,7 +30,7 @@ ACCESO EN PRODUCCIÓN Y RECURSOS DEL PROYECTO
 --------------------------------------------------------------------------------
 • API REST en producción (Docker VPS) : http://155.133.22.12:8765/api/v1/health
 • Documentación interactiva Swagger   : http://155.133.22.12:8765/docs
-• Repositorio de código fuente        : [COMPLETAR ENLACE GIT / ZIP]
+• Repositorio de código fuente        : https://github.com/WillQUERTY/viaclara-pera
 • Video de sustentación YouTube (~10m): [COMPLETAR ENLACE YOUTUBE]
 
 --------------------------------------------------------------------------------

@@ -112,6 +112,7 @@ Aprovechando la libertad creativa y de herramientas del parcial, construimos una
 Enlaces de revisión:
 - Video de sustentación en YouTube (~10 min): {yt_url}
 - Repositorio del proyecto: {repo_url}
+- Descarga directa APK Android (GitHub Release v2.0): {repo_url}/releases/tag/v2.0-viaclara-produccion
 
 Archivos adjuntos:
 1. identificacion_estudiantes.txt

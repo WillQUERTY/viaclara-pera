@@ -16,7 +16,7 @@
 
 - **Salud del servidor VPS:** http://155.133.22.12:8765/api/v1/health
 - **Documentación interactiva Swagger:** http://155.133.22.12:8765/docs
-- **APK Android standalone:** `app_flutter/build/app/outputs/flutter-apk/app-release.apk`
+- **Descarga directa APK Android (`ViaClara-v2.0.apk`):** https://github.com/WillQUERTY/viaclara-pera/releases/tag/v2.0-viaclara-produccion
 
 ```powershell
 # 1. Despliegue reproducible con Docker (compila C++20, corre CTest y levanta la API en :8765)
