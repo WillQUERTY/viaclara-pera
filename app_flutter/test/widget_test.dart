@@ -1,4 +1,4 @@
-import 'dart:ui';
+import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:pera_rutas/data/pera_api.dart';
@@ -403,4 +403,82 @@ void main() {
     expect(find.textContaining('Sesión iniciada vacía'), findsOneWidget);
     expect(find.text('Cargar red Colombia (32 capitales)'), findsOneWidget);
   });
+
+  testWidgets(
+    'Modales, diálogos CRUD y cambio de viewport no lanzan _dependents.isEmpty ni controller-disposed',
+    (tester) async {
+      tester.view.physicalSize = const Size(1080, 2400);
+      tester.view.devicePixelRatio = 2.5;
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+
+      final fake = FakePeraApi();
+      await tester.pumpWidget(
+        ProviderScope(
+          overrides: [apiOverrideProvider.overrideWithValue(fake)],
+          child: const PeraApp(),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      // 1. Open vehicle profile sheet, focus field, apply & settle exit animation
+      await tester.tap(find.text('Editar'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byType(TextFormField).first);
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byType(TextFormField).first, '14,2');
+      await tester.tap(find.text('Aplicar y recalcular'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('14,2 km/L'), findsOneWidget);
+
+      // 2. Open city picker, search, select Leticia, then open Origen and dismiss
+      await tester.tap(find.text('Destino'));
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byType(TextField), 'Leticia');
+      await tester.pump();
+      await tester.tap(find.text('Leticia').last);
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Origen'));
+      await tester.pumpAndSettle();
+      await tester.tapAt(const Offset(50, 50));
+      await tester.pumpAndSettle();
+
+      // 3. Open Piloto OSM modal, switch direction, dismiss
+      await tester.tap(find.text('Piloto OSM'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('B/quilla → Cartagena'));
+      await tester.pumpAndSettle();
+      await tester.tapAt(const Offset(50, 50));
+      await tester.pumpAndSettle();
+
+      // 4. Open & close Management Import JSON and New City dialogs
+      await tester.tap(find.text('Gestión'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Importar JSON'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Cerrar'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Ciudades'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Nuevo'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Cancelar'));
+      await tester.pumpAndSettle();
+
+      // 5. Return to Rutas and simulate transient 0x0 viewport resize and recovery
+      await tester.tap(find.text('Rutas'));
+      await tester.pumpAndSettle();
+      tester.view.physicalSize = Size.zero;
+      await tester.pump();
+      tester.view.physicalSize = const Size(1080, 2400);
+      await tester.pumpAndSettle();
+      expect(find.text('PERA'), findsOneWidget);
+    },
+  );
 }

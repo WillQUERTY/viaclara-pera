@@ -89,6 +89,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
         selectedId: isOrigin ? originId : destId,
       ),
     );
+    if (!mounted) return;
     if (chosen != null) {
       setState(() {
         if (isOrigin) {
@@ -102,142 +103,27 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
   }
 
   Future<void> _editVehicleSheet() async {
-    final effCtrl = TextEditingController(
-      text: (effMPerL / 1000.0)
-          .toStringAsFixed(effMPerL % 1000 == 0 ? 0 : 1)
-          .replaceAll('.', ','),
-    );
-    final priceCtrl = TextEditingController(
-      text: (priceCentPerL / 100.0).toStringAsFixed(0),
-    );
-    final key = GlobalKey<FormState>();
-    String cat = vehicleCategory;
-
-    final saved = await showModalBottomSheet<bool>(
-      context: context,
-      isScrollControlled: true,
-      backgroundColor: PeraColors.paper,
-      shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(22)),
-      ),
-      builder: (ctx) => StatefulBuilder(
-        builder: (ctx, setSheet) => Padding(
-          padding: EdgeInsets.fromLTRB(
-            18,
-            18,
-            18,
-            MediaQuery.of(ctx).viewInsets.bottom + 24,
+    final updated =
+        await showModalBottomSheet<({int effMPerL, int priceCentPerL, String category})>(
+          context: context,
+          isScrollControlled: true,
+          backgroundColor: PeraColors.paper,
+          shape: const RoundedRectangleBorder(
+            borderRadius: BorderRadius.vertical(top: Radius.circular(22)),
           ),
-          child: Form(
-            key: key,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                const Text(
-                  'Perfil del vehículo y combustible',
-                  style: TextStyle(
-                    fontSize: 18,
-                    fontWeight: FontWeight.w800,
-                    color: PeraColors.ink,
-                  ),
-                ),
-                const SizedBox(height: 4),
-                const Text(
-                  'C++ calcula combustible por arista con redondeo entero exacto al centavo.',
-                  style: TextStyle(fontSize: 12, color: PeraColors.inkSoft),
-                ),
-                const SizedBox(height: 14),
-                Row(
-                  children: [
-                    Expanded(
-                      child: TextFormField(
-                        controller: effCtrl,
-                        keyboardType: const TextInputType.numberWithOptions(
-                          decimal: true,
-                        ),
-                        decoration: const InputDecoration(
-                          labelText: 'Rendimiento (km/L)',
-                          hintText: '12,5',
-                        ),
-                        validator: (v) =>
-                            parseScaledDecimal(v ?? '', 3, 100, 1000000) == null
-                            ? '0,1 a 1000'
-                            : null,
-                      ),
-                    ),
-                    const SizedBox(width: 10),
-                    Expanded(
-                      child: TextFormField(
-                        controller: priceCtrl,
-                        keyboardType: const TextInputType.numberWithOptions(
-                          decimal: true,
-                        ),
-                        decoration: const InputDecoration(
-                          labelText: 'Precio (COP/L)',
-                          hintText: '4000',
-                        ),
-                        validator: (v) =>
-                            parseScaledDecimal(v ?? '', 2, 1, 10000000) == null
-                            ? '0,01 a 100000'
-                            : null,
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 12),
-                const Text(
-                  'Categoría tarifaria de peaje',
-                  style: TextStyle(
-                    fontSize: 12,
-                    fontWeight: FontWeight.w700,
-                    color: PeraColors.inkSoft,
-                  ),
-                ),
-                const SizedBox(height: 6),
-                SegmentedButton<String>(
-                  showSelectedIcon: false,
-                  segments: const [
-                    ButtonSegment(value: 'I', label: Text('I')),
-                    ButtonSegment(value: 'II', label: Text('II')),
-                    ButtonSegment(value: 'III', label: Text('III')),
-                    ButtonSegment(value: 'IV', label: Text('IV')),
-                    ButtonSegment(value: 'V', label: Text('V')),
-                  ],
-                  selected: {cat},
-                  onSelectionChanged: (s) => setSheet(() => cat = s.first),
-                ),
-                const SizedBox(height: 16),
-                FilledButton.icon(
-                  onPressed: () {
-                    if (!key.currentState!.validate()) return;
-                    final e = parseScaledDecimal(effCtrl.text, 3, 100, 1000000);
-                    final p = parseScaledDecimal(
-                      priceCtrl.text,
-                      2,
-                      1,
-                      10000000,
-                    );
-                    if (e == null || p == null) return;
-                    setState(() {
-                      effMPerL = e;
-                      priceCentPerL = p;
-                      vehicleCategory = cat;
-                    });
-                    Navigator.pop(ctx, true);
-                  },
-                  icon: const Icon(Icons.check_rounded),
-                  label: const Text('Aplicar y recalcular'),
-                ),
-              ],
-            ),
+          builder: (_) => _VehicleProfileSheet(
+            initialEffMPerL: effMPerL,
+            initialPriceCentPerL: priceCentPerL,
+            initialCategory: vehicleCategory,
           ),
-        ),
-      ),
-    );
-    effCtrl.dispose();
-    priceCtrl.dispose();
-    if (saved == true) await _calculate();
+        );
+    if (!mounted || updated == null) return;
+    setState(() {
+      effMPerL = updated.effMPerL;
+      priceCentPerL = updated.priceCentPerL;
+      vehicleCategory = updated.category;
+    });
+    await _calculate();
   }
 
   void _applyPreset(String o, String d) {
@@ -1307,8 +1193,13 @@ class _CityPickerSheetState extends State<_CityPickerSheet> {
       expand: false,
       initialChildSize: 0.72,
       maxChildSize: 0.92,
-      builder: (_, ctrl) => Padding(
-        padding: const EdgeInsets.all(16),
+      builder: (sheetCtx, ctrl) => Padding(
+        padding: EdgeInsets.fromLTRB(
+          16,
+          16,
+          16,
+          16 + MediaQuery.viewInsetsOf(sheetCtx).bottom,
+        ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
@@ -1384,7 +1275,163 @@ class _CityPickerSheetState extends State<_CityPickerSheet> {
   }
 }
 
-class _RouteMapView extends StatelessWidget {
+class _VehicleProfileSheet extends StatefulWidget {
+  final int initialEffMPerL;
+  final int initialPriceCentPerL;
+  final String initialCategory;
+
+  const _VehicleProfileSheet({
+    required this.initialEffMPerL,
+    required this.initialPriceCentPerL,
+    required this.initialCategory,
+  });
+
+  @override
+  State<_VehicleProfileSheet> createState() => _VehicleProfileSheetState();
+}
+
+class _VehicleProfileSheetState extends State<_VehicleProfileSheet> {
+  final _formKey = GlobalKey<FormState>();
+  late final TextEditingController _effCtrl;
+  late final TextEditingController _priceCtrl;
+  late String _category;
+
+  @override
+  void initState() {
+    super.initState();
+    _effCtrl = TextEditingController(
+      text: (widget.initialEffMPerL / 1000.0)
+          .toStringAsFixed(widget.initialEffMPerL % 1000 == 0 ? 0 : 1)
+          .replaceAll('.', ','),
+    );
+    _priceCtrl = TextEditingController(
+      text: (widget.initialPriceCentPerL / 100.0).toStringAsFixed(0),
+    );
+    _category = widget.initialCategory;
+  }
+
+  @override
+  void dispose() {
+    _effCtrl.dispose();
+    _priceCtrl.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return SafeArea(
+      top: false,
+      child: SingleChildScrollView(
+        padding: EdgeInsets.fromLTRB(
+          18,
+          18,
+          18,
+          MediaQuery.viewInsetsOf(context).bottom + 24,
+        ),
+        child: Form(
+          key: _formKey,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Text(
+                'Perfil del vehículo y combustible',
+                style: TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.w800,
+                  color: PeraColors.ink,
+                ),
+              ),
+              const SizedBox(height: 4),
+              const Text(
+                'C++ calcula combustible por arista con redondeo entero exacto al centavo.',
+                style: TextStyle(fontSize: 12, color: PeraColors.inkSoft),
+              ),
+              const SizedBox(height: 14),
+              Row(
+                children: [
+                  Expanded(
+                    child: TextFormField(
+                      controller: _effCtrl,
+                      keyboardType: const TextInputType.numberWithOptions(
+                        decimal: true,
+                      ),
+                      decoration: const InputDecoration(
+                        labelText: 'Rendimiento (km/L)',
+                        hintText: '12,5',
+                      ),
+                      validator: (v) =>
+                          parseScaledDecimal(v ?? '', 3, 100, 1000000) == null
+                          ? '0,1 a 1000'
+                          : null,
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: TextFormField(
+                      controller: _priceCtrl,
+                      keyboardType: const TextInputType.numberWithOptions(
+                        decimal: true,
+                      ),
+                      decoration: const InputDecoration(
+                        labelText: 'Precio (COP/L)',
+                        hintText: '4000',
+                      ),
+                      validator: (v) =>
+                          parseScaledDecimal(v ?? '', 2, 1, 10000000) == null
+                          ? '0,01 a 100000'
+                          : null,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 12),
+              const Text(
+                'Categoría tarifaria de peaje',
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w700,
+                  color: PeraColors.inkSoft,
+                ),
+              ),
+              const SizedBox(height: 6),
+              SegmentedButton<String>(
+                showSelectedIcon: false,
+                segments: const [
+                  ButtonSegment(value: 'I', label: Text('I')),
+                  ButtonSegment(value: 'II', label: Text('II')),
+                  ButtonSegment(value: 'III', label: Text('III')),
+                  ButtonSegment(value: 'IV', label: Text('IV')),
+                  ButtonSegment(value: 'V', label: Text('V')),
+                ],
+                selected: {_category},
+                onSelectionChanged: (s) => setState(() => _category = s.first),
+              ),
+              const SizedBox(height: 16),
+              FilledButton.icon(
+                onPressed: () {
+                  if (!_formKey.currentState!.validate()) return;
+                  final e = parseScaledDecimal(_effCtrl.text, 3, 100, 1000000);
+                  final p = parseScaledDecimal(_priceCtrl.text, 2, 1, 10000000);
+                  if (e == null || p == null) return;
+                  Navigator.pop(context, (
+                    effMPerL: e,
+                    priceCentPerL: p,
+                    category: _category,
+                  ));
+                },
+                icon: const Icon(Icons.check_rounded),
+                label: const Text('Aplicar y recalcular'),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _RouteMapView extends StatefulWidget {
   final Future<List<Polyline>> backgroundRoads;
   final RouteComparison comparison;
   final RouteOutcome activeOutcome;
@@ -1396,130 +1443,183 @@ class _RouteMapView extends StatelessWidget {
   });
 
   @override
-  Widget build(BuildContext context) {
-    final pts = activeOutcome.coordinates.isNotEmpty
-        ? activeOutcome.coordinates
-        : [
-            LatLng(comparison.origin.lat, comparison.origin.lon),
-            LatLng(comparison.destination.lat, comparison.destination.lon),
-          ];
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        if (constraints.maxWidth <= 60 || constraints.maxHeight <= 60) {
-          return const SizedBox.shrink();
-        }
-        final fit = CameraFit.bounds(
-          bounds: LatLngBounds.fromPoints(pts),
+  State<_RouteMapView> createState() => _RouteMapViewState();
+}
+
+class _RouteMapViewState extends State<_RouteMapView> {
+  final _mapController = MapController();
+  bool _mapReady = false;
+
+  String get _routeSignature =>
+      '${widget.comparison.origin.id}_${widget.comparison.destination.id}_'
+      '${widget.activeOutcome.criterion}_${widget.comparison.revisionNumber}';
+
+  List<LatLng> _routePoints() => widget.activeOutcome.coordinates.isNotEmpty
+      ? widget.activeOutcome.coordinates
+      : [
+          LatLng(widget.comparison.origin.lat, widget.comparison.origin.lon),
+          LatLng(
+            widget.comparison.destination.lat,
+            widget.comparison.destination.lon,
+          ),
+        ];
+
+  void _fitCameraToRoute() {
+    if (!_mapReady || !mounted) return;
+    final pts = _routePoints();
+    if (pts.isEmpty) return;
+    final bounds = LatLngBounds.fromPoints(pts);
+    if (bounds.southWest == bounds.northEast) {
+      _mapController.move(pts.first, 10.0);
+    } else {
+      _mapController.fitCamera(
+        CameraFit.bounds(
+          bounds: bounds,
           padding: const EdgeInsets.all(36),
-        ).fit(
-          MapCamera.initialCamera(
-            const MapOptions(),
-          ).withNonRotatedSize(constraints.biggest),
-        );
-        return FutureBuilder<List<Polyline>>(
-          future: backgroundRoads,
-          builder: (context, bg) => FlutterMap(
-            key: ValueKey(
-              '${comparison.origin.id}_${comparison.destination.id}_${activeOutcome.criterion}_${comparison.revisionNumber}',
-            ),
-            options: MapOptions(
-              backgroundColor: PeraColors.mapBg,
-              initialCenter: fit.center,
-              initialZoom: fit.zoom.clamp(4.5, 13.0),
-              interactionOptions: const InteractionOptions(
-                flags:
-                    InteractiveFlag.drag |
-                    InteractiveFlag.pinchZoom |
-                    InteractiveFlag.doubleTapZoom,
-              ),
-            ),
-            children: [
-              if (bg.hasData) PolylineLayer(polylines: bg.requireData),
-              PolylineLayer(
-                polylines: [
-                  for (final alt in comparison.results)
-                    if (alt.hasPath &&
-                        alt.criterion != activeOutcome.criterion &&
-                        alt.coordinates.length >= 2)
-                      Polyline(
-                        points: alt.coordinates,
-                        color: PeraColors.gold.withValues(alpha: 0.45),
-                        strokeWidth: 3.0,
-                      ),
-                  if (pts.length >= 2)
-                    Polyline(
-                      points: pts,
-                      color: PeraColors.teal,
-                      strokeWidth: 4.8,
-                      borderColor: Colors.white,
-                      borderStrokeWidth: 1.8,
-                    ),
-                ],
-              ),
-              MarkerLayer(
-                markers: [
-                  for (final entry in activeOutcome.chargedTolls.indexed)
-                    if (entry.$2.lat != null && entry.$2.lon != null)
-                      Marker(
-                        point: LatLng(entry.$2.lat!, entry.$2.lon!),
-                        width: 24,
-                        height: 24,
-                        child: Tooltip(
-                          message:
-                              '${entry.$2.name} (${formatCop(entry.$2.amountCopCent)})',
-                          child: CircleAvatar(
-                            backgroundColor: PeraColors.gold,
-                            child: Text(
-                              '${entry.$1 + 1}',
-                              style: const TextStyle(
-                                color: Colors.white,
-                                fontSize: 11,
-                                fontWeight: FontWeight.w800,
-                              ),
-                            ),
+          maxZoom: 13.0,
+          minZoom: 4.5,
+        ),
+      );
+    }
+  }
+
+  @override
+  void didUpdateWidget(covariant _RouteMapView oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    final oldSig =
+        '${oldWidget.comparison.origin.id}_${oldWidget.comparison.destination.id}_'
+        '${oldWidget.activeOutcome.criterion}_${oldWidget.comparison.revisionNumber}';
+    if (oldSig != _routeSignature) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _fitCameraToRoute());
+    }
+  }
+
+  @override
+  void dispose() {
+    _mapController.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final pts = _routePoints();
+    final initialBounds = LatLngBounds.fromPoints(pts);
+    final initialCenter = pts.isEmpty
+        ? const LatLng(4.6097, -74.0817)
+        : initialBounds.center;
+
+    return FutureBuilder<List<Polyline>>(
+      future: widget.backgroundRoads,
+      builder: (context, bg) => FlutterMap(
+        mapController: _mapController,
+        options: MapOptions(
+          backgroundColor: PeraColors.mapBg,
+          initialCenter: initialCenter,
+          initialZoom: 6.2,
+          initialCameraFit: initialBounds.southWest == initialBounds.northEast
+              ? null
+              : CameraFit.bounds(
+                  bounds: initialBounds,
+                  padding: const EdgeInsets.all(36),
+                  maxZoom: 13.0,
+                  minZoom: 4.5,
+                ),
+          onMapReady: () {
+            _mapReady = true;
+            _fitCameraToRoute();
+          },
+          interactionOptions: const InteractionOptions(
+            flags:
+                InteractiveFlag.drag |
+                InteractiveFlag.pinchZoom |
+                InteractiveFlag.doubleTapZoom,
+          ),
+        ),
+        children: [
+          if (bg.hasData) PolylineLayer(polylines: bg.requireData),
+          PolylineLayer(
+            polylines: [
+              for (final alt in widget.comparison.results)
+                if (alt.hasPath &&
+                    alt.criterion != widget.activeOutcome.criterion &&
+                    alt.coordinates.length >= 2)
+                  Polyline(
+                    points: alt.coordinates,
+                    color: PeraColors.gold.withValues(alpha: 0.45),
+                    strokeWidth: 3.0,
+                  ),
+              if (pts.length >= 2)
+                Polyline(
+                  points: pts,
+                  color: PeraColors.teal,
+                  strokeWidth: 4.8,
+                  borderColor: Colors.white,
+                  borderStrokeWidth: 1.8,
+                ),
+            ],
+          ),
+          MarkerLayer(
+            markers: [
+              for (final entry in widget.activeOutcome.chargedTolls.indexed)
+                if (entry.$2.lat != null && entry.$2.lon != null)
+                  Marker(
+                    point: LatLng(entry.$2.lat!, entry.$2.lon!),
+                    width: 24,
+                    height: 24,
+                    child: Tooltip(
+                      message:
+                          '${entry.$2.name} (${formatCop(entry.$2.amountCopCent)})',
+                      child: CircleAvatar(
+                        backgroundColor: PeraColors.gold,
+                        child: Text(
+                          '${entry.$1 + 1}',
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontSize: 11,
+                            fontWeight: FontWeight.w800,
                           ),
                         ),
                       ),
-                  Marker(
-                    point: pts.first,
-                    width: 24,
-                    height: 24,
-                    child: const CircleAvatar(
-                      backgroundColor: Colors.white,
-                      child: Icon(
-                        Icons.trip_origin,
-                        color: PeraColors.teal,
-                        size: 16,
-                      ),
                     ),
                   ),
-                  Marker(
-                    point: pts.last,
-                    width: 26,
-                    height: 26,
-                    child: const CircleAvatar(
-                      backgroundColor: PeraColors.ink,
-                      child: Icon(Icons.flag, color: Colors.white, size: 15),
-                    ),
+              Marker(
+                point: pts.first,
+                width: 24,
+                height: 24,
+                child: const CircleAvatar(
+                  backgroundColor: Colors.white,
+                  child: Icon(
+                    Icons.trip_origin,
+                    color: PeraColors.teal,
+                    size: 16,
                   ),
-                ],
+                ),
               ),
-              Align(
-                alignment: Alignment.bottomRight,
-                child: ColoredBox(
-                  color: const Color(0xdfffffff),
-                  child: Text(
-                    activeOutcome.schematic
-                        ? ' Vista esquemática · Red PERA '
-                        : ' © OpenStreetMap · ANI · INVÍAS ',
-                    style: const TextStyle(fontSize: 10),
-                  ),
+              Marker(
+                point: pts.last,
+                width: 26,
+                height: 26,
+                child: const CircleAvatar(
+                  backgroundColor: PeraColors.ink,
+                  child: Icon(Icons.flag, color: Colors.white, size: 15),
                 ),
               ),
             ],
           ),
-        );
-      },
+          Align(
+            alignment: Alignment.bottomRight,
+            child: ColoredBox(
+              color: const Color(0xdfffffff),
+              child: Text(
+                widget.activeOutcome.schematic
+                    ? ' Vista esquemática · Red PERA '
+                    : ' © OpenStreetMap · ANI · INVÍAS ',
+                style: const TextStyle(fontSize: 10),
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

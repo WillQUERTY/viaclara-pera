@@ -26,7 +26,7 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
   Future<void> _confirmSessionMode(String mode, String label) async {
     final ok = await showDialog<bool>(
       context: context,
-      builder: (_) => AlertDialog(
+      builder: (ctx) => AlertDialog(
         title: Text(label),
         content: Text(
           mode == 'empty'
@@ -35,17 +35,17 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
         ),
         actions: [
           TextButton(
-            onPressed: () => Navigator.pop(context, false),
+            onPressed: () => Navigator.pop(ctx, false),
             child: const Text('Cancelar'),
           ),
           FilledButton(
-            onPressed: () => Navigator.pop(context, true),
+            onPressed: () => Navigator.pop(ctx, true),
             child: const Text('Confirmar'),
           ),
         ],
       ),
     );
-    if (ok != true) return;
+    if (ok != true || !mounted) return;
     final err = await ref
         .read(peraControllerProvider.notifier)
         .initializeSession(mode);
@@ -66,451 +66,38 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
   }
 
   Future<void> _importJsonDialog() async {
-    final ctrl = TextEditingController();
-    ImportPreviewResult? preview;
-    String? errorMsg;
-
-    await showDialog<void>(
+    final msg = await showDialog<String>(
       context: context,
-      builder: (ctx) => StatefulBuilder(
-        builder: (ctx, setDlg) => AlertDialog(
-          title: const Text('Importar JSON canónico'),
-          content: SizedBox(
-            width: 360,
-            child: SingleChildScrollView(
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  const Text(
-                    'Pega un archivo JSON PERA (schema_version 1.0). Primero se validará en vista previa sin alterar la red activa.',
-                    style: TextStyle(fontSize: 12),
-                  ),
-                  const SizedBox(height: 8),
-                  TextField(
-                    controller: ctrl,
-                    maxLines: 6,
-                    decoration: const InputDecoration(
-                      hintText: '{"schema_version":"1.0", ...}',
-                    ),
-                  ),
-                  if (errorMsg != null) ...[
-                    const SizedBox(height: 8),
-                    Text(
-                      errorMsg!,
-                      style: const TextStyle(
-                        color: PeraColors.danger,
-                        fontSize: 12,
-                      ),
-                    ),
-                  ],
-                  if (preview != null) ...[
-                    const SizedBox(height: 10),
-                    Container(
-                      padding: const EdgeInsets.all(10),
-                      decoration: BoxDecoration(
-                        color: preview!.valid
-                            ? PeraColors.tealSoft
-                            : PeraColors.dangerSoft,
-                        borderRadius: BorderRadius.circular(10),
-                      ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            preview!.valid
-                                ? 'Vista previa válida · Listo para publicar'
-                                : 'Candidato rechazado',
-                            style: const TextStyle(fontWeight: FontWeight.w700),
-                          ),
-                          Text(
-                            'Nodos: ${preview!.nodesCount} · Tramos: ${preview!.edgesCount} · Peajes: ${preview!.tollsCount}',
-                            style: const TextStyle(fontSize: 12),
-                          ),
-                          for (final e in preview!.errors)
-                            Text('• $e', style: const TextStyle(fontSize: 11)),
-                        ],
-                      ),
-                    ),
-                  ],
-                ],
-              ),
-            ),
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(ctx),
-              child: const Text('Cerrar'),
-            ),
-            if (preview == null || !preview!.valid)
-              FilledButton(
-                onPressed: () async {
-                  try {
-                    final parsed =
-                        jsonDecode(ctrl.text) as Map<String, dynamic>;
-                    final p = await ref.read(apiProvider).previewImport(parsed);
-                    setDlg(() {
-                      preview = p;
-                      errorMsg = null;
-                    });
-                  } catch (e) {
-                    setDlg(() => errorMsg = 'JSON inválido: $e');
-                  }
-                },
-                child: const Text('Validar vista previa'),
-              )
-            else
-              FilledButton(
-                onPressed: () async {
-                  try {
-                    await ref
-                        .read(apiProvider)
-                        .commitImport(
-                          preview!.candidateId,
-                          expectedRevision: preview!.baseRevision,
-                          idempotencyKey: 'mob-${preview!.candidateId}',
-                        );
-                    if (ctx.mounted) Navigator.pop(ctx);
-                    await ref
-                        .read(peraControllerProvider.notifier)
-                        .refreshAll();
-                    _snack('Dataset importado y publicado.');
-                  } catch (e) {
-                    setDlg(() => errorMsg = e.toString());
-                  }
-                },
-                child: const Text('Confirmar publicación'),
-              ),
-          ],
-        ),
-      ),
+      builder: (_) => const _ImportJsonDialog(),
     );
-    ctrl.dispose();
+    if (msg != null) _snack(msg);
   }
 
   Future<void> _showNodeDialog({CityNode? existing}) async {
-    final idCtrl = TextEditingController(text: existing?.id ?? '');
-    final nameCtrl = TextEditingController(text: existing?.name ?? '');
-    final deptCtrl = TextEditingController(text: existing?.department ?? '');
-    final lonCtrl = TextEditingController(
-      text: existing != null ? existing.lon.toString() : '-74.08',
-    );
-    final latCtrl = TextEditingController(
-      text: existing != null ? existing.lat.toString() : '4.61',
-    );
-    bool isCap = existing?.isCapital ?? true;
-
-    await showDialog<void>(
+    final msg = await showDialog<String>(
       context: context,
-      builder: (ctx) => StatefulBuilder(
-        builder: (ctx, setDlg) => AlertDialog(
-          title: Text(
-            existing == null ? 'Nueva ciudad / nodo' : 'Editar ${existing.name}',
-          ),
-          content: SingleChildScrollView(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                if (existing == null)
-                  TextField(
-                    controller: idCtrl,
-                    decoration: const InputDecoration(
-                      labelText: 'ID único (ej. aguachica_sur)',
-                    ),
-                  ),
-                const SizedBox(height: 8),
-                TextField(
-                  controller: nameCtrl,
-                  decoration: const InputDecoration(labelText: 'Nombre'),
-                ),
-                const SizedBox(height: 8),
-                TextField(
-                  controller: deptCtrl,
-                  decoration: const InputDecoration(labelText: 'Departamento'),
-                ),
-                const SizedBox(height: 8),
-                Row(
-                  children: [
-                    Expanded(
-                      child: TextField(
-                        controller: lonCtrl,
-                        decoration: const InputDecoration(labelText: 'Longitud'),
-                      ),
-                    ),
-                    const SizedBox(width: 8),
-                    Expanded(
-                      child: TextField(
-                        controller: latCtrl,
-                        decoration: const InputDecoration(labelText: 'Latitud'),
-                      ),
-                    ),
-                  ],
-                ),
-                SwitchListTile(
-                  contentPadding: EdgeInsets.zero,
-                  title: const Text('Es capital departamental'),
-                  value: isCap,
-                  onChanged: (v) => setDlg(() => isCap = v),
-                ),
-              ],
-            ),
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(ctx),
-              child: const Text('Cancelar'),
-            ),
-            FilledButton(
-              onPressed: () async {
-                final lon = double.tryParse(lonCtrl.text.replaceAll(',', '.'));
-                final lat = double.tryParse(latCtrl.text.replaceAll(',', '.'));
-                if (lon == null || lat == null || nameCtrl.text.trim().isEmpty) {
-                  _snack('Revisa nombre y coordenadas válidas.');
-                  return;
-                }
-                final err = await ref
-                    .read(peraControllerProvider.notifier)
-                    .mutate((rev) async {
-                      if (existing == null) {
-                        await ref.read(apiProvider).createNode({
-                          'id': idCtrl.text.trim(),
-                          'name': nameCtrl.text.trim(),
-                          'department': deptCtrl.text.trim(),
-                          'divipola_code': '',
-                          'kind': isCap ? 'city' : 'junction',
-                          'lon': lon,
-                          'lat': lat,
-                          'is_capital': isCap,
-                          'active': true,
-                          'expected_revision': rev,
-                        });
-                      } else {
-                        await ref.read(apiProvider).updateNode(existing.id, {
-                          'name': nameCtrl.text.trim(),
-                          'department': deptCtrl.text.trim(),
-                          'lon': lon,
-                          'lat': lat,
-                          'is_capital': isCap,
-                          'expected_revision': rev,
-                        });
-                      }
-                    });
-                if (ctx.mounted) Navigator.pop(ctx);
-                _snack(err ?? 'Ciudad guardada en nueva revisión.');
-              },
-              child: const Text('Guardar'),
-            ),
-          ],
-        ),
-      ),
+      builder: (_) => _NodeEditorDialog(existing: existing),
     );
+    if (msg != null) _snack(msg);
   }
 
   Future<void> _showEdgeDialog(
     List<CityNode> nodes, {
     RoadEdge? existing,
   }) async {
-    final idCtrl = TextEditingController(text: existing?.id ?? '');
-    final nameCtrl = TextEditingController(text: existing?.name ?? '');
-    final distCtrl = TextEditingController(
-      text: existing != null ? '${existing.distanceM}' : '100000',
-    );
-    final durCtrl = TextEditingController(
-      text: existing?.durationS != null ? '${existing!.durationS}' : '5400',
-    );
-    String fromId = existing?.from ?? (nodes.isNotEmpty ? nodes.first.id : '');
-    String toId = existing?.to ?? (nodes.length > 1 ? nodes[1].id : fromId);
-
-    await showDialog<void>(
+    final msg = await showDialog<String>(
       context: context,
-      builder: (ctx) => StatefulBuilder(
-        builder: (ctx, setDlg) => AlertDialog(
-          title: Text(
-            existing == null ? 'Nuevo tramo dirigido' : 'Editar ${existing.id}',
-          ),
-          content: SingleChildScrollView(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                if (existing == null) ...[
-                  TextField(
-                    controller: idCtrl,
-                    decoration: const InputDecoration(
-                      labelText: 'ID tramo (ej. val_smr_1)',
-                    ),
-                  ),
-                  const SizedBox(height: 8),
-                  DropdownButtonFormField<String>(
-                    initialValue: fromId,
-                    decoration: const InputDecoration(labelText: 'Desde'),
-                    items: [
-                      for (final n in nodes)
-                        DropdownMenuItem(value: n.id, child: Text(n.name)),
-                    ],
-                    onChanged: (v) => setDlg(() => fromId = v ?? fromId),
-                  ),
-                  const SizedBox(height: 8),
-                  DropdownButtonFormField<String>(
-                    initialValue: toId,
-                    decoration: const InputDecoration(labelText: 'Hasta'),
-                    items: [
-                      for (final n in nodes)
-                        DropdownMenuItem(value: n.id, child: Text(n.name)),
-                    ],
-                    onChanged: (v) => setDlg(() => toId = v ?? toId),
-                  ),
-                  const SizedBox(height: 8),
-                ],
-                TextField(
-                  controller: nameCtrl,
-                  decoration: const InputDecoration(
-                    labelText: 'Nombre del corredor',
-                  ),
-                ),
-                const SizedBox(height: 8),
-                TextField(
-                  controller: distCtrl,
-                  keyboardType: TextInputType.number,
-                  decoration: const InputDecoration(
-                    labelText: 'Distancia (metros)',
-                  ),
-                ),
-                const SizedBox(height: 8),
-                TextField(
-                  controller: durCtrl,
-                  keyboardType: TextInputType.number,
-                  decoration: const InputDecoration(
-                    labelText: 'Duración (segundos)',
-                  ),
-                ),
-              ],
-            ),
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(ctx),
-              child: const Text('Cancelar'),
-            ),
-            FilledButton(
-              onPressed: () async {
-                final dm = int.tryParse(distCtrl.text.trim());
-                final ds = int.tryParse(durCtrl.text.trim());
-                if (dm == null || dm <= 0) {
-                  _snack('Distancia en metros debe ser positiva.');
-                  return;
-                }
-                final err = await ref
-                    .read(peraControllerProvider.notifier)
-                    .mutate((rev) async {
-                      if (existing == null) {
-                        await ref.read(apiProvider).createEdge({
-                          'id': idCtrl.text.trim(),
-                          'from': fromId,
-                          'to': toId,
-                          'name': nameCtrl.text.trim(),
-                          'corridor_code': 'MANUAL',
-                          'source': 'edicion_manual',
-                          'distance_m': dm,
-                          'duration_s': ds,
-                          'toll_coverage': 'verified',
-                          'active': true,
-                          'expected_revision': rev,
-                        });
-                      } else {
-                        await ref.read(apiProvider).updateEdge(existing.id, {
-                          'name': nameCtrl.text.trim(),
-                          'distance_m': dm,
-                          'duration_s': ds,
-                          'expected_revision': rev,
-                        });
-                      }
-                    });
-                if (ctx.mounted) Navigator.pop(ctx);
-                _snack(err ?? 'Tramo guardado en nueva revisión.');
-              },
-              child: const Text('Guardar'),
-            ),
-          ],
-        ),
-      ),
+      builder: (_) => _EdgeEditorDialog(nodes: nodes, existing: existing),
     );
+    if (msg != null) _snack(msg);
   }
 
   Future<void> _showEditTollDialog(TollItem toll) async {
-    final nameCtrl = TextEditingController(text: toll.name);
-    final cat1Ctrl = TextEditingController(
-      text: ((toll.tariffsCopCent['I'] ?? 0) / 100.0).toStringAsFixed(0),
-    );
-    bool active = toll.active;
-    await showDialog<void>(
+    final msg = await showDialog<String>(
       context: context,
-      builder: (ctx) => StatefulBuilder(
-        builder: (ctx, setDlg) => AlertDialog(
-          title: Text('Editar peaje · ${toll.name}'),
-          content: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              TextField(
-                controller: nameCtrl,
-                decoration: const InputDecoration(labelText: 'Nombre'),
-              ),
-              const SizedBox(height: 8),
-              TextField(
-                controller: cat1Ctrl,
-                keyboardType: TextInputType.number,
-                decoration: const InputDecoration(
-                  labelText: 'Tarifa Cat. I (COP)',
-                ),
-              ),
-              SwitchListTile(
-                contentPadding: EdgeInsets.zero,
-                title: const Text('Peaje activo'),
-                value: active,
-                onChanged: (v) => setDlg(() => active = v),
-              ),
-            ],
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(ctx),
-              child: const Text('Cancelar'),
-            ),
-            FilledButton(
-              onPressed: () async {
-                final cop = parseScaledDecimal(cat1Ctrl.text, 2, 0, 100000000);
-                if (cop == null) {
-                  _snack('Tarifa inválida.');
-                  return;
-                }
-                final updatedTariffs = Map<String, int>.from(
-                  toll.tariffsCopCent,
-                );
-                updatedTariffs['I'] = cop;
-                final err = await ref
-                    .read(peraControllerProvider.notifier)
-                    .mutate(
-                      (rev) => ref.read(apiProvider).upsertToll(toll.edgeId, {
-                        'passage_id': toll.passageId,
-                        'station_id': toll.stationId,
-                        'name': nameCtrl.text.trim(),
-                        'department': toll.department,
-                        'source': '${toll.source} (editado)',
-                        'lon': toll.lon,
-                        'lat': toll.lat,
-                        'active': active,
-                        'tariffs_cop_cent': updatedTariffs,
-                        'expected_revision': rev,
-                      }),
-                    );
-                if (ctx.mounted) Navigator.pop(ctx);
-                _snack(err ?? 'Peaje actualizado.');
-              },
-              child: const Text('Guardar'),
-            ),
-          ],
-        ),
-      ),
+      builder: (_) => _TollEditorDialog(toll: toll),
     );
+    if (msg != null) _snack(msg);
   }
 
   @override
@@ -1075,4 +662,555 @@ class _ServerUrlEditorState extends ConsumerState<_ServerUrlEditor> {
       ),
     ],
   );
+}
+
+class _ImportJsonDialog extends ConsumerStatefulWidget {
+  const _ImportJsonDialog();
+
+  @override
+  ConsumerState<_ImportJsonDialog> createState() => _ImportJsonDialogState();
+}
+
+class _ImportJsonDialogState extends ConsumerState<_ImportJsonDialog> {
+  final _ctrl = TextEditingController();
+  ImportPreviewResult? _preview;
+  String? _errorMsg;
+
+  @override
+  void dispose() {
+    _ctrl.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AlertDialog(
+      title: const Text('Importar JSON canónico'),
+      content: SizedBox(
+        width: 360,
+        child: SingleChildScrollView(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Text(
+                'Pega un archivo JSON PERA (schema_version 1.0). Primero se validará en vista previa sin alterar la red activa.',
+                style: TextStyle(fontSize: 12),
+              ),
+              const SizedBox(height: 8),
+              TextField(
+                controller: _ctrl,
+                maxLines: 6,
+                decoration: const InputDecoration(
+                  hintText: '{"schema_version":"1.0", ...}',
+                ),
+              ),
+              if (_errorMsg != null) ...[
+                const SizedBox(height: 8),
+                Text(
+                  _errorMsg!,
+                  style: const TextStyle(color: PeraColors.danger, fontSize: 12),
+                ),
+              ],
+              if (_preview != null) ...[
+                const SizedBox(height: 10),
+                Container(
+                  padding: const EdgeInsets.all(10),
+                  decoration: BoxDecoration(
+                    color: _preview!.valid
+                        ? PeraColors.tealSoft
+                        : PeraColors.dangerSoft,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        _preview!.valid
+                            ? 'Vista previa válida · Listo para publicar'
+                            : 'Candidato rechazado',
+                        style: const TextStyle(fontWeight: FontWeight.w700),
+                      ),
+                      Text(
+                        'Nodos: ${_preview!.nodesCount} · Tramos: ${_preview!.edgesCount} · Peajes: ${_preview!.tollsCount}',
+                        style: const TextStyle(fontSize: 12),
+                      ),
+                      for (final e in _preview!.errors)
+                        Text('• $e', style: const TextStyle(fontSize: 11)),
+                    ],
+                  ),
+                ),
+              ],
+            ],
+          ),
+        ),
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context),
+          child: const Text('Cerrar'),
+        ),
+        if (_preview == null || !_preview!.valid)
+          FilledButton(
+            onPressed: () async {
+              try {
+                final parsed = jsonDecode(_ctrl.text) as Map<String, dynamic>;
+                final p = await ref.read(apiProvider).previewImport(parsed);
+                if (!mounted) return;
+                setState(() {
+                  _preview = p;
+                  _errorMsg = null;
+                });
+              } catch (e) {
+                if (!mounted) return;
+                setState(() => _errorMsg = 'JSON inválido: $e');
+              }
+            },
+            child: const Text('Validar vista previa'),
+          )
+        else
+          FilledButton(
+            onPressed: () async {
+              try {
+                await ref
+                    .read(apiProvider)
+                    .commitImport(
+                      _preview!.candidateId,
+                      expectedRevision: _preview!.baseRevision,
+                      idempotencyKey: 'mob-${_preview!.candidateId}',
+                    );
+                await ref.read(peraControllerProvider.notifier).refreshAll();
+                if (!context.mounted) return;
+                Navigator.pop(context, 'Dataset importado y publicado.');
+              } catch (e) {
+                if (!mounted) return;
+                setState(() => _errorMsg = e.toString());
+              }
+            },
+            child: const Text('Confirmar publicación'),
+          ),
+      ],
+    );
+  }
+}
+
+class _NodeEditorDialog extends ConsumerStatefulWidget {
+  final CityNode? existing;
+  const _NodeEditorDialog({this.existing});
+
+  @override
+  ConsumerState<_NodeEditorDialog> createState() => _NodeEditorDialogState();
+}
+
+class _NodeEditorDialogState extends ConsumerState<_NodeEditorDialog> {
+  late final TextEditingController _idCtrl;
+  late final TextEditingController _nameCtrl;
+  late final TextEditingController _deptCtrl;
+  late final TextEditingController _lonCtrl;
+  late final TextEditingController _latCtrl;
+  late bool _isCap;
+  String? _errorMsg;
+
+  @override
+  void initState() {
+    super.initState();
+    final e = widget.existing;
+    _idCtrl = TextEditingController(text: e?.id ?? '');
+    _nameCtrl = TextEditingController(text: e?.name ?? '');
+    _deptCtrl = TextEditingController(text: e?.department ?? '');
+    _lonCtrl = TextEditingController(text: e != null ? e.lon.toString() : '-74.08');
+    _latCtrl = TextEditingController(text: e != null ? e.lat.toString() : '4.61');
+    _isCap = e?.isCapital ?? true;
+  }
+
+  @override
+  void dispose() {
+    _idCtrl.dispose();
+    _nameCtrl.dispose();
+    _deptCtrl.dispose();
+    _lonCtrl.dispose();
+    _latCtrl.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final existing = widget.existing;
+    return AlertDialog(
+      title: Text(
+        existing == null ? 'Nueva ciudad / nodo' : 'Editar ${existing.name}',
+      ),
+      content: SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (existing == null)
+              TextField(
+                controller: _idCtrl,
+                decoration: const InputDecoration(
+                  labelText: 'ID único (ej. aguachica_sur)',
+                ),
+              ),
+            const SizedBox(height: 8),
+            TextField(
+              controller: _nameCtrl,
+              decoration: const InputDecoration(labelText: 'Nombre'),
+            ),
+            const SizedBox(height: 8),
+            TextField(
+              controller: _deptCtrl,
+              decoration: const InputDecoration(labelText: 'Departamento'),
+            ),
+            const SizedBox(height: 8),
+            Row(
+              children: [
+                Expanded(
+                  child: TextField(
+                    controller: _lonCtrl,
+                    decoration: const InputDecoration(labelText: 'Longitud'),
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: TextField(
+                    controller: _latCtrl,
+                    decoration: const InputDecoration(labelText: 'Latitud'),
+                  ),
+                ),
+              ],
+            ),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              title: const Text('Es capital departamental'),
+              value: _isCap,
+              onChanged: (v) => setState(() => _isCap = v),
+            ),
+            if (_errorMsg != null)
+              Text(
+                _errorMsg!,
+                style: const TextStyle(color: PeraColors.danger, fontSize: 12),
+              ),
+          ],
+        ),
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context),
+          child: const Text('Cancelar'),
+        ),
+        FilledButton(
+          onPressed: () async {
+            final lon = double.tryParse(_lonCtrl.text.replaceAll(',', '.'));
+            final lat = double.tryParse(_latCtrl.text.replaceAll(',', '.'));
+            if (lon == null || lat == null || _nameCtrl.text.trim().isEmpty) {
+              setState(() => _errorMsg = 'Revisa nombre y coordenadas válidas.');
+              return;
+            }
+            final err = await ref
+                .read(peraControllerProvider.notifier)
+                .mutate((rev) async {
+                  if (existing == null) {
+                    await ref.read(apiProvider).createNode({
+                      'id': _idCtrl.text.trim(),
+                      'name': _nameCtrl.text.trim(),
+                      'department': _deptCtrl.text.trim(),
+                      'divipola_code': '',
+                      'kind': _isCap ? 'city' : 'junction',
+                      'lon': lon,
+                      'lat': lat,
+                      'is_capital': _isCap,
+                      'active': true,
+                      'expected_revision': rev,
+                    });
+                  } else {
+                    await ref.read(apiProvider).updateNode(existing.id, {
+                      'name': _nameCtrl.text.trim(),
+                      'department': _deptCtrl.text.trim(),
+                      'lon': lon,
+                      'lat': lat,
+                      'is_capital': _isCap,
+                      'expected_revision': rev,
+                    });
+                  }
+                });
+            if (!context.mounted) return;
+            Navigator.pop(context, err ?? 'Ciudad guardada en nueva revisión.');
+          },
+          child: const Text('Guardar'),
+        ),
+      ],
+    );
+  }
+}
+
+class _EdgeEditorDialog extends ConsumerStatefulWidget {
+  final List<CityNode> nodes;
+  final RoadEdge? existing;
+  const _EdgeEditorDialog({required this.nodes, this.existing});
+
+  @override
+  ConsumerState<_EdgeEditorDialog> createState() => _EdgeEditorDialogState();
+}
+
+class _EdgeEditorDialogState extends ConsumerState<_EdgeEditorDialog> {
+  late final TextEditingController _idCtrl;
+  late final TextEditingController _nameCtrl;
+  late final TextEditingController _distCtrl;
+  late final TextEditingController _durCtrl;
+  late String _fromId;
+  late String _toId;
+  String? _errorMsg;
+
+  @override
+  void initState() {
+    super.initState();
+    final e = widget.existing;
+    _idCtrl = TextEditingController(text: e?.id ?? '');
+    _nameCtrl = TextEditingController(text: e?.name ?? '');
+    _distCtrl = TextEditingController(text: e != null ? '${e.distanceM}' : '100000');
+    _durCtrl = TextEditingController(
+      text: e?.durationS != null ? '${e!.durationS}' : '5400',
+    );
+    _fromId = e?.from ?? (widget.nodes.isNotEmpty ? widget.nodes.first.id : '');
+    _toId =
+        e?.to ?? (widget.nodes.length > 1 ? widget.nodes[1].id : _fromId);
+  }
+
+  @override
+  void dispose() {
+    _idCtrl.dispose();
+    _nameCtrl.dispose();
+    _distCtrl.dispose();
+    _durCtrl.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final existing = widget.existing;
+    return AlertDialog(
+      title: Text(
+        existing == null ? 'Nuevo tramo dirigido' : 'Editar ${existing.id}',
+      ),
+      content: SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (existing == null) ...[
+              TextField(
+                controller: _idCtrl,
+                decoration: const InputDecoration(
+                  labelText: 'ID tramo (ej. val_smr_1)',
+                ),
+              ),
+              const SizedBox(height: 8),
+              DropdownButtonFormField<String>(
+                initialValue: _fromId,
+                decoration: const InputDecoration(labelText: 'Desde'),
+                items: [
+                  for (final n in widget.nodes)
+                    DropdownMenuItem(value: n.id, child: Text(n.name)),
+                ],
+                onChanged: (v) => setState(() => _fromId = v ?? _fromId),
+              ),
+              const SizedBox(height: 8),
+              DropdownButtonFormField<String>(
+                initialValue: _toId,
+                decoration: const InputDecoration(labelText: 'Hasta'),
+                items: [
+                  for (final n in widget.nodes)
+                    DropdownMenuItem(value: n.id, child: Text(n.name)),
+                ],
+                onChanged: (v) => setState(() => _toId = v ?? _toId),
+              ),
+              const SizedBox(height: 8),
+            ],
+            TextField(
+              controller: _nameCtrl,
+              decoration: const InputDecoration(
+                labelText: 'Nombre del corredor',
+              ),
+            ),
+            const SizedBox(height: 8),
+            TextField(
+              controller: _distCtrl,
+              keyboardType: TextInputType.number,
+              decoration: const InputDecoration(
+                labelText: 'Distancia (metros)',
+              ),
+            ),
+            const SizedBox(height: 8),
+            TextField(
+              controller: _durCtrl,
+              keyboardType: TextInputType.number,
+              decoration: const InputDecoration(
+                labelText: 'Duración (segundos)',
+              ),
+            ),
+            if (_errorMsg != null) ...[
+              const SizedBox(height: 8),
+              Text(
+                _errorMsg!,
+                style: const TextStyle(color: PeraColors.danger, fontSize: 12),
+              ),
+            ],
+          ],
+        ),
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context),
+          child: const Text('Cancelar'),
+        ),
+        FilledButton(
+          onPressed: () async {
+            final dm = int.tryParse(_distCtrl.text.trim());
+            final ds = int.tryParse(_durCtrl.text.trim());
+            if (dm == null || dm <= 0) {
+              setState(
+                () => _errorMsg = 'Distancia en metros debe ser positiva.',
+              );
+              return;
+            }
+            final err = await ref
+                .read(peraControllerProvider.notifier)
+                .mutate((rev) async {
+                  if (existing == null) {
+                    await ref.read(apiProvider).createEdge({
+                      'id': _idCtrl.text.trim(),
+                      'from': _fromId,
+                      'to': _toId,
+                      'name': _nameCtrl.text.trim(),
+                      'corridor_code': 'MANUAL',
+                      'source': 'edicion_manual',
+                      'distance_m': dm,
+                      'duration_s': ds,
+                      'toll_coverage': 'verified',
+                      'active': true,
+                      'expected_revision': rev,
+                    });
+                  } else {
+                    await ref.read(apiProvider).updateEdge(existing.id, {
+                      'name': _nameCtrl.text.trim(),
+                      'distance_m': dm,
+                      'duration_s': ds,
+                      'expected_revision': rev,
+                    });
+                  }
+                });
+            if (!context.mounted) return;
+            Navigator.pop(context, err ?? 'Tramo guardado en nueva revisión.');
+          },
+          child: const Text('Guardar'),
+        ),
+      ],
+    );
+  }
+}
+
+class _TollEditorDialog extends ConsumerStatefulWidget {
+  final TollItem toll;
+  const _TollEditorDialog({required this.toll});
+
+  @override
+  ConsumerState<_TollEditorDialog> createState() => _TollEditorDialogState();
+}
+
+class _TollEditorDialogState extends ConsumerState<_TollEditorDialog> {
+  late final TextEditingController _nameCtrl;
+  late final TextEditingController _cat1Ctrl;
+  late bool _active;
+  String? _errorMsg;
+
+  @override
+  void initState() {
+    super.initState();
+    _nameCtrl = TextEditingController(text: widget.toll.name);
+    _cat1Ctrl = TextEditingController(
+      text: ((widget.toll.tariffsCopCent['I'] ?? 0) / 100.0).toStringAsFixed(0),
+    );
+    _active = widget.toll.active;
+  }
+
+  @override
+  void dispose() {
+    _nameCtrl.dispose();
+    _cat1Ctrl.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final toll = widget.toll;
+    return AlertDialog(
+      title: Text('Editar peaje · ${toll.name}'),
+      content: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          TextField(
+            controller: _nameCtrl,
+            decoration: const InputDecoration(labelText: 'Nombre'),
+          ),
+          const SizedBox(height: 8),
+          TextField(
+            controller: _cat1Ctrl,
+            keyboardType: TextInputType.number,
+            decoration: const InputDecoration(
+              labelText: 'Tarifa Cat. I (COP)',
+            ),
+          ),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text('Peaje activo'),
+            value: _active,
+            onChanged: (v) => setState(() => _active = v),
+          ),
+          if (_errorMsg != null)
+            Text(
+              _errorMsg!,
+              style: const TextStyle(color: PeraColors.danger, fontSize: 12),
+            ),
+        ],
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context),
+          child: const Text('Cancelar'),
+        ),
+        FilledButton(
+          onPressed: () async {
+            final cop = parseScaledDecimal(_cat1Ctrl.text, 2, 0, 100000000);
+            if (cop == null) {
+              setState(() => _errorMsg = 'Tarifa inválida.');
+              return;
+            }
+            final updatedTariffs = Map<String, int>.from(toll.tariffsCopCent);
+            updatedTariffs['I'] = cop;
+            final err = await ref
+                .read(peraControllerProvider.notifier)
+                .mutate(
+                  (rev) => ref.read(apiProvider).upsertToll(toll.edgeId, {
+                    'passage_id': toll.passageId,
+                    'station_id': toll.stationId,
+                    'name': _nameCtrl.text.trim(),
+                    'department': toll.department,
+                    'source': '${toll.source} (editado)',
+                    'lon': toll.lon,
+                    'lat': toll.lat,
+                    'active': _active,
+                    'tariffs_cop_cent': updatedTariffs,
+                    'expected_revision': rev,
+                  }),
+                );
+            if (!context.mounted) return;
+            Navigator.pop(context, err ?? 'Peaje actualizado.');
+          },
+          child: const Text('Guardar'),
+        ),
+      ],
+    );
+  }
 }
