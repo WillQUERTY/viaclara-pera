@@ -1,7 +1,8 @@
 import 'dart:async';
 import 'dart:convert';
 import 'package:http/http.dart' as http;
-import '../models/pera_models.dart';
+
+import '../models/models.dart';
 
 class PeraApiException implements Exception {
   final int? statusCode;
@@ -51,13 +52,22 @@ abstract class PeraApi {
     int? efficiencyMPerL,
     int? priceCentPerL,
   });
+  void close() {}
 }
 
 class HttpPeraApi implements PeraApi {
   final String baseUrl;
   final http.Client _client;
+  final bool _ownsClient;
+
   HttpPeraApi(this.baseUrl, {http.Client? client})
-    : _client = client ?? http.Client();
+    : _client = client ?? http.Client(),
+      _ownsClient = client == null;
+
+  @override
+  void close() {
+    if (_ownsClient) _client.close();
+  }
 
   Uri _uri(String path, [Map<String, String>? query]) {
     final clean = baseUrl.endsWith('/')
@@ -94,7 +104,9 @@ class HttpPeraApi implements PeraApi {
     }
   }
 
-  static const _jsonHeaders = {'Content-Type': 'application/json; charset=utf-8'};
+  static const _jsonHeaders = {
+    'Content-Type': 'application/json; charset=utf-8',
+  };
 
   @override
   Future<HealthInfo> getHealth() async =>
@@ -211,7 +223,9 @@ class HttpPeraApi implements PeraApi {
       () => _client.delete(
         _uri(
           '/api/v1/nodes/$id',
-          expectedRevision == null ? null : {'expected_revision': '$expectedRevision'},
+          expectedRevision == null
+              ? null
+              : {'expected_revision': '$expectedRevision'},
         ),
       ),
     );
@@ -245,7 +259,9 @@ class HttpPeraApi implements PeraApi {
       () => _client.delete(
         _uri(
           '/api/v1/edges/$id',
-          expectedRevision == null ? null : {'expected_revision': '$expectedRevision'},
+          expectedRevision == null
+              ? null
+              : {'expected_revision': '$expectedRevision'},
         ),
       ),
     );
@@ -268,7 +284,9 @@ class HttpPeraApi implements PeraApi {
       () => _client.delete(
         _uri(
           '/api/v1/tolls/$passageId',
-          expectedRevision == null ? null : {'expected_revision': '$expectedRevision'},
+          expectedRevision == null
+              ? null
+              : {'expected_revision': '$expectedRevision'},
         ),
       ),
     );

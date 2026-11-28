@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:pera_rutas/data/pera_api.dart';
-import 'package:pera_rutas/main.dart';
-import 'package:pera_rutas/models/pera_models.dart';
-import 'package:pera_rutas/state/pera_state.dart';
+import 'package:pera_rutas/app.dart';
+import 'package:pera_rutas/data/api/pera_api.dart';
+import 'package:pera_rutas/data/models/models.dart';
+import 'package:pera_rutas/state/pera_controller.dart';
 
 class FakePeraApi implements PeraApi {
   bool emptyMode;
@@ -346,6 +346,8 @@ class FakePeraApi implements PeraApi {
     ],
     'tolls': [],
   });
+  @override
+  void close() {}
 }
 
 void main() {
