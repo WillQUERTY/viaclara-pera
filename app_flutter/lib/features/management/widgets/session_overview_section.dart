@@ -437,7 +437,7 @@ class _ServerUrlEditorState extends ConsumerState<_ServerUrlEditor> {
       TextField(
         controller: _ctrl,
         decoration: const InputDecoration(
-          hintText: 'http://127.0.0.1:8765 o http://192.168.x.x:8765',
+          hintText: 'http://155.133.22.12:8765 o http://127.0.0.1:8765',
         ),
       ),
       const SizedBox(height: 8),

@@ -1,0 +1,15 @@
+.git
+.gitignore
+.local
+.venv*
+__pycache__
+*.pyc
+app_flutter
+docs
+scripts
+tests
+data/raw
+data/staging
+data/reviews
+data/pera.sqlite3*
+var

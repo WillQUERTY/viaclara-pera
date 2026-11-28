@@ -1,0 +1,15 @@
+services:
+  viaclara-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: viaclara-api
+    restart: unless-stopped
+    ports:
+      - "8765:8765"
+    environment:
+      PERA_DB_PATH: /app/var/pera.sqlite3
+    volumes:
+      - ./var:/app/var
+    mem_limit: 512m
+    cpus: 2.0

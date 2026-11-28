@@ -6,7 +6,7 @@ import '../data/models/models.dart';
 
 const defaultPeraApiUrl = String.fromEnvironment(
   'PERA_API',
-  defaultValue: 'http://127.0.0.1:8765',
+  defaultValue: 'http://155.133.22.12:8765',
 );
 
 class ApiUrlNotifier extends Notifier<String> {

@@ -4,12 +4,13 @@ from contextlib import closing
 import hashlib
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
+import os
 from pathlib import Path
 import sqlite3
 import sys
 from urllib.parse import parse_qs, urlsplit
 
-from storage.consolidate import ROOT
+from storage.paths import ROOT
 
 DATA = ROOT / "data/validation/pilot_caribe_2026-11-27/directed"
 DIRECTIONS = {"ida": ("cartagena", "barranquilla"), "vuelta": ("barranquilla", "cartagena")}
@@ -54,7 +55,8 @@ class Pilot:
         self.journeys = {(r["origin"],r["destination"]): r for r in report["routes"]}
         self.coverage = {(r["origin"],r["destination"]): r for r in coverage["routes"]}
         self.lines = {}
-        with closing(sqlite3.connect((ROOT/"data/pera.sqlite3").as_uri()+"?mode=ro",uri=True)) as conn:
+        db_file = Path(os.environ.get("PERA_DB_PATH") or (ROOT / "data/pera.sqlite3")).resolve()
+        with closing(sqlite3.connect(db_file.as_uri()+"?mode=ro",uri=True)) as conn:
             conn.row_factory=sqlite3.Row
             for journey in self.journeys.values():
                 for edge in journey["edge_ids"]:

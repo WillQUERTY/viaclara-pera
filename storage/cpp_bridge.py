@@ -7,7 +7,7 @@ import json
 import sys
 from typing import Any
 
-from storage.consolidate import ROOT
+from storage.paths import ROOT
 from storage.errors import ValidationError
 
 BUILD_RELEASE = ROOT / ".local/routing_build/Release"

@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from storage.consolidate import ROOT
+from storage.paths import ROOT
 from storage.cpp_bridge import (
     BUILD_RELEASE,
     build_cpp_graph,
