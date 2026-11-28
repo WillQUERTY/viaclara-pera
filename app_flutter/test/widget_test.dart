@@ -385,7 +385,8 @@ void main() {
     await tester.tap(find.text('Gestión'));
     await tester.pumpAndSettle();
     expect(find.text('Gestión y persistencia'), findsOneWidget);
-    expect(find.text('Iniciar vacío'), findsOneWidget);
+    expect(find.text('Colombia Completa'), findsOneWidget);
+    expect(find.textContaining('Iniciar vacío'), findsOneWidget);
   });
 
   testWidgets('Sesión vacía muestra estado sin carga automática (T18)', (

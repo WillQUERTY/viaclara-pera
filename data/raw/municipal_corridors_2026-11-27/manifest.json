@@ -1,0 +1,1476 @@
+{
+  "captured_at": "2026-11-28T03:24:31.876131+00:00",
+  "corridors_count": 147,
+  "corridors": [
+    {
+      "corridor_id": "baq_cie",
+      "from": "barranquilla",
+      "to": "cienaga",
+      "code": "Ok",
+      "distance_m": 70161,
+      "duration_s": 3551,
+      "sub_corridors": 1,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "cie_smr",
+      "from": "cienaga",
+      "to": "santa_marta",
+      "code": "Ok",
+      "distance_m": 28974,
+      "duration_s": 1512,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "smr_rio",
+      "from": "santa_marta",
+      "to": "riohacha",
+      "code": "Ok",
+      "distance_m": 177799,
+      "duration_s": 8277,
+      "sub_corridors": 1,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "rio_val",
+      "from": "riohacha",
+      "to": "valledupar",
+      "code": "Ok",
+      "distance_m": 193980,
+      "duration_s": 9903,
+      "sub_corridors": 6,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "val_bos",
+      "from": "valledupar",
+      "to": "bosconia",
+      "code": "Ok",
+      "distance_m": 94188,
+      "duration_s": 4071,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "bos_cie",
+      "from": "bosconia",
+      "to": "cienaga",
+      "code": "Ok",
+      "distance_m": 141323,
+      "duration_s": 7526,
+      "sub_corridors": 4,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "bos_cdb",
+      "from": "bosconia",
+      "to": "carmen_de_bolivar",
+      "code": "Ok",
+      "distance_m": 156151,
+      "duration_s": 6694,
+      "sub_corridors": 4,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "ctg_cdb",
+      "from": "cartagena",
+      "to": "carmen_de_bolivar",
+      "code": "Ok",
+      "distance_m": 113036,
+      "duration_s": 5289,
+      "sub_corridors": 5,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "cdb_sin",
+      "from": "carmen_de_bolivar",
+      "to": "sincelejo",
+      "code": "Ok",
+      "distance_m": 70931,
+      "duration_s": 3168,
+      "sub_corridors": 4,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "sin_mon",
+      "from": "sincelejo",
+      "to": "monteria",
+      "code": "Ok",
+      "distance_m": 117333,
+      "duration_s": 5158,
+      "sub_corridors": 6,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "sin_cau",
+      "from": "sincelejo",
+      "to": "caucasia",
+      "code": "Ok",
+      "distance_m": 186838,
+      "duration_s": 8154,
+      "sub_corridors": 5,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "mon_cau",
+      "from": "monteria",
+      "to": "caucasia",
+      "code": "Ok",
+      "distance_m": 120953,
+      "duration_s": 5364,
+      "sub_corridors": 4,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "bos_agu",
+      "from": "bosconia",
+      "to": "aguachica",
+      "code": "Ok",
+      "distance_m": 212585,
+      "duration_s": 9154,
+      "sub_corridors": 4,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "agu_bga",
+      "from": "aguachica",
+      "to": "bucaramanga",
+      "code": "Ok",
+      "distance_m": 227316,
+      "duration_s": 9820,
+      "sub_corridors": 5,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "agu_cuc",
+      "from": "aguachica",
+      "to": "cucuta",
+      "code": "Ok",
+      "distance_m": 255980,
+      "duration_s": 14330,
+      "sub_corridors": 5,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "bga_cuc",
+      "from": "bucaramanga",
+      "to": "cucuta",
+      "code": "Ok",
+      "distance_m": 202417,
+      "duration_s": 9447,
+      "sub_corridors": 6,
+      "tolls_matched": 4
+    },
+    {
+      "corridor_id": "agu_pbe",
+      "from": "aguachica",
+      "to": "puerto_berrio",
+      "code": "Ok",
+      "distance_m": 283159,
+      "duration_s": 12227,
+      "sub_corridors": 3,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "cau_med",
+      "from": "caucasia",
+      "to": "medellin",
+      "code": "Ok",
+      "distance_m": 283860,
+      "duration_s": 16716,
+      "sub_corridors": 8,
+      "tolls_matched": 5
+    },
+    {
+      "corridor_id": "pbe_med",
+      "from": "puerto_berrio",
+      "to": "medellin",
+      "code": "Ok",
+      "distance_m": 170993,
+      "duration_s": 8136,
+      "sub_corridors": 5,
+      "tolls_matched": 4
+    },
+    {
+      "corridor_id": "pbe_hon",
+      "from": "puerto_berrio",
+      "to": "honda",
+      "code": "Ok",
+      "distance_m": 196366,
+      "duration_s": 8999,
+      "sub_corridors": 4,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "bga_bar",
+      "from": "bucaramanga",
+      "to": "barbosa_santander",
+      "code": "Ok",
+      "distance_m": 215229,
+      "duration_s": 11036,
+      "sub_corridors": 10,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "bar_tun",
+      "from": "barbosa_santander",
+      "to": "tunja",
+      "code": "Ok",
+      "distance_m": 73212,
+      "duration_s": 4638,
+      "sub_corridors": 4,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "tun_bog",
+      "from": "tunja",
+      "to": "bogota",
+      "code": "Ok",
+      "distance_m": 148980,
+      "duration_s": 8808,
+      "sub_corridors": 7,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "tun_sog",
+      "from": "tunja",
+      "to": "sogamoso",
+      "code": "Ok",
+      "distance_m": 70916,
+      "duration_s": 5604,
+      "sub_corridors": 6,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "sog_yop",
+      "from": "sogamoso",
+      "to": "yopal",
+      "code": "Ok",
+      "distance_m": 145972,
+      "duration_s": 8549,
+      "sub_corridors": 3,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "yop_ara",
+      "from": "yopal",
+      "to": "arauca",
+      "code": "Ok",
+      "distance_m": 365372,
+      "duration_s": 20468,
+      "sub_corridors": 5,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "cuc_ara",
+      "from": "cucuta",
+      "to": "arauca",
+      "code": "Ok",
+      "distance_m": 391761,
+      "duration_s": 24800,
+      "sub_corridors": 9,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "yop_vil",
+      "from": "yopal",
+      "to": "villavicencio",
+      "code": "Ok",
+      "distance_m": 264001,
+      "duration_s": 11406,
+      "sub_corridors": 7,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "bog_vil",
+      "from": "bogota",
+      "to": "villavicencio",
+      "code": "Ok",
+      "distance_m": 117468,
+      "duration_s": 5680,
+      "sub_corridors": 5,
+      "tolls_matched": 4
+    },
+    {
+      "corridor_id": "vil_sjg",
+      "from": "villavicencio",
+      "to": "san_jose_del_guaviare",
+      "code": "Ok",
+      "distance_m": 283948,
+      "duration_s": 18156,
+      "sub_corridors": 8,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "bog_hon",
+      "from": "bogota",
+      "to": "honda",
+      "code": "Ok",
+      "distance_m": 151130,
+      "duration_s": 9446,
+      "sub_corridors": 7,
+      "tolls_matched": 4
+    },
+    {
+      "corridor_id": "hon_med",
+      "from": "honda",
+      "to": "medellin",
+      "code": "Ok",
+      "distance_m": 276797,
+      "duration_s": 16787,
+      "sub_corridors": 5,
+      "tolls_matched": 4
+    },
+    {
+      "corridor_id": "hon_man",
+      "from": "honda",
+      "to": "manizales",
+      "code": "Ok",
+      "distance_m": 182867,
+      "duration_s": 10586,
+      "sub_corridors": 5,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "hon_iba",
+      "from": "honda",
+      "to": "ibague",
+      "code": "Ok",
+      "distance_m": 131400,
+      "duration_s": 6167,
+      "sub_corridors": 6,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "med_lpi",
+      "from": "medellin",
+      "to": "la_pintada",
+      "code": "Ok",
+      "distance_m": 105716,
+      "duration_s": 5130,
+      "sub_corridors": 4,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "lpi_man",
+      "from": "la_pintada",
+      "to": "manizales",
+      "code": "Ok",
+      "distance_m": 117999,
+      "duration_s": 5506,
+      "sub_corridors": 2,
+      "tolls_matched": 4
+    },
+    {
+      "corridor_id": "lpi_per",
+      "from": "la_pintada",
+      "to": "pereira",
+      "code": "Ok",
+      "distance_m": 136147,
+      "duration_s": 6432,
+      "sub_corridors": 5,
+      "tolls_matched": 5
+    },
+    {
+      "corridor_id": "man_per",
+      "from": "manizales",
+      "to": "pereira",
+      "code": "Ok",
+      "distance_m": 58948,
+      "duration_s": 3444,
+      "sub_corridors": 4,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "per_arm",
+      "from": "pereira",
+      "to": "armenia",
+      "code": "Ok",
+      "distance_m": 48846,
+      "duration_s": 3649,
+      "sub_corridors": 2,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "per_qui",
+      "from": "pereira",
+      "to": "quibdo",
+      "code": "Ok",
+      "distance_m": 340050,
+      "duration_s": 22138,
+      "sub_corridors": 6,
+      "tolls_matched": 6
+    },
+    {
+      "corridor_id": "med_qui",
+      "from": "medellin",
+      "to": "quibdo",
+      "code": "Ok",
+      "distance_m": 224726,
+      "duration_s": 14410,
+      "sub_corridors": 5,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "bog_gir",
+      "from": "bogota",
+      "to": "girardot",
+      "code": "Ok",
+      "distance_m": 135477,
+      "duration_s": 8610,
+      "sub_corridors": 7,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "gir_iba",
+      "from": "girardot",
+      "to": "ibague",
+      "code": "Ok",
+      "distance_m": 64141,
+      "duration_s": 4014,
+      "sub_corridors": 1,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "iba_arm",
+      "from": "ibague",
+      "to": "armenia",
+      "code": "Ok",
+      "distance_m": 87056,
+      "duration_s": 6404,
+      "sub_corridors": 3,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "arm_bug",
+      "from": "armenia",
+      "to": "buga",
+      "code": "Ok",
+      "distance_m": 117668,
+      "duration_s": 6814,
+      "sub_corridors": 5,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "per_bug",
+      "from": "pereira",
+      "to": "buga",
+      "code": "Ok",
+      "distance_m": 141415,
+      "duration_s": 7547,
+      "sub_corridors": 7,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "bug_cal",
+      "from": "buga",
+      "to": "cali",
+      "code": "Ok",
+      "distance_m": 70149,
+      "duration_s": 4883,
+      "sub_corridors": 3,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "cal_pop",
+      "from": "cali",
+      "to": "popayan",
+      "code": "Ok",
+      "distance_m": 133464,
+      "duration_s": 9396,
+      "sub_corridors": 5,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "pop_pas",
+      "from": "popayan",
+      "to": "pasto",
+      "code": "Ok",
+      "distance_m": 256159,
+      "duration_s": 20140,
+      "sub_corridors": 10,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "pas_moc",
+      "from": "pasto",
+      "to": "mocoa",
+      "code": "Ok",
+      "distance_m": 145360,
+      "duration_s": 10190,
+      "sub_corridors": 3,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "gir_nei",
+      "from": "girardot",
+      "to": "neiva",
+      "code": "Ok",
+      "distance_m": 178491,
+      "duration_s": 8342,
+      "sub_corridors": 6,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "nei_flo",
+      "from": "neiva",
+      "to": "florencia",
+      "code": "Ok",
+      "distance_m": 237624,
+      "duration_s": 10290,
+      "sub_corridors": 7,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "nei_moc",
+      "from": "neiva",
+      "to": "mocoa",
+      "code": "Ok",
+      "distance_m": 321670,
+      "duration_s": 14290,
+      "sub_corridors": 8,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "nei_pop",
+      "from": "neiva",
+      "to": "popayan",
+      "code": "Ok",
+      "distance_m": 266601,
+      "duration_s": 16570,
+      "sub_corridors": 7,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "ces_val_paz",
+      "from": "valledupar",
+      "to": "la_paz_cesar",
+      "code": "Ok",
+      "distance_m": 18980,
+      "duration_s": 1340,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_paz_sdi",
+      "from": "la_paz_cesar",
+      "to": "san_diego_cesar",
+      "code": "Ok",
+      "distance_m": 6971,
+      "duration_s": 413,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_sdi_cod",
+      "from": "san_diego_cesar",
+      "to": "agustin_codazzi",
+      "code": "Ok",
+      "distance_m": 37526,
+      "duration_s": 2131,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "ces_cod_bec",
+      "from": "agustin_codazzi",
+      "to": "becerril",
+      "code": "Ok",
+      "distance_m": 37979,
+      "duration_s": 2168,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_bec_jag",
+      "from": "becerril",
+      "to": "la_jagua_de_ibirico",
+      "code": "Ok",
+      "distance_m": 18077,
+      "duration_s": 1050,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_jag_cur",
+      "from": "la_jagua_de_ibirico",
+      "to": "curumani",
+      "code": "Ok",
+      "distance_m": 51743,
+      "duration_s": 2747,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "ces_cod_pas",
+      "from": "agustin_codazzi",
+      "to": "el_paso",
+      "code": "Ok",
+      "distance_m": 75504,
+      "duration_s": 4216,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_pas_bos",
+      "from": "el_paso",
+      "to": "bosconia",
+      "code": "Ok",
+      "distance_m": 41664,
+      "duration_s": 1900,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_jag_chi",
+      "from": "la_jagua_de_ibirico",
+      "to": "chiriguana",
+      "code": "Ok",
+      "distance_m": 40928,
+      "duration_s": 2618,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "ces_chi_cur",
+      "from": "chiriguana",
+      "to": "curumani",
+      "code": "Ok",
+      "distance_m": 28241,
+      "duration_s": 1568,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_chi_pas",
+      "from": "chiriguana",
+      "to": "el_paso",
+      "code": "Ok",
+      "distance_m": 62742,
+      "duration_s": 3155,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "ces_pas_ast",
+      "from": "el_paso",
+      "to": "astrea",
+      "code": "Ok",
+      "distance_m": 33576,
+      "duration_s": 2162,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_ast_chm",
+      "from": "astrea",
+      "to": "chimichagua",
+      "code": "Ok",
+      "distance_m": 47037,
+      "duration_s": 3033,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_chm_cur",
+      "from": "chimichagua",
+      "to": "curumani",
+      "code": "Ok",
+      "distance_m": 130143,
+      "duration_s": 6211,
+      "sub_corridors": 4,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_val_pbe",
+      "from": "valledupar",
+      "to": "pueblo_bello",
+      "code": "Ok",
+      "distance_m": 52966,
+      "duration_s": 3786,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_paz_man",
+      "from": "la_paz_cesar",
+      "to": "manaure_cesar",
+      "code": "Ok",
+      "distance_m": 17184,
+      "duration_s": 1140,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_pai_tam",
+      "from": "pailitas",
+      "to": "tamalameque",
+      "code": "Ok",
+      "distance_m": 27482,
+      "duration_s": 1230,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_tam_chm",
+      "from": "tamalameque",
+      "to": "chimichagua",
+      "code": "Ok",
+      "distance_m": 68272,
+      "duration_s": 3612,
+      "sub_corridors": 2,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_pel_glo",
+      "from": "pelaya",
+      "to": "la_gloria",
+      "code": "Ok",
+      "distance_m": 32436,
+      "duration_s": 2506,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_agu_gam",
+      "from": "aguachica",
+      "to": "gamarra",
+      "code": "Ok",
+      "distance_m": 15023,
+      "duration_s": 1380,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_rio_gon",
+      "from": "rio_de_oro",
+      "to": "gonzalez",
+      "code": "Ok",
+      "distance_m": 20733,
+      "duration_s": 1567,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ces_rio_oca",
+      "from": "rio_de_oro",
+      "to": "ocana",
+      "code": "Ok",
+      "distance_m": 6974,
+      "duration_s": 418,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "nds_oca_cuc",
+      "from": "ocana",
+      "to": "cucuta",
+      "code": "Ok",
+      "distance_m": 198730,
+      "duration_s": 11179,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "gua_rio_mai",
+      "from": "riohacha",
+      "to": "maicao",
+      "code": "Ok",
+      "distance_m": 79373,
+      "duration_s": 3534,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "gua_mai_uri",
+      "from": "maicao",
+      "to": "uribia",
+      "code": "Ok",
+      "distance_m": 56092,
+      "duration_s": 3309,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "car_baq_sab",
+      "from": "barranquilla",
+      "to": "sabanagrande",
+      "code": "Ok",
+      "distance_m": 33542,
+      "duration_s": 2159,
+      "sub_corridors": 2,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "car_sab_cal",
+      "from": "sabanagrande",
+      "to": "calamar_bolivar",
+      "code": "Ok",
+      "distance_m": 66612,
+      "duration_s": 3136,
+      "sub_corridors": 4,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "car_cal_cdb",
+      "from": "calamar_bolivar",
+      "to": "carmen_de_bolivar",
+      "code": "Ok",
+      "distance_m": 71604,
+      "duration_s": 3110,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "car_ctg_mlb",
+      "from": "cartagena",
+      "to": "maria_la_baja",
+      "code": "Ok",
+      "distance_m": 67746,
+      "duration_s": 3729,
+      "sub_corridors": 3,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "car_mlb_sno",
+      "from": "maria_la_baja",
+      "to": "san_onofre",
+      "code": "Ok",
+      "distance_m": 43136,
+      "duration_s": 2586,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "car_sno_tol",
+      "from": "san_onofre",
+      "to": "santiago_de_tolu",
+      "code": "Ok",
+      "distance_m": 34161,
+      "duration_s": 2004,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "car_tol_cov",
+      "from": "santiago_de_tolu",
+      "to": "covenas",
+      "code": "Ok",
+      "distance_m": 21521,
+      "duration_s": 1412,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "car_cov_lor",
+      "from": "covenas",
+      "to": "lorica",
+      "code": "Ok",
+      "distance_m": 29299,
+      "duration_s": 1723,
+      "sub_corridors": 2,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "car_lor_cer",
+      "from": "lorica",
+      "to": "cerete",
+      "code": "Ok",
+      "distance_m": 41780,
+      "duration_s": 2342,
+      "sub_corridors": 2,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "car_cer_mon",
+      "from": "cerete",
+      "to": "monteria",
+      "code": "Ok",
+      "distance_m": 18880,
+      "duration_s": 967,
+      "sub_corridors": 1,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "car_sin_tlv",
+      "from": "sincelejo",
+      "to": "toluviejo",
+      "code": "Ok",
+      "distance_m": 21086,
+      "duration_s": 1267,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "car_tlv_sno",
+      "from": "toluviejo",
+      "to": "san_onofre",
+      "code": "Ok",
+      "distance_m": 38588,
+      "duration_s": 2801,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "car_cdb_mag",
+      "from": "carmen_de_bolivar",
+      "to": "magangue",
+      "code": "Ok",
+      "distance_m": 103252,
+      "duration_s": 4581,
+      "sub_corridors": 3,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "car_mag_mom",
+      "from": "magangue",
+      "to": "santa_cruz_de_mompox",
+      "code": "Ok",
+      "distance_m": 58824,
+      "duration_s": 2680,
+      "sub_corridors": 4,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "car_mom_ban",
+      "from": "santa_cruz_de_mompox",
+      "to": "el_banco",
+      "code": "Ok",
+      "distance_m": 70609,
+      "duration_s": 3082,
+      "sub_corridors": 4,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "car_ban_tam",
+      "from": "el_banco",
+      "to": "tamalameque",
+      "code": "Ok",
+      "distance_m": 30458,
+      "duration_s": 1360,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "car_cer_sca",
+      "from": "cerete",
+      "to": "san_carlos_cordoba",
+      "code": "Ok",
+      "distance_m": 17847,
+      "duration_s": 1168,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "car_sca_plr",
+      "from": "san_carlos_cordoba",
+      "to": "planeta_rica",
+      "code": "Ok",
+      "distance_m": 56531,
+      "duration_s": 2790,
+      "sub_corridors": 1,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "ant_med_sfa",
+      "from": "medellin",
+      "to": "santa_fe_de_antioquia",
+      "code": "Ok",
+      "distance_m": 56974,
+      "duration_s": 3076,
+      "sub_corridors": 2,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "ant_sfa_apa",
+      "from": "santa_fe_de_antioquia",
+      "to": "apartado",
+      "code": "Ok",
+      "distance_m": 235884,
+      "duration_s": 10156,
+      "sub_corridors": 8,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ant_apa_tur",
+      "from": "apartado",
+      "to": "turbo",
+      "code": "Ok",
+      "distance_m": 32587,
+      "duration_s": 1734,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ant_med_rio",
+      "from": "medellin",
+      "to": "rionegro_antioquia",
+      "code": "Ok",
+      "distance_m": 34096,
+      "duration_s": 2762,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "ant_rio_mar",
+      "from": "rionegro_antioquia",
+      "to": "marinilla",
+      "code": "Ok",
+      "distance_m": 8920,
+      "duration_s": 843,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ant_rio_cej",
+      "from": "rionegro_antioquia",
+      "to": "la_ceja",
+      "code": "Ok",
+      "distance_m": 19260,
+      "duration_s": 1486,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ant_cej_lpi",
+      "from": "la_ceja",
+      "to": "la_pintada",
+      "code": "Ok",
+      "distance_m": 92752,
+      "duration_s": 7033,
+      "sub_corridors": 2,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "ant_cau_zar",
+      "from": "caucasia",
+      "to": "zaragoza",
+      "code": "Ok",
+      "distance_m": 85588,
+      "duration_s": 4946,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "ant_zar_bag",
+      "from": "zaragoza",
+      "to": "el_bagre",
+      "code": "Ok",
+      "distance_m": 33928,
+      "duration_s": 2445,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "san_bga_bca",
+      "from": "bucaramanga",
+      "to": "barrancabermeja",
+      "code": "Ok",
+      "distance_m": 113876,
+      "duration_s": 5462,
+      "sub_corridors": 3,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "san_bca_pbe",
+      "from": "barrancabermeja",
+      "to": "puerto_berrio",
+      "code": "Ok",
+      "distance_m": 123731,
+      "duration_s": 6158,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "cun_bog_zip",
+      "from": "bogota",
+      "to": "zipaquira",
+      "code": "Ok",
+      "distance_m": 52393,
+      "duration_s": 3468,
+      "sub_corridors": 2,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "cun_zip_uba",
+      "from": "zipaquira",
+      "to": "ubate",
+      "code": "Ok",
+      "distance_m": 51058,
+      "duration_s": 3092,
+      "sub_corridors": 3,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "cun_uba_chi",
+      "from": "ubate",
+      "to": "chiquinquira",
+      "code": "Ok",
+      "distance_m": 51346,
+      "duration_s": 2358,
+      "sub_corridors": 2,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "boy_chi_sab",
+      "from": "chiquinquira",
+      "to": "saboya",
+      "code": "Ok",
+      "distance_m": 12251,
+      "duration_s": 665,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "boy_sab_bar",
+      "from": "saboya",
+      "to": "barbosa_santander",
+      "code": "Ok",
+      "distance_m": 37834,
+      "duration_s": 1691,
+      "sub_corridors": 2,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "boy_tun_vdl",
+      "from": "tunja",
+      "to": "villa_de_leyva",
+      "code": "Ok",
+      "distance_m": 37509,
+      "duration_s": 2984,
+      "sub_corridors": 2,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "boy_vdl_chi",
+      "from": "villa_de_leyva",
+      "to": "chiquinquira",
+      "code": "Ok",
+      "distance_m": 45168,
+      "duration_s": 2849,
+      "sub_corridors": 2,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "cun_bog_cal",
+      "from": "bogota",
+      "to": "la_calera",
+      "code": "Ok",
+      "distance_m": 27897,
+      "duration_s": 2515,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "cun_cal_gua",
+      "from": "la_calera",
+      "to": "guasca",
+      "code": "Ok",
+      "distance_m": 26199,
+      "duration_s": 1775,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "cun_gua_mac",
+      "from": "guasca",
+      "to": "macheta",
+      "code": "Ok",
+      "distance_m": 57025,
+      "duration_s": 4066,
+      "sub_corridors": 3,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "cun_mac_gue",
+      "from": "macheta",
+      "to": "guateque",
+      "code": "Ok",
+      "distance_m": 26873,
+      "duration_s": 2596,
+      "sub_corridors": 2,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "boy_gue_tun",
+      "from": "guateque",
+      "to": "tunja",
+      "code": "Ok",
+      "distance_m": 112665,
+      "duration_s": 7277,
+      "sub_corridors": 4,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "cun_bog_mos",
+      "from": "bogota",
+      "to": "mosquera_cundinamarca",
+      "code": "Ok",
+      "distance_m": 18084,
+      "duration_s": 1616,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "cun_mos_mes",
+      "from": "mosquera_cundinamarca",
+      "to": "la_mesa",
+      "code": "Ok",
+      "distance_m": 49760,
+      "duration_s": 2878,
+      "sub_corridors": 2,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "cun_mes_toc",
+      "from": "la_mesa",
+      "to": "tocaima",
+      "code": "Ok",
+      "distance_m": 40040,
+      "duration_s": 2437,
+      "sub_corridors": 3,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "cun_toc_gir",
+      "from": "tocaima",
+      "to": "girardot",
+      "code": "Ok",
+      "distance_m": 29579,
+      "duration_s": 2076,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "cun_hon_sjr",
+      "from": "honda",
+      "to": "san_juan_de_rioseco",
+      "code": "Ok",
+      "distance_m": 80144,
+      "duration_s": 5481,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "cun_sjr_gua",
+      "from": "san_juan_de_rioseco",
+      "to": "guataqui",
+      "code": "Ok",
+      "distance_m": 81268,
+      "duration_s": 5079,
+      "sub_corridors": 2,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "cun_gua_gir",
+      "from": "guataqui",
+      "to": "girardot",
+      "code": "Ok",
+      "distance_m": 43580,
+      "duration_s": 2635,
+      "sub_corridors": 3,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "cun_hon_dor",
+      "from": "honda",
+      "to": "la_dorada",
+      "code": "Ok",
+      "distance_m": 35169,
+      "duration_s": 2120,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "cun_dor_psa",
+      "from": "la_dorada",
+      "to": "puerto_salgar",
+      "code": "Ok",
+      "distance_m": 2942,
+      "duration_s": 266,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "cun_psa_pbe",
+      "from": "puerto_salgar",
+      "to": "puerto_berrio",
+      "code": "Ok",
+      "distance_m": 165390,
+      "duration_s": 8698,
+      "sub_corridors": 3,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "val_bug_pal",
+      "from": "buga",
+      "to": "palmira",
+      "code": "Ok",
+      "distance_m": 47337,
+      "duration_s": 3139,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "val_pal_cal",
+      "from": "palmira",
+      "to": "cali",
+      "code": "Ok",
+      "distance_m": 34552,
+      "duration_s": 2508,
+      "sub_corridors": 1,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "val_cal_dag",
+      "from": "cali",
+      "to": "dagua",
+      "code": "Ok",
+      "distance_m": 51548,
+      "duration_s": 3694,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "val_dag_bue",
+      "from": "dagua",
+      "to": "buenaventura",
+      "code": "Ok",
+      "distance_m": 66755,
+      "duration_s": 3582,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "val_bug_bue",
+      "from": "buga",
+      "to": "buenaventura",
+      "code": "Ok",
+      "distance_m": 113845,
+      "duration_s": 6781,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "val_cal_yum",
+      "from": "cali",
+      "to": "yumbo",
+      "code": "Ok",
+      "distance_m": 17734,
+      "duration_s": 1655,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "val_yum_vij",
+      "from": "yumbo",
+      "to": "vijes",
+      "code": "Ok",
+      "distance_m": 22743,
+      "duration_s": 1921,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "val_vij_tor",
+      "from": "vijes",
+      "to": "toro",
+      "code": "Ok",
+      "distance_m": 134038,
+      "duration_s": 6966,
+      "sub_corridors": 8,
+      "tolls_matched": 3
+    },
+    {
+      "corridor_id": "val_tor_car",
+      "from": "toro",
+      "to": "cartago",
+      "code": "Ok",
+      "distance_m": 38409,
+      "duration_s": 2685,
+      "sub_corridors": 2,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "cal_man_ans",
+      "from": "manizales",
+      "to": "anserma",
+      "code": "Ok",
+      "distance_m": 68291,
+      "duration_s": 4738,
+      "sub_corridors": 2,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "cal_ans_bel",
+      "from": "anserma",
+      "to": "belalcazar",
+      "code": "Ok",
+      "distance_m": 39296,
+      "duration_s": 2556,
+      "sub_corridors": 3,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "cal_bel_per",
+      "from": "belalcazar",
+      "to": "pereira",
+      "code": "Ok",
+      "distance_m": 45062,
+      "duration_s": 2938,
+      "sub_corridors": 2,
+      "tolls_matched": 0
+    },
+    {
+      "corridor_id": "sur_pas_ipi",
+      "from": "pasto",
+      "to": "ipiales",
+      "code": "Ok",
+      "distance_m": 83334,
+      "duration_s": 4592,
+      "sub_corridors": 3,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "sur_pas_tum",
+      "from": "pasto",
+      "to": "tumaco",
+      "code": "Ok",
+      "distance_m": 279340,
+      "duration_s": 16012,
+      "sub_corridors": 6,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "lla_vil_plo",
+      "from": "villavicencio",
+      "to": "puerto_lopez",
+      "code": "Ok",
+      "distance_m": 82523,
+      "duration_s": 3752,
+      "sub_corridors": 1,
+      "tolls_matched": 1
+    },
+    {
+      "corridor_id": "lla_plo_pga",
+      "from": "puerto_lopez",
+      "to": "puerto_gaitan",
+      "code": "Ok",
+      "distance_m": 108076,
+      "duration_s": 5178,
+      "sub_corridors": 1,
+      "tolls_matched": 2
+    },
+    {
+      "corridor_id": "sur_pit_sag",
+      "from": "pitalito",
+      "to": "san_agustin",
+      "code": "Ok",
+      "distance_m": 32502,
+      "duration_s": 1951,
+      "sub_corridors": 1,
+      "tolls_matched": 0
+    }
+  ]
+}

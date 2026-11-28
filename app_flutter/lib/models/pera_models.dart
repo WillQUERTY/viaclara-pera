@@ -13,6 +13,7 @@ class HealthInfo {
   final bool synchronized;
   final int activeNodes;
   final int activeCapitals;
+  final int activeMunicipalities;
   final int roadConnectedCapitals;
   final int activeEdges;
   final int uniqueTollStations;
@@ -27,25 +28,33 @@ class HealthInfo {
     required this.synchronized,
     required this.activeNodes,
     required this.activeCapitals,
+    this.activeMunicipalities = 0,
     required this.roadConnectedCapitals,
     required this.activeEdges,
     required this.uniqueTollStations,
   });
 
-  factory HealthInfo.fromJson(Map<String, dynamic> j) => HealthInfo(
-    status: j['status'] ?? 'unknown',
-    engineVersion: j['engine_contract_version'] ?? '',
-    sessionMode: j['session_mode'] ?? 'empty',
-    datasetId: j['dataset_id'] ?? '',
-    revisionNumber: (j['revision_number'] as num?)?.toInt() ?? 0,
-    revisionId: j['revision_id'] ?? '',
-    synchronized: j['synchronized'] == true,
-    activeNodes: (j['active_nodes'] as num?)?.toInt() ?? 0,
-    activeCapitals: (j['active_capitals'] as num?)?.toInt() ?? 0,
-    roadConnectedCapitals: (j['road_connected_capitals'] as num?)?.toInt() ?? 0,
-    activeEdges: (j['active_edges'] as num?)?.toInt() ?? 0,
-    uniqueTollStations: (j['unique_toll_stations'] as num?)?.toInt() ?? 0,
-  );
+  factory HealthInfo.fromJson(Map<String, dynamic> j) {
+    final nodes = (j['active_nodes'] as num?)?.toInt() ?? 0;
+    final caps = (j['active_capitals'] as num?)?.toInt() ?? 0;
+    return HealthInfo(
+      status: j['status'] ?? 'unknown',
+      engineVersion: j['engine_contract_version'] ?? '',
+      sessionMode: j['session_mode'] ?? 'empty',
+      datasetId: j['dataset_id'] ?? '',
+      revisionNumber: (j['revision_number'] as num?)?.toInt() ?? 0,
+      revisionId: j['revision_id'] ?? '',
+      synchronized: j['synchronized'] == true,
+      activeNodes: nodes,
+      activeCapitals: caps,
+      activeMunicipalities:
+          (j['active_municipalities'] as num?)?.toInt() ??
+          (nodes > caps ? nodes - caps : 0),
+      roadConnectedCapitals: (j['road_connected_capitals'] as num?)?.toInt() ?? 0,
+      activeEdges: (j['active_edges'] as num?)?.toInt() ?? 0,
+      uniqueTollStations: (j['unique_toll_stations'] as num?)?.toInt() ?? 0,
+    );
+  }
 }
 
 class CityNode {

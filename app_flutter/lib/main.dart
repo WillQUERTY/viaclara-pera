@@ -132,7 +132,9 @@ class _HomeShellState extends ConsumerState<HomeShell> {
                       Text(
                         h.activeNodes == 0
                             ? 'Vacía · r${h.revisionNumber}'
-                            : '${h.roadConnectedCapitals}/${h.activeCapitals} cap. · r${h.revisionNumber}',
+                            : (h.activeMunicipalities > 0
+                                  ? '${h.activeNodes} loc. · r${h.revisionNumber}'
+                                  : '${h.roadConnectedCapitals}/${h.activeCapitals} cap. · r${h.revisionNumber}'),
                         style: TextStyle(
                           fontSize: 11,
                           fontWeight: FontWeight.w700,

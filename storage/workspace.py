@@ -20,6 +20,7 @@ from storage.db import connect, migrate, transaction
 
 BUILD_RELEASE = ROOT / ".local/routing_build/Release"
 DEFAULT_NATIONAL_DATASET = ROOT / "data/releases/pera_colombia_capitales_v1.json"
+MUNICIPAL_NATIONAL_DATASET = ROOT / "data/releases/pera_colombia_municipios_v2.json"
 
 
 class WorkspaceError(Exception):
@@ -467,6 +468,7 @@ class WorkspaceService:
                 "synchronized": synced,
                 "active_nodes": summary.active_nodes,
                 "active_capitals": summary.active_capitals,
+                "active_municipalities": max(0, summary.active_nodes - summary.active_capitals),
                 "road_connected_capitals": summary.road_connected_capitals,
                 "active_edges": summary.active_edges,
                 "unique_toll_stations": summary.unique_toll_stations,
@@ -489,14 +491,21 @@ class WorkspaceService:
                     "Reemplazar el dataset activo requiere confirm_reset=true y la revisión esperada"
                 )
 
+            db_session_mode = mode
             if mode == "empty":
                 ds = self._empty_dataset()
                 summary_text = "Sesión reinicializada vacía (sin datos precargados)"
             elif mode == "national_default":
-                if not self.default_dataset_path.exists():
-                    raise NotFoundError("Dataset nacional por defecto no encontrado")
-                ds = json.loads(self.default_dataset_path.read_text(encoding="utf-8"))
+                if not DEFAULT_NATIONAL_DATASET.exists():
+                    raise NotFoundError("Dataset nacional de 32 capitales no encontrado")
+                ds = json.loads(DEFAULT_NATIONAL_DATASET.read_text(encoding="utf-8"))
                 summary_text = "Carga de la red nacional de 32 capitales de Colombia"
+            elif mode == "national_municipal":
+                if not MUNICIPAL_NATIONAL_DATASET.exists():
+                    raise NotFoundError("Dataset nacional municipal no encontrado")
+                ds = json.loads(MUNICIPAL_NATIONAL_DATASET.read_text(encoding="utf-8"))
+                db_session_mode = "national_default"
+                summary_text = "Carga de la red nacional ampliada (32 capitales + municipios de Colombia)"
             elif mode == "custom":
                 if not isinstance(payload, dict):
                     raise ValidationError("Se requiere payload JSON canónico para modo custom")
@@ -510,7 +519,7 @@ class WorkspaceService:
                 new_snap = self._write_full_dataset(
                     conn,
                     ds,
-                    session_mode=mode,
+                    session_mode=db_session_mode,
                     operation=f"session_init_{mode}",
                     actor=actor,
                     summary=summary_text,
@@ -1164,6 +1173,8 @@ class WorkspaceService:
                 "active_nodes": cpp_sum.active_nodes,
                 "total_capitals": cpp_sum.total_capitals,
                 "active_capitals": cpp_sum.active_capitals,
+                "active_municipalities": max(0, cpp_sum.active_nodes - cpp_sum.active_capitals),
+                "departments_covered": len({n["department"] for n in snap.dataset["nodes"] if n.get("active", True) and n.get("department")}),
                 "road_connected_capitals": cpp_sum.road_connected_capitals,
                 "unconnected_capitals": cpp_sum.active_capitals - cpp_sum.road_connected_capitals,
                 "total_edges": cpp_sum.total_edges,

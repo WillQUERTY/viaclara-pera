@@ -75,7 +75,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
         );
   }
 
-  Future<void> _pickCity(bool isOrigin, List<CityNode> capitals) async {
+  Future<void> _pickCity(bool isOrigin, List<CityNode> locations) async {
     final chosen = await showModalBottomSheet<CityNode>(
       context: context,
       isScrollControlled: true,
@@ -84,8 +84,8 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
         borderRadius: BorderRadius.vertical(top: Radius.circular(22)),
       ),
       builder: (_) => _CityPickerSheet(
-        title: isOrigin ? 'Ciudad de origen' : 'Ciudad de destino',
-        capitals: capitals,
+        title: isOrigin ? 'Origen' : 'Destino',
+        locations: locations,
         selectedId: isOrigin ? originId : destId,
       ),
     );
@@ -149,11 +149,11 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
   @override
   Widget build(BuildContext context) {
     final ws = ref.watch(peraControllerProvider);
-    final capitals = ws.activeCapitals;
-    _syncDefaults(capitals);
+    final locations = ws.activeLocations;
+    _syncDefaults(locations);
 
     if (!autoTriggered &&
-        capitals.length >= 2 &&
+        locations.length >= 2 &&
         ws.activeComparison == null &&
         !ws.loading) {
       autoTriggered = true;
@@ -163,7 +163,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
     }
 
     CityNode? findNode(String? id) {
-      for (final c in capitals) {
+      for (final c in locations) {
         if (c.id == id) return c;
       }
       return null;
@@ -208,7 +208,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                   ),
                   const SizedBox(height: 6),
                   const Text(
-                    'No se precargó ningún dataset automáticamente. Carga la red de 32 capitales o crea tus propias rutas en Gestión.',
+                    'No se precargó ningún dataset automáticamente. Carga la red completa de Colombia o crea tus propias rutas en Gestión.',
                     textAlign: TextAlign.center,
                     style: TextStyle(color: PeraColors.inkSoft, fontSize: 13),
                   ),
@@ -216,7 +216,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                   FilledButton.icon(
                     onPressed: () => ref
                         .read(peraControllerProvider.notifier)
-                        .initializeSession('national_default'),
+                        .initializeSession('national_municipal'),
                     icon: const Icon(Icons.public),
                     label: const Text('Cargar red Colombia (32 capitales)'),
                   ),
@@ -248,7 +248,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                         dotColor: PeraColors.teal,
                         label: 'Origen',
                         node: originNode,
-                        onTap: () => _pickCity(true, capitals),
+                        onTap: () => _pickCity(true, locations),
                       ),
                     ),
                     Padding(
@@ -276,7 +276,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                         dotColor: PeraColors.gold,
                         label: 'Destino',
                         node: destNode,
-                        onTap: () => _pickCity(false, capitals),
+                        onTap: () => _pickCity(false, locations),
                       ),
                     ),
                   ],
@@ -350,29 +350,55 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                 accent: true,
                 onTap: _openPilotOsmModal,
               ),
-              if (capitals.any((c) => c.id == 'valledupar') &&
-                  capitals.any((c) => c.id == 'barranquilla'))
+              if (locations.any((c) => c.id == 'valledupar') &&
+                  locations.any((c) => c.id == 'agustin_codazzi'))
+                _MiniActionPill(
+                  label: 'Valledupar → Codazzi',
+                  selected:
+                      originId == 'valledupar' && destId == 'agustin_codazzi',
+                  onTap: () => _applyPreset('valledupar', 'agustin_codazzi'),
+                ),
+              if (locations.any((c) => c.id == 'agustin_codazzi') &&
+                  locations.any((c) => c.id == 'barranquilla'))
+                _MiniActionPill(
+                  label: 'Codazzi → B/quilla',
+                  selected:
+                      originId == 'agustin_codazzi' && destId == 'barranquilla',
+                  onTap: () => _applyPreset('agustin_codazzi', 'barranquilla'),
+                ),
+              if (locations.any((c) => c.id == 'valledupar') &&
+                  locations.any((c) => c.id == 'barranquilla'))
                 _MiniActionPill(
                   label: 'Valledupar → B/quilla',
                   selected: originId == 'valledupar' && destId == 'barranquilla',
                   onTap: () => _applyPreset('valledupar', 'barranquilla'),
                 ),
-              if (capitals.any((c) => c.id == 'cartagena') &&
-                  capitals.any((c) => c.id == 'barranquilla'))
+              if (locations.any((c) => c.id == 'valledupar') &&
+                  locations.any((c) => c.id == 'bucaramanga'))
                 _MiniActionPill(
-                  label: 'Cartagena → B/quilla',
-                  selected: originId == 'cartagena' && destId == 'barranquilla',
-                  onTap: () => _applyPreset('cartagena', 'barranquilla'),
+                  label: 'Valledupar → B/manga',
+                  selected: originId == 'valledupar' && destId == 'bucaramanga',
+                  onTap: () => _applyPreset('valledupar', 'bucaramanga'),
                 ),
-              if (capitals.any((c) => c.id == 'bogota') &&
-                  capitals.any((c) => c.id == 'medellin'))
+              if (locations.any((c) => c.id == 'bogota') &&
+                  locations.any((c) => c.id == 'buenaventura'))
                 _MiniActionPill(
-                  label: 'Bogotá → Medellín',
-                  selected: originId == 'bogota' && destId == 'medellin',
-                  onTap: () => _applyPreset('bogota', 'medellin'),
+                  label: 'Bogotá → Buenaventura',
+                  selected: originId == 'bogota' && destId == 'buenaventura',
+                  onTap: () => _applyPreset('bogota', 'buenaventura'),
                 ),
-              if (capitals.any((c) => c.id == 'bogota') &&
-                  capitals.any((c) => c.id == 'leticia'))
+              if (locations.any((c) => c.id == 'valledupar') &&
+                  locations.any((c) => c.id == 'santa_cruz_de_mompox'))
+                _MiniActionPill(
+                  label: 'Valledupar → Mompox',
+                  selected:
+                      originId == 'valledupar' &&
+                      destId == 'santa_cruz_de_mompox',
+                  onTap: () =>
+                      _applyPreset('valledupar', 'santa_cruz_de_mompox'),
+                ),
+              if (locations.any((c) => c.id == 'bogota') &&
+                  locations.any((c) => c.id == 'leticia'))
                 _MiniActionPill(
                   label: 'Bogotá → Leticia',
                   selected: originId == 'bogota' && destId == 'leticia',
@@ -758,7 +784,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                           child: _InlineMetric(
                             icon: Icons.toll_rounded,
                             label:
-                                'Peajes (${activeOutcome.chargedTolls.length} cobros)',
+                                'Peajes (${activeOutcome.chargedTolls.length} ${activeOutcome.chargedTolls.length == 1 ? "cobro" : "cobros"})',
                             value: formatCop(activeOutcome.tollCostCent),
                           ),
                         ),
@@ -1162,13 +1188,23 @@ class _TimelineSegmentTile extends StatelessWidget {
   );
 }
 
+String _foldAccents(String s) => s
+    .toLowerCase()
+    .replaceAll('á', 'a')
+    .replaceAll('é', 'e')
+    .replaceAll('í', 'i')
+    .replaceAll('ó', 'o')
+    .replaceAll('ú', 'u')
+    .replaceAll('ü', 'u')
+    .replaceAll('ñ', 'n');
+
 class _CityPickerSheet extends StatefulWidget {
   final String title;
-  final List<CityNode> capitals;
+  final List<CityNode> locations;
   final String? selectedId;
   const _CityPickerSheet({
     required this.title,
-    required this.capitals,
+    required this.locations,
     required this.selectedId,
   });
 
@@ -1178,21 +1214,33 @@ class _CityPickerSheet extends StatefulWidget {
 
 class _CityPickerSheetState extends State<_CityPickerSheet> {
   String query = '';
+  String filterMode = 'all'; // all | capitals | cesar | municipalities
+
   @override
   Widget build(BuildContext context) {
-    final q = query.trim().toLowerCase();
-    final filtered = widget.capitals
-        .where(
-          (c) =>
-              q.isEmpty ||
-              c.name.toLowerCase().contains(q) ||
-              c.department.toLowerCase().contains(q),
-        )
-        .toList();
+    final q = _foldAccents(query.trim());
+    final capCount = widget.locations.where((c) => c.isCapital).length;
+    final muniCount = widget.locations.length - capCount;
+    final cesarCount = widget.locations
+        .where((c) => _foldAccents(c.department) == 'cesar')
+        .length;
+
+    final filtered = widget.locations.where((c) {
+      if (filterMode == 'capitals' && !c.isCapital) return false;
+      if (filterMode == 'municipalities' && c.isCapital) return false;
+      if (filterMode == 'cesar' && _foldAccents(c.department) != 'cesar') {
+        return false;
+      }
+      if (q.isEmpty) return true;
+      return _foldAccents(c.name).contains(q) ||
+          _foldAccents(c.department).contains(q) ||
+          c.divipolaCode.contains(q);
+    }).toList();
+
     return DraggableScrollableSheet(
       expand: false,
-      initialChildSize: 0.72,
-      maxChildSize: 0.92,
+      initialChildSize: 0.78,
+      maxChildSize: 0.94,
       builder: (sheetCtx, ctrl) => Padding(
         padding: EdgeInsets.fromLTRB(
           16,
@@ -1203,23 +1251,62 @@ class _CityPickerSheetState extends State<_CityPickerSheet> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text(
-              widget.title,
-              style: const TextStyle(
-                fontSize: 18,
-                fontWeight: FontWeight.w800,
-                color: PeraColors.ink,
-              ),
+            Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    '${widget.title} · ${filtered.length} localidades',
+                    style: const TextStyle(
+                      fontSize: 18,
+                      fontWeight: FontWeight.w800,
+                      color: PeraColors.ink,
+                    ),
+                  ),
+                ),
+              ],
             ),
             const SizedBox(height: 10),
             TextField(
               decoration: const InputDecoration(
                 prefixIcon: Icon(Icons.search),
-                hintText: 'Buscar capital o departamento...',
+                hintText: 'Buscar municipio, capital, depto o DIVIPOLA...',
               ),
               onChanged: (v) => setState(() => query = v),
             ),
-            const SizedBox(height: 10),
+            if (muniCount > 0) ...[
+              const SizedBox(height: 8),
+              SizedBox(
+                height: 34,
+                child: ListView(
+                  scrollDirection: Axis.horizontal,
+                  children: [
+                    _FilterPill(
+                      label: 'Todos (${widget.locations.length})',
+                      selected: filterMode == 'all',
+                      onTap: () => setState(() => filterMode = 'all'),
+                    ),
+                    _FilterPill(
+                      label: 'Capitales ($capCount)',
+                      selected: filterMode == 'capitals',
+                      onTap: () => setState(() => filterMode = 'capitals'),
+                    ),
+                    if (cesarCount > 1)
+                      _FilterPill(
+                        label: 'Cesar ($cesarCount)',
+                        selected: filterMode == 'cesar',
+                        onTap: () => setState(() => filterMode = 'cesar'),
+                      ),
+                    _FilterPill(
+                      label: 'Municipios ($muniCount)',
+                      selected: filterMode == 'municipalities',
+                      onTap: () =>
+                          setState(() => filterMode = 'municipalities'),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+            const SizedBox(height: 8),
             Expanded(
               child: ListView.builder(
                 controller: ctrl,
@@ -1231,12 +1318,27 @@ class _CityPickerSheetState extends State<_CityPickerSheet> {
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(12),
                     ),
+                    leading: CircleAvatar(
+                      radius: 17,
+                      backgroundColor: c.isCapital
+                          ? PeraColors.tealSoft
+                          : PeraColors.sage,
+                      child: Icon(
+                        c.isCapital
+                            ? Icons.location_city_rounded
+                            : Icons.place_outlined,
+                        size: 17,
+                        color: c.isCapital
+                            ? PeraColors.teal
+                            : PeraColors.inkSoft,
+                      ),
+                    ),
                     title: Text(
                       c.name,
-                      style: const TextStyle(fontWeight: FontWeight.w600),
+                      style: const TextStyle(fontWeight: FontWeight.w700),
                     ),
                     subtitle: Text(
-                      '${c.department} · DIVIPOLA ${c.divipolaCode}',
+                      '${c.department} · ${c.isCapital ? "Capital" : "Municipio"} · ${c.divipolaCode}',
                       style: const TextStyle(fontSize: 12),
                     ),
                     trailing: c.roadConnected
@@ -1273,6 +1375,28 @@ class _CityPickerSheetState extends State<_CityPickerSheet> {
       ),
     );
   }
+}
+
+class _FilterPill extends StatelessWidget {
+  final String label;
+  final bool selected;
+  final VoidCallback onTap;
+  const _FilterPill({
+    required this.label,
+    required this.selected,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(right: 6),
+    child: ChoiceChip(
+      label: Text(label, style: const TextStyle(fontSize: 11.5)),
+      selected: selected,
+      visualDensity: VisualDensity.compact,
+      onSelected: (_) => onTap(),
+    ),
+  );
 }
 
 class _VehicleProfileSheet extends StatefulWidget {

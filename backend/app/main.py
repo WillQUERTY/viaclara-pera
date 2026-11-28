@@ -28,6 +28,7 @@ from backend.app.schemas import (
 from storage.consolidate import ROOT
 from storage.workspace import (
     DEFAULT_NATIONAL_DATASET,
+    MUNICIPAL_NATIONAL_DATASET,
     WorkspaceError,
     WorkspaceService,
 )
@@ -39,9 +40,15 @@ _NATIVE_EXECUTOR = ThreadPoolExecutor(max_workers=2, thread_name_prefix="pera-cp
 def create_app(
     *,
     db_path: Path | str = ROOT / "data/pera.sqlite3",
-    default_dataset_path: Path | str = DEFAULT_NATIONAL_DATASET,
+    default_dataset_path: Path | str | None = None,
     auto_load_default: bool = True,
 ) -> FastAPI:
+    if default_dataset_path is None:
+        default_dataset_path = (
+            MUNICIPAL_NATIONAL_DATASET
+            if MUNICIPAL_NATIONAL_DATASET.exists()
+            else DEFAULT_NATIONAL_DATASET
+        )
     app = FastAPI(
         title="PERA API · Programa Estadístico de Rutas de Automóviles",
         version="2.0.0",

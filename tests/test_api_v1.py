@@ -146,6 +146,46 @@ class FastApiV1Tests(unittest.TestCase):
         self.assertEqual(data["toll_total_cent"], 2590000)
         self.assertEqual(data["metrics"]["total_cent"], 6172144)
 
+    def test_municipal_network_routing_and_mode_switch(self):
+        h = self.client.get("/api/v1/health").json()
+        self.assertGreater(h["active_nodes"], 200)
+        self.assertGreater(h["active_municipalities"], 180)
+
+        # Direct municipal route in Cesar: Valledupar -> Agustín Codazzi (Peaje San Diego $7,400)
+        r = self.client.post(
+            "/api/v1/routes/compare",
+            json={
+                "origin": "valledupar",
+                "destination": "agustin_codazzi",
+                "efficiency_m_per_l": 12500,
+                "price_cent_per_l": 400000,
+                "vehicle_category": "I",
+                "include_trace": True,
+            },
+        )
+        self.assertEqual(r.status_code, 200)
+        by_c = {item["criterion"]: item for item in r.json()["results"]}
+        self.assertEqual(by_c["total_cost"]["status"], "ok")
+        self.assertEqual(by_c["total_cost"]["toll_cost_cent"], 740000)
+        self.assertIn("san_diego_cesar", by_c["total_cost"]["node_ids"])
+
+        # Switch cleanly to 32-capitals Parcial 3 baseline and back to municipal
+        sw1 = self.client.post(
+            "/api/v1/sessions/initialize",
+            json={"mode": "national_default", "expected_revision": h["revision_number"], "confirm_reset": True},
+        )
+        self.assertEqual(sw1.status_code, 200)
+        self.assertEqual(sw1.json()["dataset_id"], "pera_colombia_capitales_v1")
+        self.assertEqual(sw1.json()["active_nodes"], 44)
+
+        sw2 = self.client.post(
+            "/api/v1/sessions/initialize",
+            json={"mode": "national_municipal", "expected_revision": sw1.json()["revision_number"], "confirm_reset": True},
+        )
+        self.assertEqual(sw2.status_code, 200)
+        self.assertEqual(sw2.json()["dataset_id"], "pera_colombia_municipios_v2")
+        self.assertGreater(sw2.json()["active_nodes"], 200)
+
 
 if __name__ == "__main__":
     unittest.main()

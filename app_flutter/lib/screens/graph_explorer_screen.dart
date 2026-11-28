@@ -165,7 +165,7 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                         )
                       : InteractiveViewer(
                           minScale: 1.0,
-                          maxScale: 3.5,
+                          maxScale: 6.0,
                           child: CustomPaint(
                             painter: _GraphCanvasPainter(
                               nodes: ws.nodes,
@@ -174,6 +174,7 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                               relaxedEdges: relaxedEdges,
                               finalPathEdges: finalEdgeSet,
                               finalPathNodes: finalNodeSet,
+                              finalPathOrdered: outcome?.nodeIds ?? const [],
                               currentNodeId: currentNode,
                               originId: cmp?.origin.id,
                               destId: cmp?.destination.id,
@@ -565,6 +566,7 @@ class _GraphCanvasPainter extends CustomPainter {
   final Set<String> relaxedEdges;
   final Set<String> finalPathEdges;
   final Set<String> finalPathNodes;
+  final List<String> finalPathOrdered;
   final String? currentNodeId;
   final String? originId;
   final String? destId;
@@ -590,6 +592,7 @@ class _GraphCanvasPainter extends CustomPainter {
     required this.relaxedEdges,
     required this.finalPathEdges,
     required this.finalPathNodes,
+    required this.finalPathOrdered,
     required this.currentNodeId,
     required this.originId,
     required this.destId,
@@ -623,19 +626,33 @@ class _GraphCanvasPainter extends CustomPainter {
     }
 
     final posMap = {for (final n in nodes) n.id: project(n)};
+    final denseGraph = nodes.length > 80;
+
+    // Limit intermediate path labels on dense multi-hop municipal routes so text stays clean
+    final labeledPathNodes = <String>{};
+    if (finalPathOrdered.length <= 6) {
+      labeledPathNodes.addAll(finalPathOrdered);
+    } else {
+      labeledPathNodes.add(finalPathOrdered.first);
+      labeledPathNodes.add(finalPathOrdered.last);
+      final stride = (finalPathOrdered.length / 4).ceil();
+      for (int i = stride; i < finalPathOrdered.length - 1; i += stride) {
+        labeledPathNodes.add(finalPathOrdered[i]);
+      }
+    }
 
     final baseEdgePaint = Paint()
-      ..color = Colors.white.withValues(alpha: 0.14)
-      ..strokeWidth = 1.1;
+      ..color = Colors.white.withValues(alpha: denseGraph ? 0.16 : 0.14)
+      ..strokeWidth = denseGraph ? 0.85 : 1.1;
     final inactivePaint = Paint()
       ..color = const Color(0xffef4444)
       ..strokeWidth = 2.2;
     final relaxedPaint = Paint()
       ..color = const Color(0xfff59e0b).withValues(alpha: 0.85)
-      ..strokeWidth = 2.3;
+      ..strokeWidth = denseGraph ? 1.8 : 2.3;
     final pathPaint = Paint()
       ..color = const Color(0xff2dd4bf)
-      ..strokeWidth = 3.8
+      ..strokeWidth = 3.6
       ..strokeCap = StrokeCap.round;
 
     for (final e in edges) {
@@ -671,71 +688,109 @@ class _GraphCanvasPainter extends CustomPainter {
       }
 
       Color fill = n.isCapital
-          ? Colors.white.withValues(alpha: 0.55)
-          : Colors.white.withValues(alpha: 0.25);
-      double radius = n.isCapital ? 3.8 : 2.3;
+          ? Colors.white.withValues(alpha: 0.72)
+          : Colors.white.withValues(alpha: denseGraph ? 0.34 : 0.25);
+      double radius = n.isCapital ? 3.5 : (denseGraph ? 1.7 : 2.3);
       if (!n.active) {
         fill = const Color(0xffef4444);
       } else if (isEndpoint) {
         fill = const Color(0xff2dd4bf);
-        radius = 6.5;
+        radius = 6.2;
       } else if (isCurrent) {
         fill = const Color(0xfff59e0b);
-        radius = 6.0;
+        radius = 5.6;
       } else if (onFinal) {
         fill = const Color(0xff5eead4);
-        radius = 5.0;
+        radius = denseGraph ? 3.6 : 5.0;
       } else if (visitedNodes.contains(n.id)) {
         fill = const Color(0xff38bdf8);
-        radius = 4.6;
+        radius = denseGraph ? 2.8 : 4.6;
       }
       canvas.drawCircle(p, radius, Paint()..color = fill);
+    }
 
-      // Paint crisp labels for endpoints, path nodes, and major capitals
-      if (isEndpoint || onFinal || _majorLabels.contains(n.id)) {
-        final shortName = n.name.split(',').first.split('(').first.trim();
-        final tp = TextPainter(
-          text: TextSpan(
-            text: shortName,
-            style: TextStyle(
-              color: isEndpoint
-                  ? Colors.white
-                  : (onFinal
-                        ? const Color(0xff99f6e4)
-                        : Colors.white.withValues(alpha: 0.65)),
-              fontSize: isEndpoint ? 10.5 : 9.0,
-              fontWeight: isEndpoint || onFinal
-                  ? FontWeight.w800
-                  : FontWeight.w500,
-            ),
+    // Second pass: paint labels in priority order (endpoints -> major capitals -> sampled path stops)
+    // with bounding-box collision avoidance so labels never overlap on dense municipal corridors.
+    final placedRects = <Rect>[];
+    final labelQueue = <CityNode>[];
+    for (final n in nodes) {
+      if (n.id == originId || n.id == destId) labelQueue.add(n);
+    }
+    for (final n in nodes) {
+      if (_majorLabels.contains(n.id) && n.id != originId && n.id != destId) {
+        labelQueue.add(n);
+      }
+    }
+    for (final n in nodes) {
+      if (labeledPathNodes.contains(n.id) &&
+          n.id != originId &&
+          n.id != destId &&
+          !_majorLabels.contains(n.id)) {
+        labelQueue.add(n);
+      }
+    }
+
+    for (final n in labelQueue) {
+      final p = posMap[n.id]!;
+      final isEndpoint = n.id == originId || n.id == destId;
+      final onFinal = finalPathNodes.contains(n.id);
+      final shortName = n.name.split(',').first.split('(').first.trim();
+      final tp = TextPainter(
+        text: TextSpan(
+          text: shortName,
+          style: TextStyle(
+            color: isEndpoint
+                ? Colors.white
+                : (onFinal
+                      ? const Color(0xff99f6e4)
+                      : Colors.white.withValues(alpha: 0.68)),
+            fontSize: isEndpoint ? 10.5 : 8.8,
+            fontWeight: isEndpoint || onFinal
+                ? FontWeight.w800
+                : FontWeight.w500,
           ),
-          textDirection: TextDirection.ltr,
-        )..layout();
-        final placeLeft =
-            n.id == 'cartagena' ||
-            n.id == 'cali' ||
-            n.id == 'medellin' ||
-            (n.id != 'san_andres' &&
-                n.id != 'barranquilla' &&
-                p.dx + 8 + tp.width > size.width - 4);
-        final double dx;
-        final double dy;
-        if (n.id == 'san_andres') {
-          dx = (p.dx - 6).clamp(4.0, size.width - tp.width - 4);
-          dy = (p.dy + 8).clamp(4.0, size.height - tp.height - 4);
-        } else if (n.id == 'barranquilla') {
-          dx = (p.dx - tp.width * 0.55).clamp(4.0, size.width - tp.width - 4);
-          dy = (p.dy - tp.height - 10).clamp(4.0, size.height - tp.height - 4);
-        } else if (n.id == 'cienaga') {
-          dx = (p.dx + 8).clamp(4.0, size.width - tp.width - 4);
-          dy = (p.dy - tp.height - 4).clamp(4.0, size.height - tp.height - 4);
-        } else {
-          dx = placeLeft
-              ? (p.dx - tp.width - 8).clamp(4.0, size.width - tp.width - 4)
-              : p.dx + 8;
-          dy = (p.dy - tp.height / 2).clamp(4.0, size.height - tp.height - 4);
+        ),
+        textDirection: TextDirection.ltr,
+      )..layout();
+
+      final candidates = <Offset>[];
+      if (n.id == 'san_andres') {
+        candidates.add(Offset(p.dx - 6, p.dy + 8));
+      } else if (n.id == 'barranquilla') {
+        candidates.add(Offset(p.dx - tp.width * 0.55, p.dy - tp.height - 10));
+      } else if (n.id == 'cartagena' || n.id == 'cali' || n.id == 'medellin') {
+        candidates.add(Offset(p.dx - tp.width - 8, p.dy - tp.height / 2));
+      }
+      // Try right, left, above, below offsets to find a collision-free slot
+      candidates.addAll([
+        Offset(p.dx + 8, p.dy - tp.height / 2),
+        Offset(p.dx - tp.width - 8, p.dy - tp.height / 2),
+        Offset(p.dx - tp.width / 2, p.dy - tp.height - 8),
+        Offset(p.dx - tp.width / 2, p.dy + 8),
+      ]);
+
+      Offset? chosen;
+      Rect? chosenRect;
+      for (final raw in candidates) {
+        final dx = raw.dx.clamp(4.0, size.width - tp.width - 4);
+        final dy = raw.dy.clamp(4.0, size.height - tp.height - 4);
+        final rect = Rect.fromLTWH(dx, dy, tp.width, tp.height).inflate(2.0);
+        final overlaps = placedRects.any((r) => r.overlaps(rect));
+        if (!overlaps) {
+          chosen = Offset(dx, dy);
+          chosenRect = rect;
+          break;
         }
-        tp.paint(canvas, Offset(dx, dy));
+      }
+      if (chosen == null && isEndpoint) {
+        final dx = (p.dx + 8).clamp(4.0, size.width - tp.width - 4);
+        final dy = (p.dy - tp.height / 2).clamp(4.0, size.height - tp.height - 4);
+        chosen = Offset(dx, dy);
+        chosenRect = Rect.fromLTWH(dx, dy, tp.width, tp.height).inflate(2.0);
+      }
+      if (chosen != null && chosenRect != null) {
+        placedRects.add(chosenRect);
+        tp.paint(canvas, chosen);
       }
     }
   }

@@ -11,7 +11,7 @@ class StrictModel(BaseModel):
 
 
 class SessionInitRequest(StrictModel):
-    mode: Literal["empty", "national_default", "custom"]
+    mode: Literal["empty", "national_default", "national_municipal", "custom"]
     payload: dict[str, Any] | None = None
     expected_revision: int | None = None
     confirm_reset: bool = False

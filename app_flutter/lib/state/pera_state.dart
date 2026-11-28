@@ -60,6 +60,10 @@ class PeraWorkspaceState {
   List<CityNode> get activeCapitals =>
       capitals.where((n) => n.active).toList();
 
+  List<CityNode> get activeLocations =>
+      nodes.where((n) => n.active).toList()
+        ..sort((a, b) => a.name.compareTo(b.name));
+
   PeraWorkspaceState copyWith({
     bool? loading,
     String? error,

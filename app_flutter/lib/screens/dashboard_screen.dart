@@ -250,7 +250,12 @@ class _CoverageHeroCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final activeNodes = (stats.networkSummary['active_nodes'] as num?)?.toInt() ?? 0;
     final activeCaps = (stats.networkSummary['active_capitals'] as num?)?.toInt() ?? 0;
+    final activeMunis =
+        (stats.networkSummary['active_municipalities'] as num?)?.toInt() ??
+        (activeNodes > activeCaps ? activeNodes - activeCaps : 0);
+    final depts = (stats.networkSummary['departments_covered'] as num?)?.toInt() ?? 0;
     final connectedCaps =
         (stats.networkSummary['road_connected_capitals'] as num?)?.toInt() ?? 0;
     final unconnected =
@@ -276,11 +281,11 @@ class _CoverageHeroCard extends StatelessWidget {
         children: [
           Row(
             children: [
-              const Expanded(
+              Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
+                    const Text(
                       'Dashboard estadístico',
                       style: TextStyle(
                         color: Colors.white,
@@ -289,8 +294,13 @@ class _CoverageHeroCard extends StatelessWidget {
                       ),
                     ),
                     Text(
-                      'Cálculo descriptivo en Python · Red vial nacional',
-                      style: TextStyle(color: Color(0xffa7cfc4), fontSize: 11.5),
+                      activeMunis > 0
+                          ? '$activeNodes localidades en $depts deptos · Cálculo descriptivo Python'
+                          : 'Cálculo descriptivo en Python · Red vial nacional',
+                      style: const TextStyle(
+                        color: Color(0xffa7cfc4),
+                        fontSize: 11.5,
+                      ),
                     ),
                   ],
                 ),
@@ -324,20 +334,32 @@ class _CoverageHeroCard extends StatelessWidget {
           ),
           const SizedBox(height: 6),
           Text(
-            '$connectedCaps de $activeCaps capitales conectadas por carretera · $unconnected insulares/sin vía terrestre',
+            activeMunis > 0
+                ? '$connectedCaps de $activeCaps capitales + $activeMunis municipios conectados · $unconnected sin vía terrestre'
+                : '$connectedCaps de $activeCaps capitales conectadas por carretera · $unconnected insulares/sin vía terrestre',
             style: const TextStyle(color: Color(0xffcce3dc), fontSize: 11.5),
           ),
           const SizedBox(height: 12),
           Row(
-            children: [
-              _HeroMiniStat('$corridors', 'Corredores'),
-              _HeroMiniStat('$tolls', 'Peajes reales'),
-              _HeroMiniStat(
-                formatCopCompact(stats.tollStats.mean),
-                'Media Cat. ${stats.category}',
-              ),
-              _HeroMiniStat('${stats.totalQueries}', 'Consultas'),
-            ],
+            children: activeMunis > 0
+                ? [
+                    _HeroMiniStat('$activeNodes', 'Localidades'),
+                    _HeroMiniStat('$corridors', 'Corredores'),
+                    _HeroMiniStat('$tolls', 'Peajes reales'),
+                    _HeroMiniStat(
+                      formatCopCompact(stats.tollStats.mean),
+                      'Media Cat. ${stats.category}',
+                    ),
+                  ]
+                : [
+                    _HeroMiniStat('$corridors', 'Corredores'),
+                    _HeroMiniStat('$tolls', 'Peajes reales'),
+                    _HeroMiniStat(
+                      formatCopCompact(stats.tollStats.mean),
+                      'Media Cat. ${stats.category}',
+                    ),
+                    _HeroMiniStat('${stats.totalQueries}', 'Consultas'),
+                  ],
           ),
         ],
       ),

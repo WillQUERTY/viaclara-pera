@@ -31,7 +31,9 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
         content: Text(
           mode == 'empty'
               ? 'Esto reiniciará el espacio de datos compartido sin datos precargados (nueva revisión).'
-              : 'Esto cargará la red nacional de 32 capitales de Colombia como nueva revisión.',
+              : (mode == 'national_municipal'
+                    ? 'Esto cargará la red completa de Colombia (32 capitales + 299 municipios y 135 estaciones reales de peaje) como nueva revisión.'
+                    : 'Esto cargará la red base de 32 capitales de Colombia (Parcial 3) como nueva revisión.'),
         ),
         actions: [
           TextButton(
@@ -228,25 +230,27 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
             physics: const NeverScrollableScrollPhysics(),
             crossAxisSpacing: 10,
             mainAxisSpacing: 10,
-            childAspectRatio: 1.5,
+            childAspectRatio: 1.48,
             children: [
               _SessionActionCard(
                 icon: Icons.public_rounded,
                 color: PeraColors.teal,
-                title: 'Cargar Colombia',
-                subtitle: '32 capitales y 103 peajes reales',
+                title: 'Colombia Completa',
+                subtitle: '32 capitales + 299 municipios',
                 onTap: () => _confirmSessionMode(
-                  'national_default',
-                  'Cargar red Colombia (32 capitales)',
+                  'national_municipal',
+                  'Cargar Colombia completa (capitales + municipios)',
                 ),
               ),
               _SessionActionCard(
-                icon: Icons.delete_sweep_rounded,
-                color: PeraColors.gold,
-                title: 'Iniciar vacío',
-                subtitle: 'Sesión limpia sin datos precargados',
-                onTap: () =>
-                    _confirmSessionMode('empty', 'Iniciar sesión vacía'),
+                icon: Icons.account_balance_outlined,
+                color: PeraColors.ink,
+                title: 'Solo 32 Capitales',
+                subtitle: 'Red base Parcial 3 (103 peajes)',
+                onTap: () => _confirmSessionMode(
+                  'national_default',
+                  'Cargar red base de 32 capitales',
+                ),
               ),
               _SessionActionCard(
                 icon: Icons.download_rounded,
@@ -263,6 +267,22 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                 onTap: _importJsonDialog,
               ),
             ],
+          ),
+          const SizedBox(height: 10),
+          OutlinedButton.icon(
+            style: OutlinedButton.styleFrom(
+              foregroundColor: PeraColors.gold,
+              side: BorderSide(color: PeraColors.gold.withValues(alpha: 0.45)),
+              backgroundColor: PeraColors.surface,
+              padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 14),
+            ),
+            onPressed: () =>
+                _confirmSessionMode('empty', 'Iniciar sesión vacía'),
+            icon: const Icon(Icons.delete_sweep_rounded, size: 18),
+            label: const Text(
+              'Iniciar vacío (sin datos precargados)',
+              style: TextStyle(fontWeight: FontWeight.w700),
+            ),
           ),
           const SizedBox(height: 12),
 
@@ -319,13 +339,16 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
             ],
           ),
           const SizedBox(height: 10),
-          if (subTab == 1)
-            for (final n in ws.nodes.where(
-              (x) =>
-                  q.isEmpty ||
-                  x.name.toLowerCase().contains(q) ||
-                  x.department.toLowerCase().contains(q),
-            ))
+          if (subTab == 1) ...[
+            for (final n in ws.nodes
+                .where(
+                  (x) =>
+                      q.isEmpty ||
+                      x.name.toLowerCase().contains(q) ||
+                      x.department.toLowerCase().contains(q) ||
+                      x.divipolaCode.contains(q),
+                )
+                .take(80))
               Card(
                 margin: const EdgeInsets.only(bottom: 8),
                 child: ListTile(
@@ -337,7 +360,7 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                     child: Icon(
                       n.isCapital
                           ? Icons.location_city_rounded
-                          : Icons.call_split_rounded,
+                          : Icons.place_outlined,
                       size: 18,
                       color: n.isCapital ? PeraColors.teal : PeraColors.inkSoft,
                     ),
@@ -350,7 +373,7 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                     ),
                   ),
                   subtitle: Text(
-                    '${n.department} · ${n.isCapital ? "Capital" : "Empalme"}',
+                    '${n.department} · ${n.isCapital ? "Capital" : "Municipio"} · ${n.divipolaCode}',
                     style: const TextStyle(fontSize: 12),
                   ),
                   trailing: Row(
@@ -391,15 +414,17 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                     ],
                   ),
                 ),
-              )
-          else if (subTab == 2)
-            for (final e in ws.edges.where(
-              (x) =>
-                  q.isEmpty ||
-                  x.name.toLowerCase().contains(q) ||
-                  x.from.toLowerCase().contains(q) ||
-                  x.to.toLowerCase().contains(q),
-            ))
+              ),
+          ] else if (subTab == 2) ...[
+            for (final e in ws.edges
+                .where(
+                  (x) =>
+                      q.isEmpty ||
+                      x.name.toLowerCase().contains(q) ||
+                      x.from.toLowerCase().contains(q) ||
+                      x.to.toLowerCase().contains(q),
+                )
+                .take(80))
               Card(
                 margin: const EdgeInsets.only(bottom: 8),
                 child: ListTile(
@@ -465,8 +490,8 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                     ],
                   ),
                 ),
-              )
-          else
+              ),
+          ] else ...[
             for (final t in ws.tolls
                 .where(
                   (x) =>
@@ -526,6 +551,7 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                   ),
                 ),
               ),
+          ],
         ],
       ],
     );
