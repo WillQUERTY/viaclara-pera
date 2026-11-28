@@ -712,16 +712,29 @@ class _GraphCanvasPainter extends CustomPainter {
           textDirection: TextDirection.ltr,
         )..layout();
         final placeLeft =
-            n.id == 'barranquilla' ||
             n.id == 'cartagena' ||
             n.id == 'cali' ||
             n.id == 'medellin' ||
-            (p.dx + 8 + tp.width > size.width - 4);
-        final dx = placeLeft ? (p.dx - tp.width - 8).clamp(4.0, size.width - tp.width - 4) : p.dx + 8;
-        final double yOffset = n.id == 'barranquilla'
-            ? -tp.height - 4
-            : (n.id == 'cienaga' ? -tp.height - 2 : -tp.height / 2);
-        final dy = (p.dy + yOffset).clamp(4.0, size.height - tp.height - 4);
+            (n.id != 'san_andres' &&
+                n.id != 'barranquilla' &&
+                p.dx + 8 + tp.width > size.width - 4);
+        final double dx;
+        final double dy;
+        if (n.id == 'san_andres') {
+          dx = (p.dx - 6).clamp(4.0, size.width - tp.width - 4);
+          dy = (p.dy + 8).clamp(4.0, size.height - tp.height - 4);
+        } else if (n.id == 'barranquilla') {
+          dx = (p.dx - tp.width * 0.55).clamp(4.0, size.width - tp.width - 4);
+          dy = (p.dy - tp.height - 10).clamp(4.0, size.height - tp.height - 4);
+        } else if (n.id == 'cienaga') {
+          dx = (p.dx + 8).clamp(4.0, size.width - tp.width - 4);
+          dy = (p.dy - tp.height - 4).clamp(4.0, size.height - tp.height - 4);
+        } else {
+          dx = placeLeft
+              ? (p.dx - tp.width - 8).clamp(4.0, size.width - tp.width - 4)
+              : p.dx + 8;
+          dy = (p.dy - tp.height / 2).clamp(4.0, size.height - tp.height - 4);
+        }
         tp.paint(canvas, Offset(dx, dy));
       }
     }
