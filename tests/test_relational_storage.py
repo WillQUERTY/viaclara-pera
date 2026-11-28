@@ -14,7 +14,7 @@ class MigrationTests(unittest.TestCase):
         self.addCleanup(c.close)
         migrate(c)
         migrate(c)
-        self.assertEqual(c.execute("SELECT count(*) FROM schema_migration").fetchone()[0], 6)
+        self.assertEqual(c.execute("SELECT count(*) FROM schema_migration").fetchone()[0], 7)
         self.assertEqual(c.execute("PRAGMA foreign_keys").fetchone()[0], 1)
         self.assertEqual(c.execute("PRAGMA integrity_check").fetchone()[0], "ok")
 
