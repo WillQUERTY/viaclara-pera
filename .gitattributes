@@ -1,0 +1,2 @@
+# Preserve exact byte integrity of archived raw evidence across OS line endings
+data/raw/** -text
