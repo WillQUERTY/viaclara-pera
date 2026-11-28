@@ -1,0 +1,35 @@
+PARA   : adithperez@unicesar.edu.co
+ASUNTO : Estructura de datos Parcial 3 Grupo 5 2026-2
+
+Estimado profesor Adith Pérez,
+
+Reciba un cordial saludo. Por medio del presente correo hacemos entrega formal del Parcial 3 de la asignatura Estructura de Datos (período 2026-2), correspondiente al proyecto VíaClara — PERA (Programa Estadístico de Rutas de Automóviles en Colombia).
+
+Integrantes del grupo (DN-WP-EO):
+- Donaldo Noriega — ID: [COMPLETAR]
+- William Peñaranda — ID: [COMPLETAR]
+- Edinson Olivero — ID: [COMPLETAR]
+
+Resumen de nuestra solución arquitectónica:
+Aprovechando la libertad creativa y de herramientas del parcial, construimos una arquitectura completa en tres capas integradas:
+1. Motor de grafos nativo en C++20 (core_cpp/) con multigrafo dirigido por listas de adyacencia explícitas, cola de prioridad MinHeap manual, Dijkstra multi-criterio (distancia, tiempo, combustible, peajes y costo total), autómata Aho-Corasick de restricciones de giro y aritmética monetaria entera exacta (int64), integrado directamente con Python vía pybind11.
+2. Backend modular en Python / FastAPI (backend/app/ + storage/) con persistencia en SQLite (7 migraciones STRICT), analítica descriptiva real y despliegue productivo en contenedor Docker accesible públicamente en:
+   - Estado del servicio : http://155.133.22.12:8765/api/v1/health
+   - Documentación API   : http://155.133.22.12:8765/docs
+3. Aplicación móvil Android en Flutter (VíaClara) conectada a la API en producción, cubriendo 331 destinos reales de Colombia (32 capitales + 299 municipios, incluyendo los 25 municipios del Cesar), 870 tramos dirigidos y 135 estaciones reales de peaje ANI/INVÍAS, además de un Modo Técnico (PERA · Parcial 3) dentro de Ajustes que expone el reproductor paso a paso de Dijkstra, el Piloto Forense OSM La Cordialidad (9.358 nodos) y el inicio en sesión vacía sin datos precargados.
+
+Enlaces de revisión:
+- Video de sustentación en YouTube (~10 min): [PEGAR ENLACE DE YOUTUBE AQUÍ]
+- Repositorio del proyecto: [PEGAR ENLACE DEL REPOSITORIO AQUÍ]
+
+Archivos adjuntos:
+1. identificacion_estudiantes.txt
+2. Especificacion_Tecnica_ViaClara_PERA_DN-WP-EO.docx
+3. pera_colombia_municipios_v2.json (persistencia de datos reales utilizados)
+4. ViaClara-release.apk (opcional / enlace Drive si supera el límite de correo)
+
+Quedamos atentos a sus comentarios.
+
+Atentamente,
+Donaldo Noriega, William Peñaranda y Edinson Olivero
+Programa de Ingeniería de Sistemas — Universidad Popular del Cesar

@@ -1,12 +1,44 @@
-INSTITUCIÓN : Universidad Popular del Cesar
-FACULTAD    : Facultad de Ingenierías y Tecnológicas
-PROGRAMA    : Ingeniería de Sistemas
-ASIGNATURA  : Estructura de Datos — Parcial 3 (2026-2)
-GRUPO       : [COMPLETAR NÚMERO DE GRUPO]
-ASUNTO MAIL : Estructura de datos Parcial 3 Grupo # 2026-2
-DESTINO     : adithperez@unicesar.edu.co
+================================================================================
+UNIVERSIDAD POPULAR DEL CESAR
+FACULTAD DE INGENIERÍAS Y TECNOLÓGICAS · PROGRAMA DE INGENIERÍA DE SISTEMAS
+ESTRUCTURA DE DATOS — PARCIAL 3 (PERÍODO 2026-2)
+================================================================================
 
-INTEGRANTES:
-  1. Donaldo Noriega (DN) — ID: [COMPLETAR DOCUMENTO / CÓDIGO]
-  2. William Peñaranda (WP) — ID: [COMPLETAR DOCUMENTO / CÓDIGO]
-  3. Edinson Olivero (EO) — ID: [COMPLETAR DOCUMENTO / CÓDIGO]
+PROYECTO    : VíaClara (PERA · Programa Estadístico de Rutas de Automóviles en Colombia)
+GRUPO       : 5
+DOCENTE     : adithperez@unicesar.edu.co
+ASUNTO MAIL : Estructura de datos Parcial 3 Grupo 5 2026-2
+FECHA LÍMITE: Martes 1 de diciembre de 2026 · 11:59 a. m.
+
+--------------------------------------------------------------------------------
+INTEGRANTES DEL EQUIPO (Iniciales: DN-WP-EO)
+--------------------------------------------------------------------------------
+1. Donaldo Noriega (DN)
+   Identificación / Código : [COMPLETAR]
+   Rol en el proyecto      : Arquitectura general, motor nativo C++20 (grafos, MinHeap, Dijkstra, Aho-Corasick) y despliegue Docker en VPS
+
+2. William Peñaranda (WP)
+   Identificación / Código : [COMPLETAR]
+   Rol en el proyecto      : App móvil Android VíaClara (Flutter Feature-First, mapas Esri/Offline, comparación multi-criterio, cierres viales y Modo Técnico)
+
+3. Edinson Olivero (EO)
+   Identificación / Código : [COMPLETAR]
+   Rol en el proyecto      : Backend FastAPI modular, persistencia SQLite (7 migraciones STRICT), datos reales ANI/INVÍAS/DANE, Dashboard estadístico y CRUD
+
+--------------------------------------------------------------------------------
+ACCESO EN PRODUCCIÓN Y RECURSOS DEL PROYECTO
+--------------------------------------------------------------------------------
+• API REST en producción (Docker VPS) : http://155.133.22.12:8765/api/v1/health
+• Documentación interactiva Swagger   : http://155.133.22.12:8765/docs
+• Repositorio de código fuente        : [COMPLETAR ENLACE GIT / ZIP]
+• Video de sustentación YouTube (~10m): [COMPLETAR ENLACE YOUTUBE]
+
+--------------------------------------------------------------------------------
+ARCHIVOS INCLUIDOS EN LA ENTREGA
+--------------------------------------------------------------------------------
+1. identificacion_estudiantes.txt
+2. Especificacion_Tecnica_ViaClara_PERA_DN-WP-EO.docx
+3. pera_colombia_municipios_v2.json (331 destinos · 870 tramos · 135 peajes)
+4. guion_video_10min.md (apoyo interno de grabación)
+5. ViaClara-release.apk (app Android standalone conectada al VPS en producción)
+================================================================================

@@ -1,64 +1,65 @@
-# PERA · Programa Estadístico de Rutas de Automóviles (Colombia)
+# VíaClara — PERA · Rutas, Peajes y Combustible en Colombia
 
-**Integrantes (Universidad Popular del Cesar · Estructura de Datos · Parcial 3 · 2026-2):** Donaldo Noriega, William Peñaranda y Edinson Olivero.
+**Universidad Popular del Cesar · Ingeniería de Sistemas · Estructura de Datos · Parcial 3 (Grupo 5 · 2026-2)**  
+**Integrantes (`DN-WP-EO`):** Donaldo Noriega, William Peñaranda y Edinson Olivero.
 
-PERA modela la red vial terrestre entre las **32 capitales departamentales de Colombia** (27 conectadas por carretera con 56 corredores bidireccionales / 112 aristas dirigidas y 103 estaciones reales de peaje ANI e INVÍAS + 5 capitales sin vía terrestre continua con respuesta explícita `no_route`), conservando además el **piloto forense OSM de La Cordialidad** (`9.358` nodos, `16.533` aristas y `458` restricciones de giro).
+**VíaClara** (implementación de producto del *Programa Estadístico de Rutas de Automóviles — PERA*) modela y optimiza la red vial terrestre real de Colombia con **331 destinos** en los **33 departamentos** (**32 capitales departamentales + 299 municipios**, incluyendo los **25 municipios del Cesar**), **870 aristas dirigidas** (`435` corredores bidireccionales OSRM reales, `0` fallbacks) y **135 estaciones oficiales de peaje ANI/INVÍAS** (`368` pasos con tarifas por categorías `I`–`V`). Las 5 capitales sin vía terrestre continua (*Leticia, San Andrés, Inírida, Mitú y Puerto Carreño*) responden explícitamente `no_route`. Además, conserva el **Piloto Forense OSM de La Cordialidad** (`9.358` nodos, `16.533` aristas y `458` restricciones de giro auditadas).
 
-## Arquitectura y ejecución rápida
+## Arquitectura Real en 3 Capas (Producción)
 
-- **Motor C++20 (`core_cpp/`):** multigrafo dirigido con listas de adyacencia explícitas, `MinHeap` binario manual ([min_heap.h](core_cpp/min_heap.h)), Dijkstra multi-criterio (`distance`, `time`, `fuel`, `tolls`, `total_cost`), traza paso a paso, aritmética monetaria entera exacta ([fuel_cost.h](core_cpp/fuel_cost.h)) y consola independiente ([pera_cli.cpp](core_cpp/pera_cli.cpp)).
-- **Backend Python + SQLite (`backend/app/`, `storage/workspace.py`):** API FastAPI (`/api/v1/*`), 7 migraciones SQLite `STRICT`, CRUD completo con control de revisión optimista (`409`), import/export JSON canónico, modo sesión vacía vs. cargada y motor de estadísticas descriptivas.
-- **App móvil Flutter (`app_flutter/`):** interfaz principal con **4 pestañas**: Planificador y mapa offline (`flutter_map`), Visualizador del grafo y reproductor Dijkstra con simulador de cierre vial, **Dashboard estadístico único** (`fl_chart`) y Gestión CRUD.
-- **Paquete de entrega académica (`entrega/`):** generado reproduciblemente con `python -m scripts.build_entrega` (`Parcial_3_DN-WP-EO.cpp`, `Parcial_3_DN-WP-EO.py`, `pera_colombia_capitales_v1.json`, `Especificacion_Tecnica_PERA_DN-WP-EO.docx` con diagramas UML, `identificacion_estudiantes.txt` y `guion_video_10min.md`).
+- **App móvil Android (`app_flutter/` — Flutter Feature-First + Riverpod):** producto **VíaClara** con 4 pestañas (**`Viaje`**, **`Desvíos`**, **`Peajes`** y **`Ajustes`**), mapa vial real **Esri World Street Map** con modo **Offline** en 1 toque (`assets/colombia_network.json`), simulador en vivo de cierres viales, Dashboard estadístico (`fl_chart`), CRUD completo y un acordeón discreto **`Modo Técnico · PERA (Parcial 3)`** en *Ajustes* (traza paso a paso de Dijkstra, Piloto OSM La Cordialidad, diagnóstico `RAM ↔ SQLite` e inicio en sesión vacía `T18`).
+- **Backend y Analítica (`backend/app/`, `storage/` — Python 3.12 + FastAPI + SQLite WAL):** routers modulares (`workspace`, `network`, `routing`, `pilot`), `storage/` en capas (`paths`, `errors`, `cpp_bridge`, `repository`, `statistics`, `workspace`), 7 migraciones SQLite `STRICT`, control optimista (`HTTP 409`), protección referencial (`R18`) y motor descriptivo `/api/v1/statistics`.
+- **Motor Nativo de Grafos (`core_cpp/` — C++20 + `pybind11`):** multigrafo dirigido con listas de adyacencia explícitas (`AdjacencyNode`), cola de prioridad **`MinHeap<T>` manual** ([min_heap.h](core_cpp/min_heap.h)), Dijkstra multi-criterio (`distance`, `time`, `fuel`, `tolls`, `total_cost`) en `0,21–0,44 ms`, autómata Aho-Corasick de restricciones de giro y aritmética monetaria entera exacta `int64` ([fuel_cost.h](core_cpp/fuel_cost.h)).
+- **Despliegue Productivo en Docker VPS (`Dockerfile`, `docker-compose.yml`):** contenedor `viaclara-api` corriendo en `http://155.133.22.12:8765` (Swagger UI en `http://155.133.22.12:8765/docs`), ~44 MB RAM, consumido directamente por el APK Release de **VíaClara** desde cualquier red Wi-Fi o 4G/5G sin cable USB.
+
+## Acceso en Producción y Ejecución Local
+
+- **Salud del servidor VPS:** http://155.133.22.12:8765/api/v1/health
+- **Documentación interactiva Swagger:** http://155.133.22.12:8765/docs
+- **APK Android standalone:** `app_flutter/build/app/outputs/flutter-apk/app-release.apk`
 
 ```powershell
-# 1. Compilar motor C++20, binding pybind11 y consola pera_cli
-cmake --build .local/routing_build --config Release
+# 1. Despliegue reproducible con Docker (compila C++20, corre CTest y levanta la API en :8765)
+docker build -t viaclara-api:latest .
+docker run -d --name viaclara-api --restart unless-stopped -p 8765:8765 -v ./var:/app/var viaclara-api:latest
+
+# 2. Ejecución local de pruebas (C++, Python, FastAPI y Flutter)
 ctest --test-dir .local/routing_build -C Release --output-on-failure
+.\.venv-validation\Scripts\python.exe -m unittest discover -s tests -p "test_*.py"
+python -m pytest tests/test_api_v1.py tests/test_workspace_persistence.py
+Set-Location app_flutter; flutter analyze --no-pub; flutter test --no-pub
 
-# 2. Iniciar backend FastAPI (consumido por Flutter)
-python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8765
-
-# 3. Conectar Android (emulador o teléfono USB) y lanzar Flutter
-& "$env:LOCALAPPDATA/Android/sdk/platform-tools/adb.exe" reverse tcp:8765 tcp:8765
-Set-Location app_flutter; flutter run
-
-# 4. Consola C++ independiente (sin Python ni Flutter)
-.\.local\routing_build\Release\pera_cli.exe --load data/releases/pera_colombia_capitales_v1.json --summary
+# 3. Regenerar el paquete académico completo en entrega/ (tras editar equipo.json)
+python -m scripts.build_entrega
 ```
 
-Este proyecto vive en `C:\repos\pera_mobile`, separado de `C:\repos\otros_proyectos`. No depende de archivos, binarios, bases de datos ni servicios del proyecto anterior.
+> El baseline estable anterior de 32 capitales se conserva en la rama `main` bajo el tag `v1.0-parcial3-estable`.
 
-## Documentación
+## Paquete de Entrega Académica (`entrega/`)
+
+| Archivo | Propósito (Parcial 3 · Grupo 5) |
+|---|---|
+| [Especificacion_Tecnica_ViaClara_PERA_DN-WP-EO.docx](entrega/Especificacion_Tecnica_ViaClara_PERA_DN-WP-EO.docx) | Especificación técnica completa (20 páginas, SRS, estructuras C++20 + Big-O, 5 diagramas UML a 220 DPI, 8 capturas reales de VíaClara y matriz de pruebas). |
+| [pera_colombia_municipios_v2.json](entrega/pera_colombia_municipios_v2.json) | Persistencia canónica real (`schema_version 1.0`, 331 destinos, 870 tramos, 135 peajes). |
+| [identificacion_estudiantes.txt](entrega/identificacion_estudiantes.txt) | Identificación institucional UPC del Grupo 5 (`DN-WP-EO`), roles y recursos. |
+| [plantilla_correo_entrega.txt](entrega/plantilla_correo_entrega.txt) | Correo listo para enviar a `adithperez@unicesar.edu.co` con el asunto exigido. |
+| [guion_video_10min.md](entrega/guion_video_10min.md) | Guion sincronizado minuto a minuto (~10 min, identidad UPC, 3 cámaras visibles). |
+
+## Documentación Técnica (`docs/`)
 
 | Documento | Qué define |
 |---|---|
-| [Requisitos y alcance](docs/01_requisitos_y_alcance.md) | Obligaciones del enunciado, experiencia móvil, criterios de aceptación y exclusiones. |
-| [Arquitectura y responsabilidades](docs/02_arquitectura_y_responsabilidades.md) | Qué hace Flutter, Python y C++; dependencias permitidas y operación. |
-| [Fuentes e importaciones](docs/03_fuentes_e_importaciones.md) | De dónde obtener datos, qué se verificó, cómo normalizarlos y publicarlos. |
-| [Modelo y contratos](docs/04_modelo_y_contratos.md) | Entidades, unidades, cálculo de costos, formato de intercambio y API propuesta. |
-| [Reglas y verificación](docs/05_reglas_y_verificacion.md) | Qué no puede ocurrir y cómo comprobarlo. |
-| [Decisiones y ejecución](docs/06_decisiones_y_ejecucion.md) | Decisiones iniciales, dudas por resolver y orden de construcción. |
-| [Resolución técnica de dudas](docs/07_resolucion_tecnica_de_dudas.md) | Hallazgos comprobados, datos capturados, bibliotecas probadas y precisión numérica. |
-| [Validación del piloto Caribe](docs/08_validacion_de_datos_del_piloto.md) | Cinco tarifas de referencia, conflictos de ubicación, pruebas de conectividad y usos de datos rechazados. |
-| [Modelo relacional y consolidación](docs/09_modelo_relacional_y_consolidacion.md) | Base SQLite implementada, relaciones, evidencia, fechas, revisiones inmutables y carga reproducible. |
-| [Prueba del grafo dirigido](docs/10_prueba_del_grafo_dirigido.md) | Captura versionada OSM, exportación desde SQLite, Dijkstra C++, mapa y límites del ensayo de distancia. |
-| [Enunciado original](docs/referencias/Parcial_3_EdD_2026-11-17.pdf) | Copia del PDF proporcionado por el usuario. |
-
-## Decisiones principales
-
-- Flutter es el producto principal e incluye mapa, dashboard, gestión y comparación de rutas.
-- Python gestiona importaciones, validación externa, persistencia, estadísticas descriptivas y API.
-- C++ posee la estructura del grafo, su validación estructural, Dijkstra y los cálculos de cada recorrido.
-- Una red canónica genera proyecciones por distancia, combustible y peajes; el tiempo y el costo total también son criterios de consulta.
-- Los datos públicos se capturan en versiones reproducibles. Calcular una ruta no descarga datos externos.
-- La primera versión usa un backend con un solo proceso y SQLite. La app necesita acceso al backend para cálculos nuevos.
-- Se conserva una consola C++ independiente para demostrar el motor con el mismo formato de datos.
-
-Las decisiones iniciales pueden cambiar mediante el registro del documento 06. La cobertura nacional, la actualidad de tarifas y el funcionamiento de las importaciones se demostrarán con datos; no se dan por resueltos por haber identificado una fuente.
-
-La evidencia actual está en [data](data/README.md) y las pruebas aisladas en [spikes](spikes/README.md). El acceso INVÍAS y la compatibilidad de herramientas se comprobaron; el grafo real, la vigencia de todos los cobros y la conexión con un teléfono físico siguen pendientes.
-
-La revisión del piloto ya separa cinco tarifas aceptadas de los campos conflictivos. El conjunto completo sigue sin aprobación para enrutar; [los informes de validación](data/validation/README.md) incluyen la condición que impide publicarlo.
-
-La base [data/pera.sqlite3](data/pera.sqlite3) conserva esa separación. Se reconstruye sin red mediante `python -m scripts.consolidate_database --database .local/reproduccion.sqlite3`; repetir la carga no duplica registros. El [modelo relacional](docs/09_modelo_relacional_y_consolidacion.md) explica su alcance y los controles de publicación.
+| [01 · Requisitos y alcance](docs/01_requisitos_y_alcance.md) | Obligaciones del enunciado, experiencia móvil, criterios de aceptación y exclusiones. |
+| [02 · Arquitectura y responsabilidades](docs/02_arquitectura_y_responsabilidades.md) | Separación de responsabilidades entre Flutter, Python y C++, y consistencia. |
+| [03 · Fuentes e importaciones](docs/03_fuentes_e_importaciones.md) | Fuentes oficiales DANE, ANI, INVÍAS y CREG, normalización y publicación. |
+| [04 · Modelo y contratos](docs/04_modelo_y_contratos.md) | Entidades, unidades enteras exactas, cálculo de costos y contratos de API. |
+| [05 · Reglas y verificación](docs/05_reglas_y_verificacion.md) | Invariantes que no pueden romperse y matriz de pruebas de verificación. |
+| [06 · Decisiones y ejecución](docs/06_decisiones_y_ejecucion.md) | Decisiones iniciales y registro evolutivo de construcción. |
+| [07 · Resolución técnica de dudas](docs/07_resolucion_tecnica_de_dudas.md) | Spikes verificados, paquetes probados y contrato numérico `int64`. |
+| [08 · Validación del piloto Caribe](docs/08_validacion_de_datos_del_piloto.md) | Tarifas de referencia auditadas, conflictos reales (Galapa, Arroyo de Piedra, Papiros). |
+| [09 · Modelo relacional y consolidación](docs/09_modelo_relacional_y_consolidacion.md) | Base SQLite `STRICT`, migraciones, evidencia y carga reproducible. |
+| [10 · Prueba del grafo dirigido](docs/10_prueba_del_grafo_dirigido.md) | Captura OSM La Cordialidad, Dijkstra C++20 con Aho-Corasick y oráculo Bellman-Ford. |
+| [11 · Casetas del recorrido](docs/11_casetas_del_recorrido.md) | Auditoría caseta por caseta (Bayunca + Galapa = \$25.900). |
+| [12 · Flutter Android](docs/12_flutter_android.md) | Integración inicial de la app Android y pruebas en emulador. |
+| [13 · Producto VíaClara y Despliegue VPS](docs/13_producto_viaclara_y_despliegue.md) | Expansión a 331 destinos, arquitectura modular, producto VíaClara, Modo Técnico y Docker VPS. |
+| [Enunciado original](docs/referencias/Parcial_3_EdD_2026-11-17.pdf) | PDF oficial del Parcial 3 (Universidad Popular del Cesar). |

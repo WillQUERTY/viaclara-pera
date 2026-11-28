@@ -5,24 +5,33 @@
   "asignatura": "Estructura de Datos",
   "evaluacion": "Parcial 3",
   "periodo": "2026-2",
+  "proyecto": "VíaClara (PERA · Programa Estadístico de Rutas de Automóviles en Colombia)",
   "docente_correo": "adithperez@unicesar.edu.co",
-  "grupo": null,
+  "fecha_limite": "2026-12-01 11:59 America/Bogota",
+  "api_produccion": "http://155.133.22.12:8765",
+  "swagger_docs": "http://155.133.22.12:8765/docs",
+  "repositorio_url": null,
+  "youtube_url": null,
+  "grupo": "5",
   "iniciales_archivos": "DN-WP-EO",
   "integrantes": [
     {
       "nombre": "Donaldo Noriega",
       "iniciales": "DN",
-      "identificacion": null
+      "identificacion": null,
+      "rol": "Arquitectura general, motor nativo C++20 (grafos, MinHeap, Dijkstra, Aho-Corasick) y despliegue Docker en VPS"
     },
     {
       "nombre": "William Peñaranda",
       "iniciales": "WP",
-      "identificacion": null
+      "identificacion": null,
+      "rol": "App móvil Android VíaClara (Flutter Feature-First, mapas Esri/Offline, comparación multi-criterio, cierres viales y Modo Técnico)"
     },
     {
       "nombre": "Edinson Olivero",
       "iniciales": "EO",
-      "identificacion": null
+      "identificacion": null,
+      "rol": "Backend FastAPI modular, persistencia SQLite (7 migraciones STRICT), datos reales ANI/INVÍAS/DANE, Dashboard estadístico y CRUD"
     }
   ]
 }
