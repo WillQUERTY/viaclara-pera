@@ -19,6 +19,7 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
   int currentStep = 0;
   Timer? timer;
   bool playing = false;
+  bool fastSpeed = false;
   String? lastTraceSignature;
 
   @override
@@ -43,14 +44,17 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
       setState(() => currentStep = 0);
     }
     setState(() => playing = true);
-    timer = Timer.periodic(const Duration(milliseconds: 280), (_) {
-      if (!mounted) return;
-      if (currentStep >= totalSteps) {
-        _stop();
-      } else {
-        setState(() => currentStep += 1);
-      }
-    });
+    timer = Timer.periodic(
+      Duration(milliseconds: fastSpeed ? 140 : 320),
+      (_) {
+        if (!mounted) return;
+        if (currentStep >= totalSteps) {
+          _stop();
+        } else {
+          setState(() => currentStep += 1);
+        }
+      },
+    );
   }
 
   @override
@@ -86,78 +90,121 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
     final finalEdgeSet = (outcome != null && currentStep >= trace.length)
         ? outcome.edgeIds.toSet()
         : <String>{};
+    final finalNodeSet = (outcome != null && currentStep >= trace.length)
+        ? outcome.nodeIds.toSet()
+        : <String>{};
 
     return ListView(
-      padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
+      padding: const EdgeInsets.fromLTRB(14, 6, 14, 28),
       children: [
-        const Text(
-          'Grafo y traza Dijkstra (C++)',
-          style: TextStyle(
-            fontSize: 24,
-            fontWeight: FontWeight.w800,
-            color: PeraColors.ink,
-          ),
-        ),
-        Text(
-          'Visualización real de la lista de adyacencia y el orden de exploración del MinHeap C++',
-          style: const TextStyle(fontSize: 12, color: PeraColors.inkSoft),
-        ),
-        const SizedBox(height: 12),
-
-        // Graph Canvas Card
+        // 1. INTERACTIVE ZOOMABLE GRAPH CANVAS WITH CITY LABELS
         Card(
-          child: Padding(
-            padding: const EdgeInsets.all(12),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                SizedBox(
-                  height: 320,
-                  child: ClipRRect(
-                    borderRadius: BorderRadius.circular(12),
-                    child: Container(
-                      color: const Color(0xff102624),
-                      child: ws.nodes.isEmpty
-                          ? const Center(
-                              child: Text(
-                                'Sin nodos en el grafo activo',
-                                style: TextStyle(color: Colors.white70),
-                              ),
-                            )
-                          : CustomPaint(
-                              painter: _GraphCanvasPainter(
-                                nodes: ws.nodes,
-                                edges: ws.edges,
-                                visitedNodes: visitedNodes,
-                                relaxedEdges: relaxedEdges,
-                                finalPathEdges: finalEdgeSet,
-                                currentNodeId: currentNode,
-                                originId: cmp?.origin.id,
-                                destId: cmp?.destination.id,
-                              ),
-                              size: Size.infinite,
+          clipBehavior: Clip.antiAlias,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Container(
+                color: PeraColors.graphBg,
+                padding: const EdgeInsets.fromLTRB(14, 12, 14, 6),
+                child: Row(
+                  children: [
+                    const Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            'Grafo dirigido · MinHeap Dijkstra',
+                            style: TextStyle(
+                              color: Colors.white,
+                              fontWeight: FontWeight.w800,
+                              fontSize: 15,
                             ),
+                          ),
+                          Text(
+                            'Pellizca para hacer zoom sobre los corredores',
+                            style: TextStyle(
+                              color: Color(0xff94b4ae),
+                              fontSize: 11,
+                            ),
+                          ),
+                        ],
+                      ),
                     ),
-                  ),
+                    if (outcome != null)
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 9,
+                          vertical: 4,
+                        ),
+                        decoration: BoxDecoration(
+                          color: Colors.white.withValues(alpha: 0.12),
+                          borderRadius: BorderRadius.circular(14),
+                        ),
+                        child: Text(
+                          criterionLabel(outcome.criterion),
+                          style: const TextStyle(
+                            color: Color(0xff5eead4),
+                            fontSize: 11,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ),
+                  ],
                 ),
-                const SizedBox(height: 10),
-                const Wrap(
+              ),
+              SizedBox(
+                height: 330,
+                child: Container(
+                  color: PeraColors.graphBg,
+                  child: ws.nodes.isEmpty
+                      ? const Center(
+                          child: Text(
+                            'Sin nodos en el grafo activo',
+                            style: TextStyle(color: Colors.white70),
+                          ),
+                        )
+                      : InteractiveViewer(
+                          minScale: 1.0,
+                          maxScale: 3.5,
+                          child: CustomPaint(
+                            painter: _GraphCanvasPainter(
+                              nodes: ws.nodes,
+                              edges: ws.edges,
+                              visitedNodes: visitedNodes,
+                              relaxedEdges: relaxedEdges,
+                              finalPathEdges: finalEdgeSet,
+                              finalPathNodes: finalNodeSet,
+                              currentNodeId: currentNode,
+                              originId: cmp?.origin.id,
+                              destId: cmp?.destination.id,
+                            ),
+                            size: Size.infinite,
+                          ),
+                        ),
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 9,
+                ),
+                child: const Wrap(
                   spacing: 12,
                   runSpacing: 6,
                   children: [
                     _LegendDot(Color(0xff2dd4bf), 'Ruta óptima'),
                     _LegendDot(Color(0xfff59e0b), 'Arista relajada'),
                     _LegendDot(Color(0xff38bdf8), 'Nodo evaluado'),
-                    _LegendDot(Color(0xffef4444), 'Tramo desactivado'),
+                    _LegendDot(Color(0xffef4444), 'Tramo cerrado'),
                   ],
                 ),
-              ],
-            ),
+              ),
+            ],
           ),
         ),
-        const SizedBox(height: 12),
+        const SizedBox(height: 10),
 
-        // Trace Player Controls
+        // 2. COMPACT DIJKSTRA PLAYBACK DOCK + CONSOLE EVENT LINE
         if (trace.isNotEmpty)
           Card(
             child: Padding(
@@ -167,31 +214,46 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                 children: [
                   Row(
                     children: [
-                      Expanded(
-                        child: Text(
-                          'Paso $currentStep de ${trace.length} (${criterionLabel(outcome!.criterion)})',
-                          style: const TextStyle(
-                            fontWeight: FontWeight.w700,
-                            color: PeraColors.ink,
-                          ),
+                      Text(
+                        'Paso $currentStep de ${trace.length}',
+                        style: const TextStyle(
+                          fontWeight: FontWeight.w800,
+                          color: PeraColors.ink,
+                          fontSize: 15,
                         ),
                       ),
-                      if (outcome.traceTruncated)
-                        const Chip(
-                          label: Text('Recortada', style: TextStyle(fontSize: 10)),
-                          visualDensity: VisualDensity.compact,
-                        ),
+                      const Spacer(),
+                      ChoiceChip(
+                        label: Text(fastSpeed ? '2x' : '1x'),
+                        selected: fastSpeed,
+                        visualDensity: VisualDensity.compact,
+                        onSelected: (v) {
+                          setState(() => fastSpeed = v);
+                          if (playing) {
+                            _stop();
+                            _togglePlay(trace.length);
+                          }
+                        },
+                      ),
                     ],
                   ),
-                  Slider(
-                    value: currentStep.toDouble(),
-                    min: 0,
-                    max: trace.length.toDouble(),
-                    divisions: trace.length,
-                    onChanged: (v) {
-                      _stop();
-                      setState(() => currentStep = v.round());
-                    },
+                  SliderTheme(
+                    data: SliderTheme.of(context).copyWith(
+                      trackHeight: 4,
+                      thumbShape: const RoundSliderThumbShape(
+                        enabledThumbRadius: 7,
+                      ),
+                    ),
+                    child: Slider(
+                      value: currentStep.toDouble(),
+                      min: 0,
+                      max: trace.length.toDouble(),
+                      divisions: trace.length,
+                      onChanged: (v) {
+                        _stop();
+                        setState(() => currentStep = v.round());
+                      },
+                    ),
                   ),
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,
@@ -202,7 +264,7 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                           _stop();
                           setState(() => currentStep = 0);
                         },
-                        icon: const Icon(Icons.replay),
+                        icon: const Icon(Icons.replay_rounded),
                       ),
                       IconButton(
                         tooltip: 'Paso anterior',
@@ -212,13 +274,19 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                                 setState(() => currentStep -= 1);
                               }
                             : null,
-                        icon: const Icon(Icons.skip_previous),
+                        icon: const Icon(Icons.skip_previous_rounded),
                       ),
+                      const SizedBox(width: 4),
                       FilledButton.icon(
                         onPressed: () => _togglePlay(trace.length),
-                        icon: Icon(playing ? Icons.pause : Icons.play_arrow),
+                        icon: Icon(
+                          playing
+                              ? Icons.pause_rounded
+                              : Icons.play_arrow_rounded,
+                        ),
                         label: Text(playing ? 'Pausar' : 'Reproducir'),
                       ),
+                      const SizedBox(width: 4),
                       IconButton(
                         tooltip: 'Paso siguiente',
                         onPressed: currentStep < trace.length
@@ -227,20 +295,57 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                                 setState(() => currentStep += 1);
                               }
                             : null,
-                        icon: const Icon(Icons.skip_next),
+                        icon: const Icon(Icons.skip_next_rounded),
                       ),
                     ],
                   ),
                   if (visibleSteps.isNotEmpty) ...[
-                    const Divider(),
-                    Text(
-                      'Evento actual: #${visibleSteps.last.step} · ${visibleSteps.last.kind.toUpperCase()} · '
-                      '${visibleSteps.last.nodeName}'
-                      '${visibleSteps.last.edgeId.isNotEmpty ? " vía ${visibleSteps.last.edgeId}" : ""}',
-                      style: const TextStyle(
-                        fontWeight: FontWeight.w600,
-                        fontSize: 13,
-                        color: PeraColors.teal,
+                    const SizedBox(height: 10),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 12,
+                        vertical: 9,
+                      ),
+                      decoration: BoxDecoration(
+                        color: PeraColors.sage,
+                        borderRadius: BorderRadius.circular(10),
+                        border: Border.all(color: PeraColors.border),
+                      ),
+                      child: Row(
+                        children: [
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 6,
+                              vertical: 2,
+                            ),
+                            decoration: BoxDecoration(
+                              color: PeraColors.teal,
+                              borderRadius: BorderRadius.circular(6),
+                            ),
+                            child: Text(
+                              visibleSteps.last.kind.toUpperCase(),
+                              style: const TextStyle(
+                                color: Colors.white,
+                                fontSize: 10,
+                                fontWeight: FontWeight.w800,
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Text(
+                              '#${visibleSteps.last.step} · ${visibleSteps.last.nodeName}'
+                              '${visibleSteps.last.edgeId.isNotEmpty ? " (${visibleSteps.last.edgeId})" : ""}',
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                fontWeight: FontWeight.w700,
+                                fontSize: 12.5,
+                                color: PeraColors.ink,
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                   ],
@@ -258,28 +363,41 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
             ),
           ),
 
-        // Live Road Closure Simulator (T08 demonstration!)
+        // 3. LIVE ROAD CLOSURE SIMULATOR (T08)
         if (outcome != null && outcome.edges.isNotEmpty) ...[
-          const SizedBox(height: 12),
+          const SizedBox(height: 10),
           Card(
             child: Padding(
               padding: const EdgeInsets.all(14),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text(
-                    'Simulador de cierre vial (escenario)',
-                    style: TextStyle(
-                      fontWeight: FontWeight.w700,
-                      fontSize: 16,
-                      color: PeraColors.ink,
-                    ),
+                  const Row(
+                    children: [
+                      Icon(
+                        Icons.construction_rounded,
+                        size: 18,
+                        color: PeraColors.gold,
+                      ),
+                      SizedBox(width: 8),
+                      Expanded(
+                        child: Text(
+                          'Simulador de cierre vial (en vivo)',
+                          style: TextStyle(
+                            fontWeight: FontWeight.w800,
+                            fontSize: 15,
+                            color: PeraColors.ink,
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
+                  const SizedBox(height: 2),
                   const Text(
-                    'Desactiva un tramo de la ruta actual y observa cómo C++ recalcula una alternativa real en la siguiente revisión.',
+                    'Desactiva un tramo de esta ruta y C++ recalculará un desvío real al instante.',
                     style: TextStyle(fontSize: 12, color: PeraColors.inkSoft),
                   ),
-                  const SizedBox(height: 10),
+                  const SizedBox(height: 8),
                   for (final seg in outcome.edges)
                     Builder(
                       builder: (context) {
@@ -300,31 +418,70 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                             tolls: const [],
                           ),
                         );
-                        return ListTile(
-                          dense: true,
-                          contentPadding: EdgeInsets.zero,
-                          title: Text('${seg.fromName} → ${seg.toName}'),
-                          subtitle: Text(
-                            '${seg.name} · ${formatKm(seg.distanceM)}',
-                            style: const TextStyle(fontSize: 12),
+                        return Container(
+                          margin: const EdgeInsets.only(top: 6),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 10,
+                            vertical: 8,
                           ),
-                          trailing: OutlinedButton(
-                            onPressed: () async {
-                              final err = await ref
-                                  .read(peraControllerProvider.notifier)
-                                  .toggleEdgeActive(
-                                    edgeObj,
-                                    recalculate: true,
-                                  );
-                              if (err != null && context.mounted) {
-                                ScaffoldMessenger.of(context).showSnackBar(
-                                  SnackBar(content: Text(err)),
-                                );
-                              }
-                            },
-                            child: Text(
-                              edgeObj.active ? 'Cerrar tramo' : 'Reabrir',
-                            ),
+                          decoration: BoxDecoration(
+                            color: PeraColors.paper,
+                            borderRadius: BorderRadius.circular(12),
+                            border: Border.all(color: PeraColors.border),
+                          ),
+                          child: Row(
+                            children: [
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      '${seg.fromName} → ${seg.toName}',
+                                      style: const TextStyle(
+                                        fontWeight: FontWeight.w700,
+                                        fontSize: 13,
+                                        color: PeraColors.ink,
+                                      ),
+                                    ),
+                                    Text(
+                                      '${seg.name} · ${formatKm(seg.distanceM)}',
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: const TextStyle(
+                                        fontSize: 11.5,
+                                        color: PeraColors.inkSoft,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                              const SizedBox(width: 8),
+                              OutlinedButton(
+                                style: OutlinedButton.styleFrom(
+                                  foregroundColor: PeraColors.danger,
+                                  side: const BorderSide(
+                                    color: PeraColors.danger,
+                                  ),
+                                  visualDensity: VisualDensity.compact,
+                                ),
+                                onPressed: () async {
+                                  final err = await ref
+                                      .read(peraControllerProvider.notifier)
+                                      .toggleEdgeActive(
+                                        edgeObj,
+                                        recalculate: true,
+                                      );
+                                  if (err != null && context.mounted) {
+                                    ScaffoldMessenger.of(context).showSnackBar(
+                                      SnackBar(content: Text(err)),
+                                    );
+                                  }
+                                },
+                                child: Text(
+                                  edgeObj.active ? 'Cerrar' : 'Reabrir',
+                                ),
+                              ),
+                            ],
                           ),
                         );
                       },
@@ -335,9 +492,8 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
           ),
         ],
 
-        // Disabled edges quick recovery
         if (ws.edges.any((e) => !e.active)) ...[
-          const SizedBox(height: 12),
+          const SizedBox(height: 10),
           Card(
             color: PeraColors.dangerSoft,
             child: Padding(
@@ -346,9 +502,9 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const Text(
-                    'Tramos cerrados en escenario actual',
+                    'Tramos cerrados actualmente',
                     style: TextStyle(
-                      fontWeight: FontWeight.w700,
+                      fontWeight: FontWeight.w800,
                       color: PeraColors.danger,
                     ),
                   ),
@@ -359,7 +515,7 @@ class _GraphExplorerScreenState extends ConsumerState<GraphExplorerScreen> {
                       contentPadding: EdgeInsets.zero,
                       title: Text(e.name),
                       subtitle: Text('${e.from} → ${e.to}'),
-                      trailing: TextButton(
+                      trailing: FilledButton(
                         onPressed: () => ref
                             .read(peraControllerProvider.notifier)
                             .toggleEdgeActive(e, recalculate: true),
@@ -385,12 +541,19 @@ class _LegendDot extends StatelessWidget {
     mainAxisSize: MainAxisSize.min,
     children: [
       Container(
-        width: 10,
-        height: 10,
+        width: 9,
+        height: 9,
         decoration: BoxDecoration(color: color, shape: BoxShape.circle),
       ),
       const SizedBox(width: 5),
-      Text(label, style: const TextStyle(fontSize: 11, color: PeraColors.inkSoft)),
+      Text(
+        label,
+        style: const TextStyle(
+          fontSize: 11,
+          fontWeight: FontWeight.w600,
+          color: PeraColors.inkSoft,
+        ),
+      ),
     ],
   );
 }
@@ -401,9 +564,24 @@ class _GraphCanvasPainter extends CustomPainter {
   final Set<String> visitedNodes;
   final Set<String> relaxedEdges;
   final Set<String> finalPathEdges;
+  final Set<String> finalPathNodes;
   final String? currentNodeId;
   final String? originId;
   final String? destId;
+
+  static const _majorLabels = {
+    'bogota',
+    'medellin',
+    'cali',
+    'barranquilla',
+    'cartagena',
+    'valledupar',
+    'bucaramanga',
+    'pasto',
+    'villavicencio',
+    'san_andres',
+    'leticia',
+  };
 
   _GraphCanvasPainter({
     required this.nodes,
@@ -411,6 +589,7 @@ class _GraphCanvasPainter extends CustomPainter {
     required this.visitedNodes,
     required this.relaxedEdges,
     required this.finalPathEdges,
+    required this.finalPathNodes,
     required this.currentNodeId,
     required this.originId,
     required this.destId,
@@ -419,7 +598,6 @@ class _GraphCanvasPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     if (nodes.isEmpty) return;
-    // Focus projection on mainland nodes (excluding distant islands from squishing the graph if mainland exists)
     final mainland = nodes.where((n) => n.lon > -79.5 && n.lat > -2.0).toList();
     final refNodes = mainland.length >= 2 ? mainland : nodes;
     double minLon = refNodes.first.lon, maxLon = refNodes.first.lon;
@@ -432,28 +610,29 @@ class _GraphCanvasPainter extends CustomPainter {
     }
     final lonSpan = math.max(0.5, maxLon - minLon);
     final latSpan = math.max(0.5, maxLat - minLat);
-    const pad = 26.0;
+    const padX = 34.0;
+    const padY = 26.0;
 
     Offset project(CityNode n) {
       final nx = ((n.lon - minLon) / lonSpan).clamp(0.0, 1.0);
       final ny = 1.0 - ((n.lat - minLat) / latSpan).clamp(0.0, 1.0);
       return Offset(
-        pad + nx * (size.width - 2 * pad),
-        pad + ny * (size.height - 2 * pad),
+        padX + nx * (size.width - 2 * padX),
+        padY + ny * (size.height - 2 * padY),
       );
     }
 
     final posMap = {for (final n in nodes) n.id: project(n)};
 
     final baseEdgePaint = Paint()
-      ..color = Colors.white.withValues(alpha: 0.16)
-      ..strokeWidth = 1.2;
+      ..color = Colors.white.withValues(alpha: 0.14)
+      ..strokeWidth = 1.1;
     final inactivePaint = Paint()
       ..color = const Color(0xffef4444)
-      ..strokeWidth = 2.0;
+      ..strokeWidth = 2.2;
     final relaxedPaint = Paint()
       ..color = const Color(0xfff59e0b).withValues(alpha: 0.85)
-      ..strokeWidth = 2.4;
+      ..strokeWidth = 2.3;
     final pathPaint = Paint()
       ..color = const Color(0xff2dd4bf)
       ..strokeWidth = 3.8
@@ -476,23 +655,75 @@ class _GraphCanvasPainter extends CustomPainter {
 
     for (final n in nodes) {
       final p = posMap[n.id]!;
+      final isEndpoint = n.id == originId || n.id == destId;
+      final isCurrent = n.id == currentNodeId;
+      final onFinal = finalPathNodes.contains(n.id);
+
+      if (isEndpoint || isCurrent) {
+        canvas.drawCircle(
+          p,
+          12,
+          Paint()
+            ..color =
+                (isCurrent ? const Color(0xfff59e0b) : const Color(0xff2dd4bf))
+                    .withValues(alpha: 0.25),
+        );
+      }
+
       Color fill = n.isCapital
           ? Colors.white.withValues(alpha: 0.55)
           : Colors.white.withValues(alpha: 0.25);
-      double radius = n.isCapital ? 4.2 : 2.6;
+      double radius = n.isCapital ? 3.8 : 2.3;
       if (!n.active) {
         fill = const Color(0xffef4444);
-      } else if (n.id == originId || n.id == destId) {
+      } else if (isEndpoint) {
         fill = const Color(0xff2dd4bf);
-        radius = 7.0;
-      } else if (n.id == currentNodeId) {
-        fill = const Color(0xfff59e0b);
         radius = 6.5;
+      } else if (isCurrent) {
+        fill = const Color(0xfff59e0b);
+        radius = 6.0;
+      } else if (onFinal) {
+        fill = const Color(0xff5eead4);
+        radius = 5.0;
       } else if (visitedNodes.contains(n.id)) {
         fill = const Color(0xff38bdf8);
-        radius = 5.0;
+        radius = 4.6;
       }
       canvas.drawCircle(p, radius, Paint()..color = fill);
+
+      // Paint crisp labels for endpoints, path nodes, and major capitals
+      if (isEndpoint || onFinal || _majorLabels.contains(n.id)) {
+        final shortName = n.name.split(',').first.split('(').first.trim();
+        final tp = TextPainter(
+          text: TextSpan(
+            text: shortName,
+            style: TextStyle(
+              color: isEndpoint
+                  ? Colors.white
+                  : (onFinal
+                        ? const Color(0xff99f6e4)
+                        : Colors.white.withValues(alpha: 0.65)),
+              fontSize: isEndpoint ? 10.5 : 9.0,
+              fontWeight: isEndpoint || onFinal
+                  ? FontWeight.w800
+                  : FontWeight.w500,
+            ),
+          ),
+          textDirection: TextDirection.ltr,
+        )..layout();
+        final placeLeft =
+            n.id == 'barranquilla' ||
+            n.id == 'cartagena' ||
+            n.id == 'cali' ||
+            n.id == 'medellin' ||
+            (p.dx + 8 + tp.width > size.width - 4);
+        final dx = placeLeft ? (p.dx - tp.width - 8).clamp(4.0, size.width - tp.width - 4) : p.dx + 8;
+        final double yOffset = n.id == 'barranquilla'
+            ? -tp.height - 4
+            : (n.id == 'cienaga' ? -tp.height - 2 : -tp.height / 2);
+        final dy = (p.dy + yOffset).clamp(4.0, size.height - tp.height - 4);
+        tp.paint(canvas, Offset(dx, dy));
+      }
     }
   }
 

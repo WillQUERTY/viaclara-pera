@@ -366,20 +366,20 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    expect(find.text('Planificador de rutas'), findsOneWidget);
+    expect(find.text('Valledupar'), findsWidgets);
     expect(find.textContaining('162.215,04'), findsWidgets);
 
     // Switch to Graph & Dijkstra tab
     await tester.tap(find.text('Grafo'));
     await tester.pumpAndSettle();
-    expect(find.text('Grafo y traza Dijkstra (C++)'), findsOneWidget);
+    expect(find.textContaining('MinHeap Dijkstra'), findsOneWidget);
     expect(find.textContaining('Paso 2 de 2'), findsOneWidget);
 
     // Switch to Dashboard tab
     await tester.tap(find.text('Dashboard'));
     await tester.pumpAndSettle();
     expect(find.text('Dashboard estadístico'), findsOneWidget);
-    expect(find.text('27 / 32'), findsOneWidget);
+    expect(find.textContaining('27 de 32 capitales'), findsOneWidget);
 
     // Switch to Management tab
     await tester.tap(find.text('Gestión'));

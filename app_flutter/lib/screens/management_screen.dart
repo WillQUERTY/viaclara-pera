@@ -98,7 +98,10 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                     const SizedBox(height: 8),
                     Text(
                       errorMsg!,
-                      style: const TextStyle(color: PeraColors.danger, fontSize: 12),
+                      style: const TextStyle(
+                        color: PeraColors.danger,
+                        fontSize: 12,
+                      ),
                     ),
                   ],
                   if (preview != null) ...[
@@ -143,7 +146,8 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
               FilledButton(
                 onPressed: () async {
                   try {
-                    final parsed = jsonDecode(ctrl.text) as Map<String, dynamic>;
+                    final parsed =
+                        jsonDecode(ctrl.text) as Map<String, dynamic>;
                     final p = await ref.read(apiProvider).previewImport(parsed);
                     setDlg(() {
                       preview = p;
@@ -167,7 +171,9 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                           idempotencyKey: 'mob-${preview!.candidateId}',
                         );
                     if (ctx.mounted) Navigator.pop(ctx);
-                    await ref.read(peraControllerProvider.notifier).refreshAll();
+                    await ref
+                        .read(peraControllerProvider.notifier)
+                        .refreshAll();
                     _snack('Dataset importado y publicado.');
                   } catch (e) {
                     setDlg(() => errorMsg = e.toString());
@@ -198,7 +204,9 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
       context: context,
       builder: (ctx) => StatefulBuilder(
         builder: (ctx, setDlg) => AlertDialog(
-          title: Text(existing == null ? 'Nueva ciudad / nodo' : 'Editar ${existing.name}'),
+          title: Text(
+            existing == null ? 'Nueva ciudad / nodo' : 'Editar ${existing.name}',
+          ),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -206,7 +214,9 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                 if (existing == null)
                   TextField(
                     controller: idCtrl,
-                    decoration: const InputDecoration(labelText: 'ID único (ej. aguachica_sur)'),
+                    decoration: const InputDecoration(
+                      labelText: 'ID único (ej. aguachica_sur)',
+                    ),
                   ),
                 const SizedBox(height: 8),
                 TextField(
@@ -258,33 +268,33 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                   _snack('Revisa nombre y coordenadas válidas.');
                   return;
                 }
-                final err = await ref.read(peraControllerProvider.notifier).mutate(
-                  (rev) async {
-                    if (existing == null) {
-                      await ref.read(apiProvider).createNode({
-                        'id': idCtrl.text.trim(),
-                        'name': nameCtrl.text.trim(),
-                        'department': deptCtrl.text.trim(),
-                        'divipola_code': '',
-                        'kind': isCap ? 'city' : 'junction',
-                        'lon': lon,
-                        'lat': lat,
-                        'is_capital': isCap,
-                        'active': true,
-                        'expected_revision': rev,
-                      });
-                    } else {
-                      await ref.read(apiProvider).updateNode(existing.id, {
-                        'name': nameCtrl.text.trim(),
-                        'department': deptCtrl.text.trim(),
-                        'lon': lon,
-                        'lat': lat,
-                        'is_capital': isCap,
-                        'expected_revision': rev,
-                      });
-                    }
-                  },
-                );
+                final err = await ref
+                    .read(peraControllerProvider.notifier)
+                    .mutate((rev) async {
+                      if (existing == null) {
+                        await ref.read(apiProvider).createNode({
+                          'id': idCtrl.text.trim(),
+                          'name': nameCtrl.text.trim(),
+                          'department': deptCtrl.text.trim(),
+                          'divipola_code': '',
+                          'kind': isCap ? 'city' : 'junction',
+                          'lon': lon,
+                          'lat': lat,
+                          'is_capital': isCap,
+                          'active': true,
+                          'expected_revision': rev,
+                        });
+                      } else {
+                        await ref.read(apiProvider).updateNode(existing.id, {
+                          'name': nameCtrl.text.trim(),
+                          'department': deptCtrl.text.trim(),
+                          'lon': lon,
+                          'lat': lat,
+                          'is_capital': isCap,
+                          'expected_revision': rev,
+                        });
+                      }
+                    });
                 if (ctx.mounted) Navigator.pop(ctx);
                 _snack(err ?? 'Ciudad guardada en nueva revisión.');
               },
@@ -296,7 +306,10 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
     );
   }
 
-  Future<void> _showEdgeDialog(List<CityNode> nodes, {RoadEdge? existing}) async {
+  Future<void> _showEdgeDialog(
+    List<CityNode> nodes, {
+    RoadEdge? existing,
+  }) async {
     final idCtrl = TextEditingController(text: existing?.id ?? '');
     final nameCtrl = TextEditingController(text: existing?.name ?? '');
     final distCtrl = TextEditingController(
@@ -312,7 +325,9 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
       context: context,
       builder: (ctx) => StatefulBuilder(
         builder: (ctx, setDlg) => AlertDialog(
-          title: Text(existing == null ? 'Nuevo tramo dirigido' : 'Editar ${existing.id}'),
+          title: Text(
+            existing == null ? 'Nuevo tramo dirigido' : 'Editar ${existing.id}',
+          ),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -320,7 +335,9 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                 if (existing == null) ...[
                   TextField(
                     controller: idCtrl,
-                    decoration: const InputDecoration(labelText: 'ID tramo (ej. val_smr_1)'),
+                    decoration: const InputDecoration(
+                      labelText: 'ID tramo (ej. val_smr_1)',
+                    ),
                   ),
                   const SizedBox(height: 8),
                   DropdownButtonFormField<String>(
@@ -346,19 +363,25 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                 ],
                 TextField(
                   controller: nameCtrl,
-                  decoration: const InputDecoration(labelText: 'Nombre del corredor'),
+                  decoration: const InputDecoration(
+                    labelText: 'Nombre del corredor',
+                  ),
                 ),
                 const SizedBox(height: 8),
                 TextField(
                   controller: distCtrl,
                   keyboardType: TextInputType.number,
-                  decoration: const InputDecoration(labelText: 'Distancia (metros)'),
+                  decoration: const InputDecoration(
+                    labelText: 'Distancia (metros)',
+                  ),
                 ),
                 const SizedBox(height: 8),
                 TextField(
                   controller: durCtrl,
                   keyboardType: TextInputType.number,
-                  decoration: const InputDecoration(labelText: 'Duración (segundos)'),
+                  decoration: const InputDecoration(
+                    labelText: 'Duración (segundos)',
+                  ),
                 ),
               ],
             ),
@@ -376,32 +399,32 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                   _snack('Distancia en metros debe ser positiva.');
                   return;
                 }
-                final err = await ref.read(peraControllerProvider.notifier).mutate(
-                  (rev) async {
-                    if (existing == null) {
-                      await ref.read(apiProvider).createEdge({
-                        'id': idCtrl.text.trim(),
-                        'from': fromId,
-                        'to': toId,
-                        'name': nameCtrl.text.trim(),
-                        'corridor_code': 'MANUAL',
-                        'source': 'edicion_manual',
-                        'distance_m': dm,
-                        'duration_s': ds,
-                        'toll_coverage': 'verified',
-                        'active': true,
-                        'expected_revision': rev,
-                      });
-                    } else {
-                      await ref.read(apiProvider).updateEdge(existing.id, {
-                        'name': nameCtrl.text.trim(),
-                        'distance_m': dm,
-                        'duration_s': ds,
-                        'expected_revision': rev,
-                      });
-                    }
-                  },
-                );
+                final err = await ref
+                    .read(peraControllerProvider.notifier)
+                    .mutate((rev) async {
+                      if (existing == null) {
+                        await ref.read(apiProvider).createEdge({
+                          'id': idCtrl.text.trim(),
+                          'from': fromId,
+                          'to': toId,
+                          'name': nameCtrl.text.trim(),
+                          'corridor_code': 'MANUAL',
+                          'source': 'edicion_manual',
+                          'distance_m': dm,
+                          'duration_s': ds,
+                          'toll_coverage': 'verified',
+                          'active': true,
+                          'expected_revision': rev,
+                        });
+                      } else {
+                        await ref.read(apiProvider).updateEdge(existing.id, {
+                          'name': nameCtrl.text.trim(),
+                          'distance_m': dm,
+                          'duration_s': ds,
+                          'expected_revision': rev,
+                        });
+                      }
+                    });
                 if (ctx.mounted) Navigator.pop(ctx);
                 _snack(err ?? 'Tramo guardado en nueva revisión.');
               },
@@ -435,7 +458,9 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
               TextField(
                 controller: cat1Ctrl,
                 keyboardType: TextInputType.number,
-                decoration: const InputDecoration(labelText: 'Tarifa Cat. I (COP)'),
+                decoration: const InputDecoration(
+                  labelText: 'Tarifa Cat. I (COP)',
+                ),
               ),
               SwitchListTile(
                 contentPadding: EdgeInsets.zero,
@@ -457,22 +482,26 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                   _snack('Tarifa inválida.');
                   return;
                 }
-                final updatedTariffs = Map<String, int>.from(toll.tariffsCopCent);
-                updatedTariffs['I'] = cop;
-                final err = await ref.read(peraControllerProvider.notifier).mutate(
-                  (rev) => ref.read(apiProvider).upsertToll(toll.edgeId, {
-                    'passage_id': toll.passageId,
-                    'station_id': toll.stationId,
-                    'name': nameCtrl.text.trim(),
-                    'department': toll.department,
-                    'source': '${toll.source} (editado)',
-                    'lon': toll.lon,
-                    'lat': toll.lat,
-                    'active': active,
-                    'tariffs_cop_cent': updatedTariffs,
-                    'expected_revision': rev,
-                  }),
+                final updatedTariffs = Map<String, int>.from(
+                  toll.tariffsCopCent,
                 );
+                updatedTariffs['I'] = cop;
+                final err = await ref
+                    .read(peraControllerProvider.notifier)
+                    .mutate(
+                      (rev) => ref.read(apiProvider).upsertToll(toll.edgeId, {
+                        'passage_id': toll.passageId,
+                        'station_id': toll.stationId,
+                        'name': nameCtrl.text.trim(),
+                        'department': toll.department,
+                        'source': '${toll.source} (editado)',
+                        'lon': toll.lon,
+                        'lat': toll.lat,
+                        'active': active,
+                        'tariffs_cop_cent': updatedTariffs,
+                        'expected_revision': rev,
+                      }),
+                    );
                 if (ctx.mounted) Navigator.pop(ctx);
                 _snack(err ?? 'Peaje actualizado.');
               },
@@ -489,20 +518,22 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
     final ws = ref.watch(peraControllerProvider);
     final url = ref.watch(apiUrlProvider);
     final q = search.trim().toLowerCase();
+    final h = ws.health;
 
     return ListView(
-      padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
+      padding: const EdgeInsets.fromLTRB(14, 6, 14, 28),
       children: [
         const Text(
           'Gestión y persistencia',
           style: TextStyle(
-            fontSize: 24,
-            fontWeight: FontWeight.w800,
+            fontSize: 22,
+            fontWeight: FontWeight.w900,
             color: PeraColors.ink,
           ),
         ),
         const SizedBox(height: 10),
         SegmentedButton<int>(
+          showSelectedIcon: false,
           segments: const [
             ButtonSegment(value: 0, label: Text('Sesión')),
             ButtonSegment(value: 1, label: Text('Ciudades')),
@@ -518,75 +549,162 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
         const SizedBox(height: 12),
 
         if (subTab == 0) ...[
-          Card(
-            child: Padding(
-              padding: const EdgeInsets.all(14),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  const Text(
-                    'Estado del motor y base SQLite',
-                    style: TextStyle(
-                      fontWeight: FontWeight.w700,
-                      fontSize: 16,
-                      color: PeraColors.ink,
+          // 1. LIVE HEALTH HERO CARD
+          Container(
+            padding: const EdgeInsets.all(16),
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                colors: [PeraColors.ink, Color(0xff194945)],
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+              ),
+              borderRadius: BorderRadius.circular(18),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    Container(
+                      width: 10,
+                      height: 10,
+                      decoration: BoxDecoration(
+                        color: h?.synchronized == true
+                            ? const Color(0xff2dd4bf)
+                            : PeraColors.gold,
+                        shape: BoxShape.circle,
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(
+                        h == null
+                            ? 'Backend desconectado'
+                            : (h.synchronized
+                                  ? 'RAM ↔ SQLite sincronizados'
+                                  : 'Revisión pendiente'),
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.w800,
+                          fontSize: 15,
+                        ),
+                      ),
+                    ),
+                    if (h != null)
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 9,
+                          vertical: 4,
+                        ),
+                        decoration: BoxDecoration(
+                          color: Colors.white.withValues(alpha: 0.14),
+                          borderRadius: BorderRadius.circular(14),
+                        ),
+                        child: Text(
+                          'Rev. #${h.revisionNumber}',
+                          style: const TextStyle(
+                            color: Color(0xff5eead4),
+                            fontSize: 11.5,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ),
+                  ],
+                ),
+                if (h != null) ...[
+                  const SizedBox(height: 6),
+                  Text(
+                    'Dataset: ${h.datasetId} · Motor ${h.engineVersion}',
+                    style: const TextStyle(
+                      color: Color(0xffb8d4cb),
+                      fontSize: 12,
                     ),
                   ),
-                  const SizedBox(height: 6),
-                  if (ws.health != null) ...[
-                    Text('Modo sesión: ${ws.health!.sessionMode}'),
-                    Text('Dataset: ${ws.health!.datasetId}'),
-                    Text(
-                      'Revisión: #${ws.health!.revisionNumber} (${ws.health!.revisionId})',
-                    ),
-                    Text(
-                      'Sincronización RAM ↔ SQLite: ${ws.health!.synchronized ? "OK" : "Desincronizado"}',
-                    ),
-                    Text('Motor C++: ${ws.health!.engineVersion}'),
-                  ] else
-                    const Text('Sin conexión con el servidor.'),
                   const SizedBox(height: 12),
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
+                  Row(
                     children: [
-                      FilledButton.icon(
-                        onPressed: () => _confirmSessionMode(
-                          'national_default',
-                          'Cargar red Colombia (32 capitales)',
-                        ),
-                        icon: const Icon(Icons.public),
-                        label: const Text('Cargar Colombia'),
-                      ),
-                      OutlinedButton.icon(
-                        onPressed: () => _confirmSessionMode(
-                          'empty',
-                          'Iniciar sesión vacía',
-                        ),
-                        icon: const Icon(Icons.delete_sweep_outlined),
-                        label: const Text('Iniciar vacío'),
-                      ),
-                      OutlinedButton.icon(
-                        onPressed: _exportJson,
-                        icon: const Icon(Icons.download_outlined),
-                        label: const Text('Exportar JSON'),
-                      ),
-                      OutlinedButton.icon(
-                        onPressed: _importJsonDialog,
-                        icon: const Icon(Icons.upload_file_outlined),
-                        label: const Text('Importar JSON'),
-                      ),
+                      _HealthBadge('${h.activeNodes}', 'Nodos'),
+                      _HealthBadge('${h.activeEdges}', 'Tramos'),
+                      _HealthBadge('${h.uniqueTollStations}', 'Peajes'),
                     ],
                   ),
                 ],
-              ),
+              ],
             ),
           ),
           const SizedBox(height: 12),
+
+          // 2. 2x2 SESSION & PERSISTENCE ACTION GRID
+          GridView.count(
+            crossAxisCount: 2,
+            shrinkWrap: true,
+            physics: const NeverScrollableScrollPhysics(),
+            crossAxisSpacing: 10,
+            mainAxisSpacing: 10,
+            childAspectRatio: 1.5,
+            children: [
+              _SessionActionCard(
+                icon: Icons.public_rounded,
+                color: PeraColors.teal,
+                title: 'Cargar Colombia',
+                subtitle: '32 capitales y 103 peajes reales',
+                onTap: () => _confirmSessionMode(
+                  'national_default',
+                  'Cargar red Colombia (32 capitales)',
+                ),
+              ),
+              _SessionActionCard(
+                icon: Icons.delete_sweep_rounded,
+                color: PeraColors.gold,
+                title: 'Iniciar vacío',
+                subtitle: 'Sesión limpia sin datos precargados',
+                onTap: () =>
+                    _confirmSessionMode('empty', 'Iniciar sesión vacía'),
+              ),
+              _SessionActionCard(
+                icon: Icons.download_rounded,
+                color: PeraColors.ink,
+                title: 'Exportar JSON',
+                subtitle: 'Copia archivo canónico v1.0',
+                onTap: _exportJson,
+              ),
+              _SessionActionCard(
+                icon: Icons.upload_file_rounded,
+                color: PeraColors.ink,
+                title: 'Importar JSON',
+                subtitle: 'Vista previa y commit atómico',
+                onTap: _importJsonDialog,
+              ),
+            ],
+          ),
+          const SizedBox(height: 12),
+
+          // 3. COMPACT COLLAPSIBLE SERVER CONNECTION CARD
           Card(
-            child: Padding(
-              padding: const EdgeInsets.all(14),
-              child: _ServerUrlEditor(initialUrl: url),
+            clipBehavior: Clip.antiAlias,
+            child: ExpansionTile(
+              leading: const Icon(Icons.dns_outlined, color: PeraColors.teal),
+              title: const Text(
+                'Conexión backend Python',
+                style: TextStyle(
+                  fontWeight: FontWeight.w700,
+                  fontSize: 14,
+                  color: PeraColors.ink,
+                ),
+              ),
+              subtitle: Text(
+                url,
+                style: const TextStyle(
+                  fontSize: 12,
+                  color: PeraColors.inkMuted,
+                ),
+              ),
+              children: [
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(14, 0, 14, 14),
+                  child: _ServerUrlEditor(initialUrl: url),
+                ),
+              ],
             ),
           ),
         ] else ...[
@@ -596,7 +714,7 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                 child: TextField(
                   decoration: const InputDecoration(
                     prefixIcon: Icon(Icons.search),
-                    hintText: 'Filtrar...',
+                    hintText: 'Buscar registro...',
                   ),
                   onChanged: (v) => setState(() => search = v),
                 ),
@@ -607,8 +725,8 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                   onPressed: () => subTab == 1
                       ? _showNodeDialog()
                       : _showEdgeDialog(ws.nodes),
-                  icon: const Icon(Icons.add),
-                  label: const Text('Agregar'),
+                  icon: const Icon(Icons.add, size: 18),
+                  label: const Text('Nuevo'),
                 ),
               ],
             ],
@@ -624,9 +742,28 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
               Card(
                 margin: const EdgeInsets.only(bottom: 8),
                 child: ListTile(
-                  title: Text(n.name),
+                  leading: CircleAvatar(
+                    radius: 18,
+                    backgroundColor: n.isCapital
+                        ? PeraColors.tealSoft
+                        : PeraColors.sage,
+                    child: Icon(
+                      n.isCapital
+                          ? Icons.location_city_rounded
+                          : Icons.call_split_rounded,
+                      size: 18,
+                      color: n.isCapital ? PeraColors.teal : PeraColors.inkSoft,
+                    ),
+                  ),
+                  title: Text(
+                    n.name,
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w700,
+                      fontSize: 14,
+                    ),
+                  ),
                   subtitle: Text(
-                    '${n.department} · ${n.isCapital ? "Capital" : "Empalme"} · (${n.lat.toStringAsFixed(2)}, ${n.lon.toStringAsFixed(2)})',
+                    '${n.department} · ${n.isCapital ? "Capital" : "Empalme"}',
                     style: const TextStyle(fontSize: 12),
                   ),
                   trailing: Row(
@@ -641,26 +778,28 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                           if (err != null) _snack(err);
                         },
                       ),
-                      IconButton(
-                        icon: const Icon(Icons.edit_outlined, size: 20),
-                        onPressed: () => _showNodeDialog(existing: n),
-                      ),
-                      IconButton(
-                        icon: const Icon(
-                          Icons.delete_outline,
-                          size: 20,
-                          color: PeraColors.danger,
-                        ),
-                        onPressed: () async {
-                          final err = await ref
-                              .read(peraControllerProvider.notifier)
-                              .mutate(
-                                (rev) => ref
-                                    .read(apiProvider)
-                                    .deleteNode(n.id, expectedRevision: rev),
-                              );
-                          _snack(err ?? 'Nodo ${n.name} eliminado.');
+                      PopupMenuButton<String>(
+                        onSelected: (act) async {
+                          if (act == 'edit') {
+                            await _showNodeDialog(existing: n);
+                          } else if (act == 'delete') {
+                            final err = await ref
+                                .read(peraControllerProvider.notifier)
+                                .mutate(
+                                  (rev) => ref
+                                      .read(apiProvider)
+                                      .deleteNode(n.id, expectedRevision: rev),
+                                );
+                            _snack(err ?? 'Nodo ${n.name} eliminado.');
+                          }
                         },
+                        itemBuilder: (_) => const [
+                          PopupMenuItem(value: 'edit', child: Text('Editar')),
+                          PopupMenuItem(
+                            value: 'delete',
+                            child: Text('Eliminar'),
+                          ),
+                        ],
                       ),
                     ],
                   ),
@@ -677,9 +816,28 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
               Card(
                 margin: const EdgeInsets.only(bottom: 8),
                 child: ListTile(
-                  title: Text('${e.from} → ${e.to}'),
+                  leading: CircleAvatar(
+                    radius: 18,
+                    backgroundColor: e.active
+                        ? PeraColors.tealSoft
+                        : PeraColors.dangerSoft,
+                    child: Icon(
+                      e.active
+                          ? Icons.alt_route_rounded
+                          : Icons.block_rounded,
+                      size: 18,
+                      color: e.active ? PeraColors.teal : PeraColors.danger,
+                    ),
+                  ),
+                  title: Text(
+                    '${e.from} → ${e.to}',
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w700,
+                      fontSize: 13.5,
+                    ),
+                  ),
                   subtitle: Text(
-                    '${e.name} · ${formatKm(e.distanceM)} · ${formatDuration(e.durationS)} · ${e.tolls.length} peajes',
+                    '${formatKm(e.distanceM)} · ${formatDuration(e.durationS)} · ${e.tolls.length} peajes',
                     style: const TextStyle(fontSize: 12),
                   ),
                   trailing: Row(
@@ -694,26 +852,28 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
                           if (err != null) _snack(err);
                         },
                       ),
-                      IconButton(
-                        icon: const Icon(Icons.edit_outlined, size: 20),
-                        onPressed: () => _showEdgeDialog(ws.nodes, existing: e),
-                      ),
-                      IconButton(
-                        icon: const Icon(
-                          Icons.delete_outline,
-                          size: 20,
-                          color: PeraColors.danger,
-                        ),
-                        onPressed: () async {
-                          final err = await ref
-                              .read(peraControllerProvider.notifier)
-                              .mutate(
-                                (rev) => ref
-                                    .read(apiProvider)
-                                    .deleteEdge(e.id, expectedRevision: rev),
-                              );
-                          _snack(err ?? 'Tramo eliminado.');
+                      PopupMenuButton<String>(
+                        onSelected: (act) async {
+                          if (act == 'edit') {
+                            await _showEdgeDialog(ws.nodes, existing: e);
+                          } else if (act == 'delete') {
+                            final err = await ref
+                                .read(peraControllerProvider.notifier)
+                                .mutate(
+                                  (rev) => ref
+                                      .read(apiProvider)
+                                      .deleteEdge(e.id, expectedRevision: rev),
+                                );
+                            _snack(err ?? 'Tramo eliminado.');
+                          }
                         },
+                        itemBuilder: (_) => const [
+                          PopupMenuItem(value: 'edit', child: Text('Editar')),
+                          PopupMenuItem(
+                            value: 'delete',
+                            child: Text('Eliminar'),
+                          ),
+                        ],
                       ),
                     ],
                   ),
@@ -731,38 +891,50 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
               Card(
                 margin: const EdgeInsets.only(bottom: 8),
                 child: ListTile(
-                  title: Text(t.name),
+                  leading: const CircleAvatar(
+                    radius: 18,
+                    backgroundColor: PeraColors.goldSoft,
+                    child: Icon(
+                      Icons.toll_rounded,
+                      size: 18,
+                      color: PeraColors.gold,
+                    ),
+                  ),
+                  title: Text(
+                    t.name,
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w700,
+                      fontSize: 14,
+                    ),
+                  ),
                   subtitle: Text(
-                    '${t.department} · Cat I: ${formatCop(t.tariffsCopCent['I'])} · ${t.edgeId}',
+                    '${t.department} · ${formatCop(t.tariffsCopCent['I'])} (Cat I)',
                     style: const TextStyle(fontSize: 12),
                   ),
-                  trailing: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      IconButton(
-                        icon: const Icon(Icons.edit_outlined, size: 20),
-                        onPressed: () => _showEditTollDialog(t),
+                  trailing: PopupMenuButton<String>(
+                    onSelected: (act) async {
+                      if (act == 'edit') {
+                        await _showEditTollDialog(t);
+                      } else if (act == 'delete') {
+                        final err = await ref
+                            .read(peraControllerProvider.notifier)
+                            .mutate(
+                              (rev) => ref
+                                  .read(apiProvider)
+                                  .deleteToll(
+                                    t.passageId,
+                                    expectedRevision: rev,
+                                  ),
+                            );
+                        _snack(err ?? 'Paso de peaje eliminado.');
+                      }
+                    },
+                    itemBuilder: (_) => const [
+                      PopupMenuItem(
+                        value: 'edit',
+                        child: Text('Editar tarifa'),
                       ),
-                      IconButton(
-                        icon: const Icon(
-                          Icons.delete_outline,
-                          size: 20,
-                          color: PeraColors.danger,
-                        ),
-                        onPressed: () async {
-                          final err = await ref
-                              .read(peraControllerProvider.notifier)
-                              .mutate(
-                                (rev) => ref
-                                    .read(apiProvider)
-                                    .deleteToll(
-                                      t.passageId,
-                                      expectedRevision: rev,
-                                    ),
-                              );
-                          _snack(err ?? 'Paso de peaje eliminado.');
-                        },
-                      ),
+                      PopupMenuItem(value: 'delete', child: Text('Eliminar')),
                     ],
                   ),
                 ),
@@ -771,6 +943,99 @@ class _ManagementScreenState extends ConsumerState<ManagementScreen> {
       ],
     );
   }
+}
+
+class _HealthBadge extends StatelessWidget {
+  final String value;
+  final String label;
+  const _HealthBadge(this.value, this.label);
+
+  @override
+  Widget build(BuildContext context) => Expanded(
+    child: Container(
+      margin: const EdgeInsets.only(right: 8),
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+      decoration: BoxDecoration(
+        color: Colors.black.withValues(alpha: 0.18),
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            value,
+            style: const TextStyle(
+              color: Colors.white,
+              fontWeight: FontWeight.w800,
+              fontSize: 16,
+            ),
+          ),
+          Text(
+            label,
+            style: const TextStyle(color: Color(0xffa7cfc4), fontSize: 10.5),
+          ),
+        ],
+      ),
+    ),
+  );
+}
+
+class _SessionActionCard extends StatelessWidget {
+  final IconData icon;
+  final Color color;
+  final String title;
+  final String subtitle;
+  final VoidCallback onTap;
+
+  const _SessionActionCard({
+    required this.icon,
+    required this.color,
+    required this.title,
+    required this.subtitle,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) => Card(
+    clipBehavior: Clip.antiAlias,
+    child: InkWell(
+      onTap: onTap,
+      child: Padding(
+        padding: const EdgeInsets.all(12),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Container(
+              padding: const EdgeInsets.all(7),
+              decoration: BoxDecoration(
+                color: color.withValues(alpha: 0.12),
+                borderRadius: BorderRadius.circular(10),
+              ),
+              child: Icon(icon, size: 18, color: color),
+            ),
+            const SizedBox(height: 8),
+            Text(
+              title,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(
+                fontWeight: FontWeight.w800,
+                fontSize: 13.5,
+                color: PeraColors.ink,
+              ),
+            ),
+            Text(
+              subtitle,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(fontSize: 11, color: PeraColors.inkMuted),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
 }
 
 class _ServerUrlEditor extends ConsumerStatefulWidget {
@@ -794,11 +1059,6 @@ class _ServerUrlEditorState extends ConsumerState<_ServerUrlEditor> {
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
-      const Text(
-        'Servidor backend Python (FastAPI)',
-        style: TextStyle(fontWeight: FontWeight.w700, color: PeraColors.ink),
-      ),
-      const SizedBox(height: 6),
       TextField(
         controller: ctrl,
         decoration: const InputDecoration(

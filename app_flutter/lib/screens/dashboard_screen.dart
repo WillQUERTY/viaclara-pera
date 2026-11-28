@@ -17,145 +17,148 @@ class DashboardScreen extends ConsumerWidget {
     return RefreshIndicator(
       onRefresh: () => ref.read(peraControllerProvider.notifier).refreshAll(),
       child: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
+        padding: const EdgeInsets.fromLTRB(14, 6, 14, 28),
         children: [
-          Row(
-            children: [
-              const Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      'Dashboard estadístico',
-                      style: TextStyle(
-                        fontSize: 24,
-                        fontWeight: FontWeight.w800,
-                        color: PeraColors.ink,
-                      ),
-                    ),
-                    Text(
-                      'Estadísticas descriptivas calculadas en Python sobre la revisión activa',
-                      style: TextStyle(fontSize: 12, color: PeraColors.inkSoft),
-                    ),
-                  ],
-                ),
-              ),
-              DropdownButton<String>(
-                value: ws.statsCategory,
-                items: [
-                  for (final c in const ['I', 'II', 'III', 'IV', 'V'])
-                    DropdownMenuItem(value: c, child: Text('Cat. $c')),
-                ],
-                onChanged: (v) {
-                  if (v != null) {
-                    ref
-                        .read(peraControllerProvider.notifier)
-                        .refreshStatistics(v);
-                  }
-                },
-              ),
-            ],
-          ),
-          const SizedBox(height: 12),
           if (stats == null)
             const Center(
               child: Padding(
-                padding: EdgeInsets.all(32),
+                padding: EdgeInsets.all(40),
                 child: CircularProgressIndicator(),
               ),
             )
           else ...[
-            // Top KPI grid
-            GridView.count(
-              crossAxisCount: 2,
-              shrinkWrap: true,
-              physics: const NeverScrollableScrollPhysics(),
-              crossAxisSpacing: 10,
-              mainAxisSpacing: 10,
-              childAspectRatio: 1.9,
-              children: [
-                _StatCard(
-                  'Capitales conectadas',
-                  '${stats.networkSummary['road_connected_capitals'] ?? 0} / ${stats.networkSummary['active_capitals'] ?? 0}',
-                  '${stats.networkSummary['unconnected_capitals'] ?? 0} sin vía terrestre',
-                ),
-                _StatCard(
-                  'Corredores activos',
-                  '${stats.networkSummary['unique_corridors'] ?? 0}',
-                  '${stats.networkSummary['active_edges'] ?? 0} aristas dirigidas',
-                ),
-                _StatCard(
-                  'Peajes únicos reales',
-                  '${stats.networkSummary['unique_toll_stations'] ?? 0}',
-                  'Media Cat. ${stats.category}: ${formatCopDouble(stats.tollStats.mean)}',
-                ),
-                _StatCard(
-                  'Consultas registradas',
-                  '${stats.totalQueries}',
-                  'Rev. ${stats.revisionNumber} · ${stats.networkSummary['weakly_connected_components'] ?? 0} comp.',
-                ),
-              ],
-            ),
-            const SizedBox(height: 14),
+            // 1. HERO NATIONAL COVERAGE CARD
+            _CoverageHeroCard(stats: stats),
+            const SizedBox(height: 10),
 
-            // Histogram 1: Corridor Distances (km)
+            // 2. CATEGORY SEGMENTED FILTER
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 10,
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        const Expanded(
+                          child: Text(
+                            'Categoría tarifaria (estadísticas Python)',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w700,
+                              color: PeraColors.inkSoft,
+                            ),
+                          ),
+                        ),
+                        const SizedBox(width: 8),
+                        Text(
+                          'Rev. #${stats.revisionNumber}',
+                          style: const TextStyle(
+                            fontSize: 11,
+                            fontWeight: FontWeight.w700,
+                            color: PeraColors.teal,
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 8),
+                    SizedBox(
+                      width: double.infinity,
+                      child: SegmentedButton<String>(
+                        showSelectedIcon: false,
+                        segments: const [
+                          ButtonSegment(value: 'I', label: Text('Cat. I')),
+                          ButtonSegment(value: 'II', label: Text('II')),
+                          ButtonSegment(value: 'III', label: Text('III')),
+                          ButtonSegment(value: 'IV', label: Text('IV')),
+                          ButtonSegment(value: 'V', label: Text('V')),
+                        ],
+                        selected: {ws.statsCategory},
+                        onSelectionChanged: (s) => ref
+                            .read(peraControllerProvider.notifier)
+                            .refreshStatistics(s.first),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 12),
+
+            // 3. HISTOGRAM 1: CORRIDOR DISTANCES (km)
             _HistogramCard(
-              title: 'Histograma de distancias por corredor (km)',
+              icon: Icons.straighten_rounded,
+              title: 'Distribución de distancias por corredor',
               dist: stats.distanceStats,
               barColor: PeraColors.teal,
-              summaryLine:
-                  'Min: ${stats.distanceStats.min?.toStringAsFixed(1) ?? '-'} km · '
-                  'Media: ${stats.distanceStats.mean?.toStringAsFixed(1) ?? '-'} km · '
-                  'Mediana: ${stats.distanceStats.median?.toStringAsFixed(1) ?? '-'} km · '
-                  'Max: ${stats.distanceStats.max?.toStringAsFixed(1) ?? '-'} km',
+              formatVal: (v) =>
+                  v == null ? 'N/D' : '${v.toStringAsFixed(1)} km',
+              formatTick: (lbl) => lbl,
             ),
-            const SizedBox(height: 14),
+            const SizedBox(height: 12),
 
-            // Histogram 2: Toll Tariffs (COP)
+            // 4. HISTOGRAM 2: TOLL TARIFFS (COP)
             _HistogramCard(
-              title: 'Histograma de tarifas de peajes · Cat. ${stats.category} (COP)',
+              icon: Icons.toll_rounded,
+              title: 'Distribución de tarifas de peajes · Cat. ${stats.category}',
               dist: stats.tollStats,
               barColor: PeraColors.gold,
-              summaryLine:
-                  'Min: ${formatCopDouble(stats.tollStats.min)} · '
-                  'Media: ${formatCopDouble(stats.tollStats.mean)} · '
-                  'Mediana: ${formatCopDouble(stats.tollStats.median)} · '
-                  'Max: ${formatCopDouble(stats.tollStats.max)}',
+              formatVal: formatCopCompact,
+              formatTick: _compactCopRange,
             ),
-            const SizedBox(height: 14),
+            const SizedBox(height: 12),
 
-            // Bar chart 1: Tolls by Department
+            // 5. RANKED BAR CHART 1: TOLLS BY DEPARTMENT
             Card(
               child: Padding(
                 padding: const EdgeInsets.all(14),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Text(
-                      'Diagrama de barras · Peajes por departamento (Top 10)',
-                      style: TextStyle(
-                        fontWeight: FontWeight.w700,
-                        fontSize: 15,
-                        color: PeraColors.ink,
-                      ),
+                    const Row(
+                      children: [
+                        Icon(
+                          Icons.location_city_rounded,
+                          size: 18,
+                          color: PeraColors.teal,
+                        ),
+                        SizedBox(width: 8),
+                        Expanded(
+                          child: Text(
+                            'Peajes por departamento / administrador',
+                            style: TextStyle(
+                              fontWeight: FontWeight.w800,
+                              fontSize: 15,
+                              color: PeraColors.ink,
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
+                    const SizedBox(height: 2),
                     Text(
                       stats.deptPopulation,
                       style: const TextStyle(
                         fontSize: 11,
-                        color: PeraColors.inkSoft,
+                        color: PeraColors.inkMuted,
                       ),
                     ),
-                    const SizedBox(height: 14),
+                    const SizedBox(height: 12),
                     if (stats.tollsByDepartment.isEmpty)
-                      const Text('Sin datos de peajes en la revisión actual.')
+                      const Text('Sin estaciones registradas en esta revisión.')
                     else
-                      for (final item in stats.tollsByDepartment)
-                        _HorizontalBarRow(
-                          label: item.label,
-                          valueText: '${item.count}',
+                      for (final entry in stats.tollsByDepartment.indexed)
+                        _RankedBarRow(
+                          rank: entry.$1 + 1,
+                          label: entry.$2.label,
+                          valueText: '${entry.$2.count}',
                           fraction:
-                              item.count /
+                              entry.$2.count /
                               (stats.tollsByDepartment.first.count == 0
                                   ? 1
                                   : stats.tollsByDepartment.first.count),
@@ -165,40 +168,55 @@ class DashboardScreen extends ConsumerWidget {
                 ),
               ),
             ),
-            const SizedBox(height: 14),
+            const SizedBox(height: 12),
 
-            // Bar chart 2: Costliest Corridors in Tolls
+            // 6. RANKED BAR CHART 2: COSTLIEST CORRIDORS
             Card(
               child: Padding(
                 padding: const EdgeInsets.all(14),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
-                      'Corredores con mayor cobro de peajes · Cat. ${stats.category}',
-                      style: const TextStyle(
-                        fontWeight: FontWeight.w700,
-                        fontSize: 15,
-                        color: PeraColors.ink,
-                      ),
+                    Row(
+                      children: [
+                        const Icon(
+                          Icons.payments_outlined,
+                          size: 18,
+                          color: PeraColors.gold,
+                        ),
+                        const SizedBox(width: 8),
+                        Expanded(
+                          child: Text(
+                            'Corredores con mayor cobro · Cat. ${stats.category}',
+                            style: const TextStyle(
+                              fontWeight: FontWeight.w800,
+                              fontSize: 15,
+                              color: PeraColors.ink,
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
+                    const SizedBox(height: 2),
                     Text(
                       stats.costliestPopulation,
                       style: const TextStyle(
                         fontSize: 11,
-                        color: PeraColors.inkSoft,
+                        color: PeraColors.inkMuted,
                       ),
                     ),
                     const SizedBox(height: 12),
                     if (stats.costliestCorridors.isEmpty)
                       const Text('Sin corredores con peajes verificados.')
                     else
-                      for (final c in stats.costliestCorridors)
-                        _HorizontalBarRow(
-                          label: '${c.label} (${c.tollsCount} peajes)',
-                          valueText: formatCopDouble(c.tollCop),
+                      for (final entry in stats.costliestCorridors.indexed)
+                        _RankedBarRow(
+                          rank: entry.$1 + 1,
+                          label:
+                              '${entry.$2.label} (${entry.$2.tollsCount} peajes)',
+                          valueText: formatCopDouble(entry.$2.tollCop),
                           fraction:
-                              c.tollCop /
+                              entry.$2.tollCop /
                               (stats.costliestCorridors.first.tollCop <= 0
                                   ? 1
                                   : stats.costliestCorridors.first.tollCop),
@@ -213,42 +231,152 @@ class DashboardScreen extends ConsumerWidget {
       ),
     );
   }
+
+  static String _compactCopRange(String raw) {
+    final parts = raw.split('-');
+    if (parts.length != 2) return raw;
+    final a = double.tryParse(parts[0]);
+    final b = double.tryParse(parts[1]);
+    if (a == null || b == null) return raw;
+    String fmt(double v) =>
+        v >= 1000 ? '${(v / 1000).round()}k' : v.toStringAsFixed(0);
+    return '${fmt(a)}-${fmt(b)}';
+  }
 }
 
-class _StatCard extends StatelessWidget {
-  final String label;
-  final String value;
-  final String sub;
-  const _StatCard(this.label, this.value, this.sub);
+class _CoverageHeroCard extends StatelessWidget {
+  final DashboardStats stats;
+  const _CoverageHeroCard({required this.stats});
 
   @override
-  Widget build(BuildContext context) => Card(
-    child: Padding(
-      padding: const EdgeInsets.all(12),
+  Widget build(BuildContext context) {
+    final activeCaps = (stats.networkSummary['active_capitals'] as num?)?.toInt() ?? 0;
+    final connectedCaps =
+        (stats.networkSummary['road_connected_capitals'] as num?)?.toInt() ?? 0;
+    final unconnected =
+        (stats.networkSummary['unconnected_capitals'] as num?)?.toInt() ?? 0;
+    final corridors =
+        (stats.networkSummary['unique_corridors'] as num?)?.toInt() ?? 0;
+    final tolls =
+        (stats.networkSummary['unique_toll_stations'] as num?)?.toInt() ?? 0;
+    final pct = activeCaps > 0 ? connectedCaps / activeCaps : 0.0;
+
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        gradient: const LinearGradient(
+          colors: [PeraColors.ink, Color(0xff184844)],
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+        ),
+        borderRadius: BorderRadius.circular(18),
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisAlignment: MainAxisAlignment.center,
         children: [
+          Row(
+            children: [
+              const Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Dashboard estadístico',
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontSize: 20,
+                        fontWeight: FontWeight.w900,
+                      ),
+                    ),
+                    Text(
+                      'Cálculo descriptivo en Python · Red vial nacional',
+                      style: TextStyle(color: Color(0xffa7cfc4), fontSize: 11.5),
+                    ),
+                  ],
+                ),
+              ),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                decoration: BoxDecoration(
+                  color: Colors.white.withValues(alpha: 0.14),
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Text(
+                  '${(pct * 100).round()} %',
+                  style: const TextStyle(
+                    color: Color(0xff5eead4),
+                    fontSize: 18,
+                    fontWeight: FontWeight.w900,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 12),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(8),
+            child: LinearProgressIndicator(
+              value: pct.clamp(0.0, 1.0),
+              minHeight: 7,
+              backgroundColor: Colors.white.withValues(alpha: 0.15),
+              valueColor: const AlwaysStoppedAnimation(Color(0xff2dd4bf)),
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            '$connectedCaps de $activeCaps capitales conectadas por carretera · $unconnected insulares/sin vía terrestre',
+            style: const TextStyle(color: Color(0xffcce3dc), fontSize: 11.5),
+          ),
+          const SizedBox(height: 12),
+          Row(
+            children: [
+              _HeroMiniStat('$corridors', 'Corredores'),
+              _HeroMiniStat('$tolls', 'Peajes reales'),
+              _HeroMiniStat(
+                formatCopCompact(stats.tollStats.mean),
+                'Media Cat. ${stats.category}',
+              ),
+              _HeroMiniStat('${stats.totalQueries}', 'Consultas'),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _HeroMiniStat extends StatelessWidget {
+  final String value;
+  final String label;
+  const _HeroMiniStat(this.value, this.label);
+
+  @override
+  Widget build(BuildContext context) => Expanded(
+    child: Container(
+      margin: const EdgeInsets.only(right: 6),
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 8),
+      decoration: BoxDecoration(
+        color: Colors.black.withValues(alpha: 0.18),
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            value,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: const TextStyle(
+              color: Colors.white,
+              fontWeight: FontWeight.w800,
+              fontSize: 14,
+            ),
+          ),
           Text(
             label,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
-            style: const TextStyle(fontSize: 11, color: PeraColors.inkSoft),
-          ),
-          const SizedBox(height: 2),
-          Text(
-            value,
-            style: const TextStyle(
-              fontSize: 20,
-              fontWeight: FontWeight.w800,
-              color: PeraColors.ink,
-            ),
-          ),
-          Text(
-            sub,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: const TextStyle(fontSize: 11, color: PeraColors.teal),
+            style: const TextStyle(color: Color(0xff9ec5ba), fontSize: 10),
           ),
         ],
       ),
@@ -257,50 +385,65 @@ class _StatCard extends StatelessWidget {
 }
 
 class _HistogramCard extends StatelessWidget {
+  final IconData icon;
   final String title;
   final MetricDistribution dist;
   final Color barColor;
-  final String summaryLine;
+  final String Function(double?) formatVal;
+  final String Function(String) formatTick;
 
   const _HistogramCard({
+    required this.icon,
     required this.title,
     required this.dist,
     required this.barColor,
-    required this.summaryLine,
+    required this.formatVal,
+    required this.formatTick,
   });
 
   @override
   Widget build(BuildContext context) {
-    final maxY = dist.histogram.fold<double>(
+    final rawMax = dist.histogram.fold<double>(
       1,
       (prev, b) => b.count > prev ? b.count.toDouble() : prev,
     );
+    final step = (rawMax / 3).ceilToDouble().clamp(1.0, 100.0);
+    final maxY = ((rawMax / step).ceil() * step).toDouble();
     return Card(
       child: Padding(
         padding: const EdgeInsets.all(14),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(
-              title,
-              style: const TextStyle(
-                fontWeight: FontWeight.w700,
-                fontSize: 15,
-                color: PeraColors.ink,
-              ),
+            Row(
+              children: [
+                Icon(icon, size: 18, color: barColor),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    title,
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w800,
+                      fontSize: 15,
+                      color: PeraColors.ink,
+                    ),
+                  ),
+                ),
+              ],
             ),
+            const SizedBox(height: 2),
             Text(
-              '${dist.population} · n=${dist.count} · excluidos null=${dist.excludedNull} · unidad: ${dist.unit}',
-              style: const TextStyle(fontSize: 11, color: PeraColors.inkSoft),
+              '${dist.population} · n=${dist.count} · excluidos null=${dist.excludedNull}',
+              style: const TextStyle(fontSize: 11, color: PeraColors.inkMuted),
             ),
-            const SizedBox(height: 6),
-            Text(
-              summaryLine,
-              style: const TextStyle(
-                fontSize: 12,
-                fontWeight: FontWeight.w600,
-                color: PeraColors.ink,
-              ),
+            const SizedBox(height: 10),
+            Row(
+              children: [
+                _StatPill('Mín', formatVal(dist.min)),
+                _StatPill('Media', formatVal(dist.mean)),
+                _StatPill('Mediana', formatVal(dist.median)),
+                _StatPill('Máx', formatVal(dist.max)),
+              ],
             ),
             const SizedBox(height: 14),
             if (dist.histogram.isEmpty)
@@ -310,14 +453,20 @@ class _HistogramCard extends StatelessWidget {
               )
             else
               SizedBox(
-                height: 170,
+                height: 168,
                 child: BarChart(
                   BarChartData(
-                    maxY: maxY + 1,
+                    maxY: maxY,
                     borderData: FlBorderData(show: false),
-                    gridData: const FlGridData(
+                    gridData: FlGridData(
                       show: true,
                       drawVerticalLine: false,
+                      horizontalInterval: step,
+                      getDrawingHorizontalLine: (_) => const FlLine(
+                        color: PeraColors.border,
+                        strokeWidth: 0.8,
+                        dashArray: [4, 4],
+                      ),
                     ),
                     titlesData: FlTitlesData(
                       topTitles: const AxisTitles(
@@ -330,27 +479,34 @@ class _HistogramCard extends StatelessWidget {
                         sideTitles: SideTitles(
                           showTitles: true,
                           reservedSize: 28,
-                          interval: (maxY / 3).ceilToDouble().clamp(1, 100),
+                          interval: step,
                           getTitlesWidget: (v, _) => Text(
                             v.toInt().toString(),
-                            style: const TextStyle(fontSize: 10),
+                            style: const TextStyle(
+                              fontSize: 10,
+                              color: PeraColors.inkMuted,
+                            ),
                           ),
                         ),
                       ),
                       bottomTitles: AxisTitles(
                         sideTitles: SideTitles(
                           showTitles: true,
-                          reservedSize: 28,
+                          reservedSize: 26,
                           getTitlesWidget: (v, _) {
                             final i = v.toInt();
                             if (i < 0 || i >= dist.histogram.length) {
                               return const SizedBox.shrink();
                             }
                             return Padding(
-                              padding: const EdgeInsets.only(top: 4),
+                              padding: const EdgeInsets.only(top: 5),
                               child: Text(
-                                dist.histogram[i].label,
-                                style: const TextStyle(fontSize: 9),
+                                formatTick(dist.histogram[i].label),
+                                style: const TextStyle(
+                                  fontSize: 9.5,
+                                  fontWeight: FontWeight.w600,
+                                  color: PeraColors.inkSoft,
+                                ),
                               ),
                             );
                           },
@@ -365,9 +521,9 @@ class _HistogramCard extends StatelessWidget {
                             BarChartRodData(
                               toY: entry.$2.count.toDouble(),
                               color: barColor,
-                              width: 22,
+                              width: 24,
                               borderRadius: const BorderRadius.vertical(
-                                top: Radius.circular(6),
+                                top: Radius.circular(7),
                               ),
                             ),
                           ],
@@ -383,13 +539,51 @@ class _HistogramCard extends StatelessWidget {
   }
 }
 
-class _HorizontalBarRow extends StatelessWidget {
+class _StatPill extends StatelessWidget {
+  final String label;
+  final String value;
+  const _StatPill(this.label, this.value);
+
+  @override
+  Widget build(BuildContext context) => Expanded(
+    child: Container(
+      margin: const EdgeInsets.only(right: 6),
+      padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6),
+      decoration: BoxDecoration(
+        color: PeraColors.sage,
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: Column(
+        children: [
+          Text(
+            label,
+            style: const TextStyle(fontSize: 10, color: PeraColors.inkMuted),
+          ),
+          Text(
+            value,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: const TextStyle(
+              fontSize: 11.5,
+              fontWeight: FontWeight.w800,
+              color: PeraColors.ink,
+            ),
+          ),
+        ],
+      ),
+    ),
+  );
+}
+
+class _RankedBarRow extends StatelessWidget {
+  final int rank;
   final String label;
   final String valueText;
   final double fraction;
   final Color color;
 
-  const _HorizontalBarRow({
+  const _RankedBarRow({
+    required this.rank,
     required this.label,
     required this.valueText,
     required this.fraction,
@@ -398,39 +592,69 @@ class _HorizontalBarRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.only(bottom: 8),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+    padding: const EdgeInsets.only(bottom: 10),
+    child: Row(
       children: [
-        Row(
-          children: [
-            Expanded(
-              child: Text(
-                label,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600),
-              ),
+        Container(
+          width: 22,
+          height: 22,
+          alignment: Alignment.center,
+          decoration: BoxDecoration(
+            color: rank <= 3
+                ? color.withValues(alpha: 0.16)
+                : PeraColors.sage,
+            borderRadius: BorderRadius.circular(6),
+          ),
+          child: Text(
+            '$rank',
+            style: TextStyle(
+              fontSize: 11,
+              fontWeight: FontWeight.w800,
+              color: rank <= 3 ? color : PeraColors.inkSoft,
             ),
-            const SizedBox(width: 8),
-            Text(
-              valueText,
-              style: const TextStyle(
-                fontSize: 12,
-                fontWeight: FontWeight.w700,
-                color: PeraColors.ink,
-              ),
-            ),
-          ],
+          ),
         ),
-        const SizedBox(height: 3),
-        ClipRRect(
-          borderRadius: BorderRadius.circular(6),
-          child: LinearProgressIndicator(
-            value: fraction.clamp(0.0, 1.0),
-            minHeight: 8,
-            backgroundColor: PeraColors.sage,
-            valueColor: AlwaysStoppedAnimation(color),
+        const SizedBox(width: 8),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Expanded(
+                    child: Text(
+                      label,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w600,
+                        color: PeraColors.ink,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  Text(
+                    valueText,
+                    style: const TextStyle(
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w800,
+                      color: PeraColors.ink,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 4),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(6),
+                child: LinearProgressIndicator(
+                  value: fraction.clamp(0.0, 1.0),
+                  minHeight: 7,
+                  backgroundColor: PeraColors.sage,
+                  valueColor: AlwaysStoppedAnimation(color),
+                ),
+              ),
+            ],
           ),
         ),
       ],

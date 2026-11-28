@@ -20,9 +20,8 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
   String? originId;
   String? destId;
   String vehicleCategory = 'I';
-  final effCtrl = TextEditingController(text: '12,5');
-  final priceCtrl = TextEditingController(text: '4000');
-  final formKey = GlobalKey<FormState>();
+  int effMPerL = 12500;
+  int priceCentPerL = 400000;
   late final Future<List<Polyline>> nationalRoads;
   bool autoTriggered = false;
 
@@ -36,20 +35,13 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
               .map(
                 (line) => Polyline(
                   points: (line as List).map((p) => lonLatToPoint(p)).toList(),
-                  strokeWidth: 1.4,
+                  strokeWidth: 1.35,
                   color: PeraColors.mapRoad,
                 ),
               )
               .toList(),
         )
         .catchError((_) => <Polyline>[]);
-  }
-
-  @override
-  void dispose() {
-    effCtrl.dispose();
-    priceCtrl.dispose();
-    super.dispose();
   }
 
   void _syncDefaults(List<CityNode> capitals) {
@@ -71,18 +63,13 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
 
   Future<void> _calculate() async {
     if (originId == null || destId == null) return;
-    if (!formKey.currentState!.validate()) return;
-    FocusScope.of(context).unfocus();
-    final eff = parseScaledDecimal(effCtrl.text, 3, 100, 1000000);
-    final price = parseScaledDecimal(priceCtrl.text, 2, 1, 10000000);
-    if (eff == null || price == null) return;
     await ref
         .read(peraControllerProvider.notifier)
         .compare(
           origin: originId!,
           destination: destId!,
-          efficiencyMPerL: eff,
-          priceCentPerL: price,
+          efficiencyMPerL: effMPerL,
+          priceCentPerL: priceCentPerL,
           vehicleCategory: vehicleCategory,
           includeTrace: true,
         );
@@ -94,10 +81,10 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
       isScrollControlled: true,
       backgroundColor: PeraColors.paper,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(22)),
       ),
       builder: (_) => _CityPickerSheet(
-        title: isOrigin ? 'Seleccionar origen' : 'Seleccionar destino',
+        title: isOrigin ? 'Ciudad de origen' : 'Ciudad de destino',
         capitals: capitals,
         selectedId: isOrigin ? originId : destId,
       ),
@@ -110,7 +97,147 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
           destId = chosen.id;
         }
       });
+      await _calculate();
     }
+  }
+
+  Future<void> _editVehicleSheet() async {
+    final effCtrl = TextEditingController(
+      text: (effMPerL / 1000.0)
+          .toStringAsFixed(effMPerL % 1000 == 0 ? 0 : 1)
+          .replaceAll('.', ','),
+    );
+    final priceCtrl = TextEditingController(
+      text: (priceCentPerL / 100.0).toStringAsFixed(0),
+    );
+    final key = GlobalKey<FormState>();
+    String cat = vehicleCategory;
+
+    final saved = await showModalBottomSheet<bool>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: PeraColors.paper,
+      shape: const RoundedRectangleBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(22)),
+      ),
+      builder: (ctx) => StatefulBuilder(
+        builder: (ctx, setSheet) => Padding(
+          padding: EdgeInsets.fromLTRB(
+            18,
+            18,
+            18,
+            MediaQuery.of(ctx).viewInsets.bottom + 24,
+          ),
+          child: Form(
+            key: key,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                const Text(
+                  'Perfil del vehículo y combustible',
+                  style: TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.w800,
+                    color: PeraColors.ink,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                const Text(
+                  'C++ calcula combustible por arista con redondeo entero exacto al centavo.',
+                  style: TextStyle(fontSize: 12, color: PeraColors.inkSoft),
+                ),
+                const SizedBox(height: 14),
+                Row(
+                  children: [
+                    Expanded(
+                      child: TextFormField(
+                        controller: effCtrl,
+                        keyboardType: const TextInputType.numberWithOptions(
+                          decimal: true,
+                        ),
+                        decoration: const InputDecoration(
+                          labelText: 'Rendimiento (km/L)',
+                          hintText: '12,5',
+                        ),
+                        validator: (v) =>
+                            parseScaledDecimal(v ?? '', 3, 100, 1000000) == null
+                            ? '0,1 a 1000'
+                            : null,
+                      ),
+                    ),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: TextFormField(
+                        controller: priceCtrl,
+                        keyboardType: const TextInputType.numberWithOptions(
+                          decimal: true,
+                        ),
+                        decoration: const InputDecoration(
+                          labelText: 'Precio (COP/L)',
+                          hintText: '4000',
+                        ),
+                        validator: (v) =>
+                            parseScaledDecimal(v ?? '', 2, 1, 10000000) == null
+                            ? '0,01 a 100000'
+                            : null,
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 12),
+                const Text(
+                  'Categoría tarifaria de peaje',
+                  style: TextStyle(
+                    fontSize: 12,
+                    fontWeight: FontWeight.w700,
+                    color: PeraColors.inkSoft,
+                  ),
+                ),
+                const SizedBox(height: 6),
+                SegmentedButton<String>(
+                  showSelectedIcon: false,
+                  segments: const [
+                    ButtonSegment(value: 'I', label: Text('I')),
+                    ButtonSegment(value: 'II', label: Text('II')),
+                    ButtonSegment(value: 'III', label: Text('III')),
+                    ButtonSegment(value: 'IV', label: Text('IV')),
+                    ButtonSegment(value: 'V', label: Text('V')),
+                  ],
+                  selected: {cat},
+                  onSelectionChanged: (s) => setSheet(() => cat = s.first),
+                ),
+                const SizedBox(height: 16),
+                FilledButton.icon(
+                  onPressed: () {
+                    if (!key.currentState!.validate()) return;
+                    final e = parseScaledDecimal(effCtrl.text, 3, 100, 1000000);
+                    final p = parseScaledDecimal(
+                      priceCtrl.text,
+                      2,
+                      1,
+                      10000000,
+                    );
+                    if (e == null || p == null) return;
+                    setState(() {
+                      effMPerL = e;
+                      priceCentPerL = p;
+                      vehicleCategory = cat;
+                    });
+                    Navigator.pop(ctx, true);
+                  },
+                  icon: const Icon(Icons.check_rounded),
+                  label: const Text('Aplicar y recalcular'),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+    effCtrl.dispose();
+    priceCtrl.dispose();
+    if (saved == true) await _calculate();
   }
 
   void _applyPreset(String o, String d) {
@@ -127,7 +254,7 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
       isScrollControlled: true,
       backgroundColor: PeraColors.paper,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(22)),
       ),
       builder: (_) => const _PilotCordialidadSheet(),
     );
@@ -161,58 +288,45 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
     final cmp = ws.activeComparison;
     final activeOutcome = cmp?.byCriterion(ws.selectedCriterion);
 
-    return ListView(
-      padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
-      children: [
-        // Quick presets + OSM Forensic Pilot launcher
-        Row(
-          children: [
-            const Expanded(
-              child: Text(
-                'Planificador de rutas',
-                style: TextStyle(
-                  fontSize: 24,
-                  fontWeight: FontWeight.w800,
-                  color: PeraColors.ink,
-                ),
-              ),
-            ),
-            OutlinedButton.icon(
-              onPressed: _openPilotOsmModal,
-              icon: const Icon(Icons.verified_outlined, size: 16),
-              label: const Text('Piloto OSM'),
-              style: OutlinedButton.styleFrom(
-                foregroundColor: PeraColors.teal,
-                side: const BorderSide(color: PeraColors.teal),
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-              ),
-            ),
-          ],
-        ),
-        const SizedBox(height: 8),
-
-        // Empty session state (F01 / T18)
-        if (ws.health != null && ws.health!.activeNodes == 0)
-          Card(
-            color: PeraColors.goldSoft,
+    if (ws.health != null && ws.health!.activeNodes == 0) {
+      return Padding(
+        padding: const EdgeInsets.all(20),
+        child: Center(
+          child: Card(
+            color: PeraColors.surface,
             child: Padding(
-              padding: const EdgeInsets.all(16),
+              padding: const EdgeInsets.all(22),
               child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
                 children: [
+                  Container(
+                    padding: const EdgeInsets.all(14),
+                    decoration: const BoxDecoration(
+                      color: PeraColors.goldSoft,
+                      shape: BoxShape.circle,
+                    ),
+                    child: const Icon(
+                      Icons.explore_off_outlined,
+                      size: 32,
+                      color: PeraColors.gold,
+                    ),
+                  ),
+                  const SizedBox(height: 14),
                   const Text(
-                    'Sesión iniciada vacía (sin datos precargados)',
+                    'Sesión iniciada vacía',
                     style: TextStyle(
-                      fontWeight: FontWeight.w700,
+                      fontWeight: FontWeight.w800,
                       color: PeraColors.ink,
-                      fontSize: 16,
+                      fontSize: 18,
                     ),
                   ),
                   const SizedBox(height: 6),
                   const Text(
-                    'Carga la red nacional de 32 capitales o agrega tus propias ciudades y rutas en la pestaña Gestión.',
+                    'No se precargó ningún dataset automáticamente. Carga la red de 32 capitales o crea tus propias rutas en Gestión.',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(color: PeraColors.inkSoft, fontSize: 13),
                   ),
-                  const SizedBox(height: 12),
+                  const SizedBox(height: 16),
                   FilledButton.icon(
                     onPressed: () => ref
                         .read(peraControllerProvider.notifier)
@@ -223,191 +337,171 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                 ],
               ),
             ),
-          )
-        else ...[
-          // Quick showcase chips
-          SingleChildScrollView(
-            scrollDirection: Axis.horizontal,
-            child: Row(
-              children: [
-                if (capitals.any((c) => c.id == 'valledupar') &&
-                    capitals.any((c) => c.id == 'barranquilla'))
-                  Padding(
-                    padding: const EdgeInsets.only(right: 8),
-                    child: ActionChip(
-                      label: const Text('Valledupar → Barranquilla'),
-                      onPressed: () =>
-                          _applyPreset('valledupar', 'barranquilla'),
-                    ),
-                  ),
-                if (capitals.any((c) => c.id == 'cartagena') &&
-                    capitals.any((c) => c.id == 'barranquilla'))
-                  Padding(
-                    padding: const EdgeInsets.only(right: 8),
-                    child: ActionChip(
-                      label: const Text('Cartagena → Barranquilla'),
-                      onPressed: () =>
-                          _applyPreset('cartagena', 'barranquilla'),
-                    ),
-                  ),
-                if (capitals.any((c) => c.id == 'bogota') &&
-                    capitals.any((c) => c.id == 'medellin'))
-                  Padding(
-                    padding: const EdgeInsets.only(right: 8),
-                    child: ActionChip(
-                      label: const Text('Bogotá → Medellín'),
-                      onPressed: () => _applyPreset('bogota', 'medellin'),
-                    ),
-                  ),
-                if (capitals.any((c) => c.id == 'bogota') &&
-                    capitals.any((c) => c.id == 'leticia'))
-                  ActionChip(
-                    label: const Text('Bogotá → Leticia (sin vía)'),
-                    onPressed: () => _applyPreset('bogota', 'leticia'),
-                  ),
-              ],
-            ),
           ),
-          const SizedBox(height: 10),
+        ),
+      );
+    }
 
-          // Origin / Destination + Vehicle Profile Card
-          Card(
-            child: Padding(
-              padding: const EdgeInsets.all(14),
-              child: Form(
-                key: formKey,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
+    final effLabel = (effMPerL / 1000.0)
+        .toStringAsFixed(effMPerL % 1000 == 0 ? 0 : 1)
+        .replaceAll('.', ',');
+
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(14, 6, 14, 28),
+      children: [
+        // 1. COMPACT ROUTE & VEHICLE HEADER (takes <125px so Map is hero above the fold!)
+        Card(
+          child: Padding(
+            padding: const EdgeInsets.all(10),
+            child: Column(
+              children: [
+                Row(
                   children: [
-                    Row(
-                      children: [
-                        Expanded(
-                          child: _CitySelectorTile(
-                            label: 'Origen',
-                            node: originNode,
-                            onTap: () => _pickCity(true, capitals),
-                          ),
-                        ),
-                        IconButton(
-                          tooltip: 'Invertir origen y destino',
-                          onPressed: () {
-                            setState(() {
-                              final tmp = originId;
-                              originId = destId;
-                              destId = tmp;
-                            });
-                          },
-                          icon: const Icon(
-                            Icons.swap_horiz_rounded,
-                            color: PeraColors.teal,
-                          ),
-                        ),
-                        Expanded(
-                          child: _CitySelectorTile(
-                            label: 'Destino',
-                            node: destNode,
-                            onTap: () => _pickCity(false, capitals),
-                          ),
-                        ),
-                      ],
+                    Expanded(
+                      child: _CompactCityButton(
+                        dotColor: PeraColors.teal,
+                        label: 'Origen',
+                        node: originNode,
+                        onTap: () => _pickCity(true, capitals),
+                      ),
                     ),
-                    const SizedBox(height: 12),
-                    Row(
-                      children: [
-                        Expanded(
-                          child: TextFormField(
-                            controller: effCtrl,
-                            keyboardType: const TextInputType.numberWithOptions(
-                              decimal: true,
-                            ),
-                            decoration: const InputDecoration(
-                              labelText: 'Rendimiento (km/L)',
-                              hintText: '12,5',
-                            ),
-                            validator: (v) =>
-                                parseScaledDecimal(v ?? '', 3, 100, 1000000) ==
-                                    null
-                                ? '0,1 a 1000 km/L'
-                                : null,
-                          ),
+                    Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 4),
+                      child: IconButton.filledTonal(
+                        visualDensity: VisualDensity.compact,
+                        tooltip: 'Invertir ciudades',
+                        onPressed: () {
+                          setState(() {
+                            final tmp = originId;
+                            originId = destId;
+                            destId = tmp;
+                          });
+                          _calculate();
+                        },
+                        icon: const Icon(
+                          Icons.swap_horiz_rounded,
+                          size: 18,
+                          color: PeraColors.teal,
                         ),
-                        const SizedBox(width: 10),
-                        Expanded(
-                          child: TextFormField(
-                            controller: priceCtrl,
-                            keyboardType: const TextInputType.numberWithOptions(
-                              decimal: true,
-                            ),
-                            decoration: const InputDecoration(
-                              labelText: 'Combustible (COP/L)',
-                              hintText: '4000',
-                            ),
-                            validator: (v) =>
-                                parseScaledDecimal(v ?? '', 2, 1, 10000000) ==
-                                    null
-                                ? '0,01 a 100000'
-                                : null,
-                          ),
-                        ),
-                      ],
+                      ),
                     ),
-                    const SizedBox(height: 10),
-                    Row(
-                      children: [
-                        const Text(
-                          'Categoría peaje:',
-                          style: TextStyle(
-                            fontSize: 13,
-                            fontWeight: FontWeight.w600,
-                            color: PeraColors.inkSoft,
-                          ),
-                        ),
-                        const SizedBox(width: 8),
-                        Expanded(
-                          child: Wrap(
-                            spacing: 6,
-                            children: [
-                              for (final cat in ['I', 'II', 'III', 'IV', 'V'])
-                                ChoiceChip(
-                                  label: Text(cat),
-                                  selected: vehicleCategory == cat,
-                                  visualDensity: VisualDensity.compact,
-                                  onSelected: (_) =>
-                                      setState(() => vehicleCategory = cat),
-                                ),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
-                    const SizedBox(height: 12),
-                    FilledButton.icon(
-                      onPressed: ws.loading ? null : _calculate,
-                      icon: ws.loading
-                          ? const SizedBox(
-                              width: 16,
-                              height: 16,
-                              child: CircularProgressIndicator(
-                                strokeWidth: 2,
-                                color: Colors.white,
-                              ),
-                            )
-                          : const Icon(Icons.alt_route_rounded),
-                      label: const Text('Comparar rutas en motor C++'),
+                    Expanded(
+                      child: _CompactCityButton(
+                        dotColor: PeraColors.gold,
+                        label: 'Destino',
+                        node: destNode,
+                        onTap: () => _pickCity(false, capitals),
+                      ),
                     ),
                   ],
                 ),
-              ),
+                const SizedBox(height: 8),
+                // Compact vehicle summary strip -> opens modal sheet to edit
+                InkWell(
+                  onTap: _editVehicleSheet,
+                  borderRadius: BorderRadius.circular(10),
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 10,
+                      vertical: 8,
+                    ),
+                    decoration: BoxDecoration(
+                      color: PeraColors.sage,
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    child: Row(
+                      children: [
+                        const Icon(
+                          Icons.directions_car_rounded,
+                          size: 16,
+                          color: PeraColors.teal,
+                        ),
+                        const SizedBox(width: 8),
+                        Expanded(
+                          child: Text(
+                            'Cat. $vehicleCategory · $effLabel km/L · ${formatCop(priceCentPerL)}/L',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w700,
+                              color: PeraColors.ink,
+                            ),
+                          ),
+                        ),
+                        const Text(
+                          'Editar',
+                          style: TextStyle(
+                            fontSize: 12,
+                            fontWeight: FontWeight.w700,
+                            color: PeraColors.teal,
+                          ),
+                        ),
+                        const Icon(
+                          Icons.chevron_right_rounded,
+                          size: 16,
+                          color: PeraColors.teal,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ],
             ),
           ),
-        ],
+        ),
+        const SizedBox(height: 8),
+
+        // 2. QUICK PRESET CORRIDORS + PILOTO OSM PILL
+        SizedBox(
+          height: 36,
+          child: ListView(
+            scrollDirection: Axis.horizontal,
+            children: [
+              _MiniActionPill(
+                icon: Icons.verified_outlined,
+                label: 'Piloto OSM',
+                accent: true,
+                onTap: _openPilotOsmModal,
+              ),
+              if (capitals.any((c) => c.id == 'valledupar') &&
+                  capitals.any((c) => c.id == 'barranquilla'))
+                _MiniActionPill(
+                  label: 'Valledupar → B/quilla',
+                  selected: originId == 'valledupar' && destId == 'barranquilla',
+                  onTap: () => _applyPreset('valledupar', 'barranquilla'),
+                ),
+              if (capitals.any((c) => c.id == 'cartagena') &&
+                  capitals.any((c) => c.id == 'barranquilla'))
+                _MiniActionPill(
+                  label: 'Cartagena → B/quilla',
+                  selected: originId == 'cartagena' && destId == 'barranquilla',
+                  onTap: () => _applyPreset('cartagena', 'barranquilla'),
+                ),
+              if (capitals.any((c) => c.id == 'bogota') &&
+                  capitals.any((c) => c.id == 'medellin'))
+                _MiniActionPill(
+                  label: 'Bogotá → Medellín',
+                  selected: originId == 'bogota' && destId == 'medellin',
+                  onTap: () => _applyPreset('bogota', 'medellin'),
+                ),
+              if (capitals.any((c) => c.id == 'bogota') &&
+                  capitals.any((c) => c.id == 'leticia'))
+                _MiniActionPill(
+                  label: 'Bogotá → Leticia',
+                  selected: originId == 'bogota' && destId == 'leticia',
+                  onTap: () => _applyPreset('bogota', 'leticia'),
+                ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 10),
 
         if (ws.error != null) ...[
-          const SizedBox(height: 12),
           Card(
             color: PeraColors.dangerSoft,
             child: Padding(
-              padding: const EdgeInsets.all(14),
+              padding: const EdgeInsets.all(12),
               child: Row(
                 children: [
                   const Icon(Icons.wifi_off_rounded, color: PeraColors.danger),
@@ -415,7 +509,10 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                   Expanded(
                     child: Text(
                       ws.error!,
-                      style: const TextStyle(color: PeraColors.danger),
+                      style: const TextStyle(
+                        color: PeraColors.danger,
+                        fontSize: 12,
+                      ),
                     ),
                   ),
                   TextButton(
@@ -427,66 +524,184 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
               ),
             ),
           ),
+          const SizedBox(height: 10),
         ],
 
+        // 3. HERO INTERACTIVE MAP RIGHT ABOVE THE FOLD!
         if (cmp != null && activeOutcome != null) ...[
-          const SizedBox(height: 14),
-          if (cmp.isSavedSnapshot)
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-              margin: const EdgeInsets.only(bottom: 10),
-              decoration: BoxDecoration(
-                color: PeraColors.goldSoft,
-                borderRadius: BorderRadius.circular(10),
-              ),
-              child: Text(
-                'Resultado guardado · Rev. ${cmp.revisionNumber} · ${cmp.calculatedAt.substring(0, 16).replaceAll('T', ' ')} UTC',
-                style: const TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w600,
-                  color: PeraColors.gold,
-                ),
-              ),
-            ),
-
-          // Multi-criterion comparison selector (3 projections + time + total cost)
-          Text(
-            '${cmp.origin.name} → ${cmp.destination.name}',
-            style: const TextStyle(
-              fontSize: 19,
-              fontWeight: FontWeight.w800,
-              color: PeraColors.ink,
-            ),
-          ),
-          Text(
-            cmp.distinctRouteCount > 1
-                ? 'Se encontraron ${cmp.distinctRouteCount} rutas alternativas según el criterio elegido · Rev. ${cmp.revisionNumber}'
-                : (activeOutcome.hasPath
-                      ? 'Los criterios activos convergen en el mismo recorrido · Rev. ${cmp.revisionNumber}'
-                      : 'Estado: ${statusLabel(activeOutcome.status)} · Rev. ${cmp.revisionNumber}'),
-            style: const TextStyle(fontSize: 12, color: PeraColors.inkSoft),
-          ),
-          const SizedBox(height: 10),
-          SingleChildScrollView(
-            scrollDirection: Axis.horizontal,
-            child: Row(
+          if (activeOutcome.hasPath) ...[
+            Stack(
               children: [
-                for (final r in cmp.results)
-                  Padding(
-                    padding: const EdgeInsets.only(right: 8),
-                    child: ChoiceChip(
-                      selected: ws.selectedCriterion == r.criterion,
-                      label: Text(_criterionChipText(r)),
-                      onSelected: (_) => ref
-                          .read(peraControllerProvider.notifier)
-                          .selectCriterion(r.criterion),
+                SizedBox(
+                  height: 270,
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(18),
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        border: Border.all(color: PeraColors.border),
+                        borderRadius: BorderRadius.circular(18),
+                      ),
+                      child: _RouteMapView(
+                        backgroundRoads: nationalRoads,
+                        comparison: cmp,
+                        activeOutcome: activeOutcome,
+                      ),
+                    ),
+                  ),
+                ),
+                // Top-left floating route badge
+                Positioned(
+                  top: 10,
+                  left: 10,
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 10,
+                      vertical: 5,
+                    ),
+                    decoration: BoxDecoration(
+                      color: PeraColors.ink.withValues(alpha: 0.9),
+                      borderRadius: BorderRadius.circular(20),
+                    ),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        const Icon(
+                          Icons.memory_rounded,
+                          size: 13,
+                          color: Color(0xff5eead4),
+                        ),
+                        const SizedBox(width: 5),
+                        Text(
+                          cmp.distinctRouteCount > 1
+                              ? '${cmp.distinctRouteCount} rutas halladas · C++ (${activeOutcome.settledStates} est.)'
+                              : 'C++ · ${activeOutcome.settledStates} estados',
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontSize: 11,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+                if (ws.loading)
+                  const Positioned(
+                    top: 10,
+                    right: 10,
+                    child: CircleAvatar(
+                      radius: 14,
+                      backgroundColor: Colors.white,
+                      child: SizedBox(
+                        width: 14,
+                        height: 14,
+                        child: CircularProgressIndicator(strokeWidth: 2),
+                      ),
                     ),
                   ),
               ],
             ),
-          ),
-          const SizedBox(height: 12),
+            const SizedBox(height: 10),
+          ],
 
+          // 4. CRITERION COMPARISON STRIP (badges alternative routes!)
+          SizedBox(
+            height: 62,
+            child: ListView.separated(
+              scrollDirection: Axis.horizontal,
+              itemCount: cmp.results.length,
+              separatorBuilder: (_, _) => const SizedBox(width: 8),
+              itemBuilder: (_, idx) {
+                final r = cmp.results[idx];
+                final isSelected = ws.selectedCriterion == r.criterion;
+                final primaryEdges =
+                    cmp.byCriterion('total_cost')?.edgeIds.join(',') ?? '';
+                final isAlternative =
+                    r.hasPath &&
+                    primaryEdges.isNotEmpty &&
+                    r.edgeIds.join(',') != primaryEdges;
+                return InkWell(
+                  onTap: () => ref
+                      .read(peraControllerProvider.notifier)
+                      .selectCriterion(r.criterion),
+                  borderRadius: BorderRadius.circular(14),
+                  child: AnimatedContainer(
+                    duration: const Duration(milliseconds: 160),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 12,
+                      vertical: 8,
+                    ),
+                    decoration: BoxDecoration(
+                      color: isSelected ? PeraColors.ink : PeraColors.surface,
+                      borderRadius: BorderRadius.circular(14),
+                      border: Border.all(
+                        color: isSelected
+                            ? PeraColors.ink
+                            : (isAlternative
+                                  ? PeraColors.gold
+                                  : PeraColors.border),
+                        width: isAlternative && !isSelected ? 1.5 : 1,
+                      ),
+                    ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text(
+                              criterionLabel(r.criterion),
+                              style: TextStyle(
+                                fontSize: 11,
+                                fontWeight: FontWeight.w600,
+                                color: isSelected
+                                    ? const Color(0xffb8d4cb)
+                                    : PeraColors.inkSoft,
+                              ),
+                            ),
+                            if (isAlternative) ...[
+                              const SizedBox(width: 5),
+                              Container(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 5,
+                                  vertical: 1,
+                                ),
+                                decoration: BoxDecoration(
+                                  color: PeraColors.gold,
+                                  borderRadius: BorderRadius.circular(6),
+                                ),
+                                child: const Text(
+                                  'Alterna',
+                                  style: TextStyle(
+                                    color: Colors.white,
+                                    fontSize: 9,
+                                    fontWeight: FontWeight.w700,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ],
+                        ),
+                        const SizedBox(height: 2),
+                        Text(
+                          _criterionMetricText(r),
+                          style: TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w800,
+                            color: isSelected ? Colors.white : PeraColors.ink,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                );
+              },
+            ),
+          ),
+          const SizedBox(height: 10),
+
+          // 5. HERO TOTAL & METRICS OR HONEST NO_ROUTE BANNER
           if (!activeOutcome.hasPath)
             Card(
               color: PeraColors.goldSoft,
@@ -497,20 +712,28 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
                   children: [
                     Row(
                       children: [
-                        const Icon(Icons.info_outline, color: PeraColors.gold),
+                        const Icon(
+                          Icons.directions_boat_outlined,
+                          color: PeraColors.gold,
+                        ),
                         const SizedBox(width: 8),
-                        Text(
-                          statusLabel(activeOutcome.status),
-                          style: const TextStyle(
-                            fontWeight: FontWeight.w700,
-                            color: PeraColors.ink,
-                            fontSize: 16,
+                        Expanded(
+                          child: Text(
+                            '${cmp.origin.name} → ${cmp.destination.name} · ${statusLabel(activeOutcome.status)}',
+                            style: const TextStyle(
+                              fontWeight: FontWeight.w800,
+                              color: PeraColors.ink,
+                              fontSize: 15,
+                            ),
                           ),
                         ),
                       ],
                     ),
                     const SizedBox(height: 6),
-                    Text(activeOutcome.message),
+                    Text(
+                      activeOutcome.message,
+                      style: const TextStyle(fontSize: 13),
+                    ),
                     for (final w in activeOutcome.warnings)
                       Padding(
                         padding: const EdgeInsets.only(top: 4),
@@ -524,247 +747,222 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
               ),
             )
           else ...[
-            // Primary KPI summary card
+            if (cmp.isSavedSnapshot)
+              Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 6,
+                ),
+                margin: const EdgeInsets.only(bottom: 8),
+                decoration: BoxDecoration(
+                  color: PeraColors.goldSoft,
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: Text(
+                  'Resultado guardado · Rev. ${cmp.revisionNumber} · ${cmp.calculatedAt.substring(0, 16).replaceAll('T', ' ')} UTC',
+                  style: const TextStyle(
+                    fontSize: 11,
+                    fontWeight: FontWeight.w700,
+                    color: PeraColors.gold,
+                  ),
+                ),
+              ),
+
+            // Refined dark emerald KPI card
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
-                color: PeraColors.ink,
-                borderRadius: BorderRadius.circular(16),
+                gradient: const LinearGradient(
+                  colors: [PeraColors.ink, Color(0xff194945)],
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                ),
+                borderRadius: BorderRadius.circular(18),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       Expanded(
-                        child: Text(
-                          '${criterionLabel(activeOutcome.criterion)} · Cat. ${cmp.vehicleCategory}',
-                          overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(
-                            color: Color(0xffb8d4cb),
-                            fontSize: 13,
-                          ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              '${criterionLabel(activeOutcome.criterion)} · Cat. ${cmp.vehicleCategory}',
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                color: Color(0xffa7cfc4),
+                                fontSize: 12,
+                                fontWeight: FontWeight.w600,
+                              ),
+                            ),
+                            const SizedBox(height: 2),
+                            Text(
+                              formatCop(activeOutcome.totalCostCent),
+                              style: const TextStyle(
+                                color: Colors.white,
+                                fontSize: 28,
+                                fontWeight: FontWeight.w900,
+                                letterSpacing: -0.5,
+                              ),
+                            ),
+                          ],
                         ),
                       ),
-                      const SizedBox(width: 8),
                       Container(
                         padding: const EdgeInsets.symmetric(
-                          horizontal: 8,
-                          vertical: 3,
+                          horizontal: 10,
+                          vertical: 6,
                         ),
                         decoration: BoxDecoration(
-                          color: Colors.white.withValues(alpha: 0.14),
-                          borderRadius: BorderRadius.circular(20),
+                          color: Colors.white.withValues(alpha: 0.12),
+                          borderRadius: BorderRadius.circular(12),
                         ),
-                        child: Text(
-                          'C++ · ${activeOutcome.settledStates} estados',
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontSize: 11,
-                          ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.end,
+                          children: [
+                            Text(
+                              formatKm(activeOutcome.distanceM),
+                              style: const TextStyle(
+                                color: Colors.white,
+                                fontWeight: FontWeight.w800,
+                                fontSize: 14,
+                              ),
+                            ),
+                            Text(
+                              formatDuration(activeOutcome.durationS),
+                              style: const TextStyle(
+                                color: Color(0xffb8d4cb),
+                                fontSize: 11,
+                              ),
+                            ),
+                          ],
                         ),
                       ),
                     ],
-                  ),
-                  const SizedBox(height: 6),
-                  Text(
-                    formatCop(activeOutcome.totalCostCent),
-                    style: const TextStyle(
-                      color: Colors.white,
-                      fontSize: 28,
-                      fontWeight: FontWeight.w800,
-                    ),
                   ),
                   const SizedBox(height: 12),
-                  Row(
-                    children: [
-                      _KpiCol('Distancia', formatKm(activeOutcome.distanceM)),
-                      _KpiCol('Tiempo', formatDuration(activeOutcome.durationS)),
-                      _KpiCol(
-                        'Combustible',
-                        '${activeOutcome.fuelLiters?.toStringAsFixed(1).replaceAll('.', ',') ?? '-'} L\n${formatCop(activeOutcome.fuelCostCent)}',
-                      ),
-                      _KpiCol(
-                        'Peajes (${activeOutcome.chargedTolls.length})',
-                        formatCop(activeOutcome.tollCostCent),
-                      ),
-                    ],
+                  Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 12,
+                      vertical: 10,
+                    ),
+                    decoration: BoxDecoration(
+                      color: Colors.black.withValues(alpha: 0.18),
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: Row(
+                      children: [
+                        Expanded(
+                          child: _InlineMetric(
+                            icon: Icons.local_gas_station_rounded,
+                            label:
+                                'Combustible (${activeOutcome.fuelLiters?.toStringAsFixed(1).replaceAll('.', ',') ?? '-'} L)',
+                            value: formatCop(activeOutcome.fuelCostCent),
+                          ),
+                        ),
+                        Container(
+                          width: 1,
+                          height: 28,
+                          color: Colors.white.withValues(alpha: 0.16),
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: _InlineMetric(
+                            icon: Icons.toll_rounded,
+                            label:
+                                'Peajes (${activeOutcome.chargedTolls.length} cobros)',
+                            value: formatCop(activeOutcome.tollCostCent),
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
                 ],
               ),
             ),
             const SizedBox(height: 12),
 
-            // Interactive Offline Map with active & alternative routes
-            SizedBox(
-              height: 270,
-              child: ClipRRect(
-                borderRadius: BorderRadius.circular(16),
-                child: _RouteMapView(
-                  backgroundRoads: nationalRoads,
-                  comparison: cmp,
-                  activeOutcome: activeOutcome,
-                ),
-              ),
-            ),
-            const SizedBox(height: 12),
-
-            // Route Path & Tolls Breakdown
+            // 6. VERTICAL TIMELINE: SEGMENTS & TOLLS
             Card(
               child: Padding(
                 padding: const EdgeInsets.all(14),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Text(
-                      'Recorrido paso a paso',
-                      style: TextStyle(
-                        fontWeight: FontWeight.w700,
-                        fontSize: 16,
-                        color: PeraColors.ink,
-                      ),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      activeOutcome.nodeNames.join(' → '),
-                      style: const TextStyle(
-                        fontSize: 13,
-                        color: PeraColors.teal,
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-                    const Divider(height: 20),
-                    for (final seg in activeOutcome.edges)
-                      Padding(
-                        padding: const EdgeInsets.only(bottom: 10),
-                        child: Row(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            const Icon(
-                              Icons.linear_scale_rounded,
-                              size: 18,
-                              color: PeraColors.teal,
-                            ),
-                            const SizedBox(width: 8),
-                            Expanded(
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Text(
-                                    '${seg.fromName} → ${seg.toName}',
-                                    style: const TextStyle(
-                                      fontWeight: FontWeight.w600,
-                                      fontSize: 13,
-                                    ),
-                                  ),
-                                  Text(
-                                    '${seg.name} · ${formatKm(seg.distanceM)} · ${formatDuration(seg.durationS)}',
-                                    style: const TextStyle(
-                                      fontSize: 12,
-                                      color: PeraColors.inkSoft,
-                                    ),
-                                  ),
-                                  Text(
-                                    'Fuente: ${seg.source}',
-                                    style: const TextStyle(
-                                      fontSize: 11,
-                                      color: Color(0xff6b7c76),
-                                    ),
-                                  ),
-                                ],
-                              ),
-                            ),
-                          ],
+                    Row(
+                      children: [
+                        const Icon(
+                          Icons.timeline_rounded,
+                          size: 18,
+                          color: PeraColors.teal,
                         ),
-                      ),
-                  ],
-                ),
-              ),
-            ),
-            const SizedBox(height: 12),
-
-            // Tolls list
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.all(14),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      'Peajes en orden de paso (${activeOutcome.chargedTolls.length})',
-                      style: const TextStyle(
-                        fontWeight: FontWeight.w700,
-                        fontSize: 16,
-                        color: PeraColors.ink,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    if (activeOutcome.chargedTolls.isEmpty)
-                      const Text(
-                        'Sin cobros de peaje registrados en los tramos seleccionados.',
-                        style: TextStyle(color: PeraColors.inkSoft),
-                      )
-                    else
-                      for (final entry in activeOutcome.chargedTolls.indexed)
-                        ListTile(
-                          dense: true,
-                          contentPadding: EdgeInsets.zero,
-                          leading: CircleAvatar(
-                            radius: 13,
-                            backgroundColor: PeraColors.goldSoft,
-                            child: Text(
-                              '${entry.$1 + 1}',
-                              style: const TextStyle(
-                                color: PeraColors.gold,
-                                fontSize: 12,
-                                fontWeight: FontWeight.w700,
-                              ),
-                            ),
-                          ),
-                          title: Text(entry.$2.name),
-                          subtitle: Text(
-                            '${entry.$2.department} · ${entry.$2.source}',
-                            style: const TextStyle(fontSize: 11),
-                          ),
-                          trailing: Text(
-                            formatCop(entry.$2.amountCopCent),
-                            style: const TextStyle(
-                              fontWeight: FontWeight.w700,
+                        const SizedBox(width: 8),
+                        const Expanded(
+                          child: Text(
+                            'Itinerario y peajes en orden',
+                            style: TextStyle(
+                              fontWeight: FontWeight.w800,
+                              fontSize: 15,
                               color: PeraColors.ink,
                             ),
                           ),
                         ),
+                        Text(
+                          '${activeOutcome.edges.length} tramos',
+                          style: const TextStyle(
+                            fontSize: 12,
+                            color: PeraColors.inkMuted,
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 10),
+                    for (final entry in activeOutcome.edges.indexed)
+                      _TimelineSegmentTile(
+                        segment: entry.$2,
+                        tolls: activeOutcome.chargedTolls
+                            .where((t) => t.edgeId == entry.$2.id)
+                            .toList(),
+                        isLast: entry.$1 == activeOutcome.edges.length - 1,
+                      ),
                   ],
                 ),
               ),
             ),
           ],
+        ] else if (ws.loading) ...[
+          const SizedBox(
+            height: 220,
+            child: Center(child: CircularProgressIndicator()),
+          ),
         ],
 
         // Saved Offline History (R15)
         if (ws.savedHistory.length > 1) ...[
-          const SizedBox(height: 16),
+          const SizedBox(height: 14),
           const Text(
-            'Consultas guardadas en memoria local',
+            'Consultas guardadas',
             style: TextStyle(
               fontWeight: FontWeight.w700,
-              fontSize: 14,
+              fontSize: 13,
               color: PeraColors.inkSoft,
             ),
           ),
           const SizedBox(height: 6),
-          SingleChildScrollView(
-            scrollDirection: Axis.horizontal,
-            child: Row(
+          SizedBox(
+            height: 36,
+            child: ListView(
+              scrollDirection: Axis.horizontal,
               children: [
                 for (final item in ws.savedHistory)
                   Padding(
                     padding: const EdgeInsets.only(right: 8),
-                    child: InputChip(
+                    child: ActionChip(
                       label: Text(
                         '${item.origin.name} → ${item.destination.name} (r${item.revisionNumber})',
-                        style: const TextStyle(fontSize: 12),
+                        style: const TextStyle(fontSize: 11),
                       ),
                       onPressed: () => ref
                           .read(peraControllerProvider.notifier)
@@ -779,56 +977,30 @@ class _PlannerScreenState extends ConsumerState<PlannerScreen> {
     );
   }
 
-  String _criterionChipText(RouteOutcome r) {
-    final label = criterionLabel(r.criterion);
-    if (!r.hasPath) return '$label · N/D';
+  String _criterionMetricText(RouteOutcome r) {
+    if (!r.hasPath) return 'N/D';
     switch (r.criterion) {
       case 'distance':
-        return '$label · ${formatKm(r.distanceM)}';
+        return formatKm(r.distanceM);
       case 'time':
-        return '$label · ${formatDuration(r.durationS)}';
+        return formatDuration(r.durationS);
       case 'tolls':
-        return '$label · ${formatCop(r.tollCostCent)}';
+        return formatCop(r.tollCostCent);
       case 'fuel':
-        return '$label · ${formatCop(r.fuelCostCent)}';
+        return formatCop(r.fuelCostCent);
       default:
-        return '$label · ${formatCop(r.totalCostCent)}';
+        return formatCop(r.totalCostCent);
     }
   }
 }
 
-class _KpiCol extends StatelessWidget {
-  final String label;
-  final String value;
-  const _KpiCol(this.label, this.value);
-  @override
-  Widget build(BuildContext context) => Expanded(
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(
-          label,
-          style: const TextStyle(color: Color(0xffb8d4cb), fontSize: 11),
-        ),
-        const SizedBox(height: 2),
-        Text(
-          value,
-          style: const TextStyle(
-            color: Colors.white,
-            fontSize: 13,
-            fontWeight: FontWeight.w700,
-          ),
-        ),
-      ],
-    ),
-  );
-}
-
-class _CitySelectorTile extends StatelessWidget {
+class _CompactCityButton extends StatelessWidget {
+  final Color dotColor;
   final String label;
   final CityNode? node;
   final VoidCallback onTap;
-  const _CitySelectorTile({
+  const _CompactCityButton({
+    required this.dotColor,
     required this.label,
     required this.node,
     required this.onTap,
@@ -839,37 +1011,267 @@ class _CitySelectorTile extends StatelessWidget {
     onTap: onTap,
     borderRadius: BorderRadius.circular(12),
     child: Container(
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
       decoration: BoxDecoration(
-        color: PeraColors.sage,
+        color: PeraColors.paper,
         borderRadius: BorderRadius.circular(12),
         border: Border.all(color: PeraColors.border),
       ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+      child: Row(
         children: [
-          Text(
-            label,
-            style: const TextStyle(fontSize: 11, color: PeraColors.inkSoft),
+          Container(
+            width: 8,
+            height: 8,
+            decoration: BoxDecoration(color: dotColor, shape: BoxShape.circle),
           ),
-          const SizedBox(height: 2),
-          Text(
-            node?.name ?? 'Seleccionar',
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: const TextStyle(
-              fontWeight: FontWeight.w700,
-              color: PeraColors.ink,
-              fontSize: 14,
+          const SizedBox(width: 8),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  label,
+                  style: const TextStyle(
+                    fontSize: 10,
+                    color: PeraColors.inkMuted,
+                  ),
+                ),
+                Text(
+                  node?.name ?? 'Elegir',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    fontWeight: FontWeight.w800,
+                    color: PeraColors.ink,
+                    fontSize: 13.5,
+                  ),
+                ),
+              ],
             ),
           ),
-          if (node != null && !node!.roadConnected)
-            const Text(
-              'Sin vía terrestre',
-              style: TextStyle(fontSize: 10, color: PeraColors.gold),
-            ),
+          const Icon(
+            Icons.keyboard_arrow_down_rounded,
+            size: 18,
+            color: PeraColors.inkMuted,
+          ),
         ],
       ),
+    ),
+  );
+}
+
+class _MiniActionPill extends StatelessWidget {
+  final IconData? icon;
+  final String label;
+  final bool accent;
+  final bool selected;
+  final VoidCallback onTap;
+
+  const _MiniActionPill({
+    this.icon,
+    required this.label,
+    this.accent = false,
+    this.selected = false,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(right: 6),
+    child: InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(20),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 6),
+        decoration: BoxDecoration(
+          color: accent
+              ? PeraColors.tealSoft
+              : (selected ? PeraColors.ink : PeraColors.surface),
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(
+            color: accent
+                ? PeraColors.teal
+                : (selected ? PeraColors.ink : PeraColors.border),
+          ),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            if (icon != null) ...[
+              Icon(
+                icon,
+                size: 14,
+                color: accent ? PeraColors.teal : PeraColors.ink,
+              ),
+              const SizedBox(width: 5),
+            ],
+            Text(
+              label,
+              style: TextStyle(
+                fontSize: 11.5,
+                fontWeight: FontWeight.w700,
+                color: accent
+                    ? PeraColors.teal
+                    : (selected ? Colors.white : PeraColors.ink),
+              ),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
+}
+
+class _InlineMetric extends StatelessWidget {
+  final IconData icon;
+  final String label;
+  final String value;
+  const _InlineMetric({
+    required this.icon,
+    required this.label,
+    required this.value,
+  });
+
+  @override
+  Widget build(BuildContext context) => Row(
+    children: [
+      Icon(icon, size: 17, color: const Color(0xff5eead4)),
+      const SizedBox(width: 8),
+      Expanded(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              label,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(color: Color(0xffb8d4cb), fontSize: 10.5),
+            ),
+            Text(
+              value,
+              style: const TextStyle(
+                color: Colors.white,
+                fontSize: 13.5,
+                fontWeight: FontWeight.w800,
+              ),
+            ),
+          ],
+        ),
+      ),
+    ],
+  );
+}
+
+class _TimelineSegmentTile extends StatelessWidget {
+  final RouteSegment segment;
+  final List<ChargedToll> tolls;
+  final bool isLast;
+
+  const _TimelineSegmentTile({
+    required this.segment,
+    required this.tolls,
+    required this.isLast,
+  });
+
+  @override
+  Widget build(BuildContext context) => IntrinsicHeight(
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        SizedBox(
+          width: 22,
+          child: Column(
+            children: [
+              Container(
+                width: 10,
+                height: 10,
+                margin: const EdgeInsets.only(top: 4),
+                decoration: BoxDecoration(
+                  color: PeraColors.teal,
+                  shape: BoxShape.circle,
+                  border: Border.all(color: PeraColors.tealSoft, width: 2.5),
+                ),
+              ),
+              if (!isLast)
+                Expanded(
+                  child: Container(
+                    width: 2,
+                    color: PeraColors.border,
+                    margin: const EdgeInsets.symmetric(vertical: 3),
+                  ),
+                ),
+            ],
+          ),
+        ),
+        const SizedBox(width: 6),
+        Expanded(
+          child: Padding(
+            padding: const EdgeInsets.only(bottom: 12),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    Expanded(
+                      child: Text(
+                        '${segment.fromName} → ${segment.toName}',
+                        style: const TextStyle(
+                          fontWeight: FontWeight.w700,
+                          fontSize: 13.5,
+                          color: PeraColors.ink,
+                        ),
+                      ),
+                    ),
+                    Text(
+                      formatKm(segment.distanceM),
+                      style: const TextStyle(
+                        fontWeight: FontWeight.w700,
+                        fontSize: 12,
+                        color: PeraColors.teal,
+                      ),
+                    ),
+                  ],
+                ),
+                Text(
+                  '${segment.name} · ${formatDuration(segment.durationS)}',
+                  style: const TextStyle(
+                    fontSize: 11.5,
+                    color: PeraColors.inkSoft,
+                  ),
+                ),
+                if (tolls.isNotEmpty) ...[
+                  const SizedBox(height: 6),
+                  Wrap(
+                    spacing: 6,
+                    runSpacing: 5,
+                    children: [
+                      for (final t in tolls)
+                        Container(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 8,
+                            vertical: 4,
+                          ),
+                          decoration: BoxDecoration(
+                            color: PeraColors.goldSoft,
+                            borderRadius: BorderRadius.circular(8),
+                          ),
+                          child: Text(
+                            '${t.name} · ${formatCop(t.amountCopCent)}',
+                            style: const TextStyle(
+                              fontSize: 11,
+                              fontWeight: FontWeight.w700,
+                              color: PeraColors.gold,
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                ],
+              ],
+            ),
+          ),
+        ),
+      ],
     ),
   );
 }
@@ -935,17 +1337,40 @@ class _CityPickerSheetState extends State<_CityPickerSheet> {
                   final c = filtered[i];
                   return ListTile(
                     selected: c.id == widget.selectedId,
-                    title: Text(c.name),
-                    subtitle: Text('${c.department} · DIVIPOLA ${c.divipolaCode}'),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    title: Text(
+                      c.name,
+                      style: const TextStyle(fontWeight: FontWeight.w600),
+                    ),
+                    subtitle: Text(
+                      '${c.department} · DIVIPOLA ${c.divipolaCode}',
+                      style: const TextStyle(fontSize: 12),
+                    ),
                     trailing: c.roadConnected
                         ? const Icon(
                             Icons.directions_car_outlined,
                             size: 18,
                             color: PeraColors.teal,
                           )
-                        : const Chip(
-                            label: Text('Sin vía', style: TextStyle(fontSize: 10)),
-                            visualDensity: VisualDensity.compact,
+                        : Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 8,
+                              vertical: 3,
+                            ),
+                            decoration: BoxDecoration(
+                              color: PeraColors.goldSoft,
+                              borderRadius: BorderRadius.circular(10),
+                            ),
+                            child: const Text(
+                              'Sin vía',
+                              style: TextStyle(
+                                fontSize: 10,
+                                fontWeight: FontWeight.w700,
+                                color: PeraColors.gold,
+                              ),
+                            ),
                           ),
                     onTap: () => Navigator.pop(context, c),
                   );
@@ -985,7 +1410,7 @@ class _RouteMapView extends StatelessWidget {
         }
         final fit = CameraFit.bounds(
           bounds: LatLngBounds.fromPoints(pts),
-          padding: const EdgeInsets.all(32),
+          padding: const EdgeInsets.all(36),
         ).fit(
           MapCamera.initialCamera(
             const MapOptions(),
@@ -1010,7 +1435,6 @@ class _RouteMapView extends StatelessWidget {
             ),
             children: [
               if (bg.hasData) PolylineLayer(polylines: bg.requireData),
-              // Ghost alternative routes from other criteria
               PolylineLayer(
                 polylines: [
                   for (final alt in comparison.results)
@@ -1026,9 +1450,9 @@ class _RouteMapView extends StatelessWidget {
                     Polyline(
                       points: pts,
                       color: PeraColors.teal,
-                      strokeWidth: 4.5,
+                      strokeWidth: 4.8,
                       borderColor: Colors.white,
-                      borderStrokeWidth: 1.5,
+                      borderStrokeWidth: 1.8,
                     ),
                 ],
               ),
@@ -1050,7 +1474,7 @@ class _RouteMapView extends StatelessWidget {
                               style: const TextStyle(
                                 color: Colors.white,
                                 fontSize: 11,
-                                fontWeight: FontWeight.w700,
+                                fontWeight: FontWeight.w800,
                               ),
                             ),
                           ),
@@ -1058,22 +1482,24 @@ class _RouteMapView extends StatelessWidget {
                       ),
                   Marker(
                     point: pts.first,
-                    width: 22,
-                    height: 22,
-                    child: const Icon(
-                      Icons.trip_origin,
-                      color: PeraColors.ink,
-                      size: 20,
+                    width: 24,
+                    height: 24,
+                    child: const CircleAvatar(
+                      backgroundColor: Colors.white,
+                      child: Icon(
+                        Icons.trip_origin,
+                        color: PeraColors.teal,
+                        size: 16,
+                      ),
                     ),
                   ),
                   Marker(
                     point: pts.last,
-                    width: 24,
-                    height: 24,
-                    child: const Icon(
-                      Icons.flag,
-                      color: PeraColors.ink,
-                      size: 24,
+                    width: 26,
+                    height: 26,
+                    child: const CircleAvatar(
+                      backgroundColor: PeraColors.ink,
+                      child: Icon(Icons.flag, color: Colors.white, size: 15),
                     ),
                   ),
                 ],
@@ -1133,7 +1559,7 @@ class _PilotCordialidadSheetState
     maxChildSize: 0.92,
     builder: (_, ctrl) => ListView(
       controller: ctrl,
-      padding: const EdgeInsets.all(16),
+      padding: const EdgeInsets.all(18),
       children: [
         const Text(
           'Piloto OSM Forense · La Cordialidad',
@@ -1181,31 +1607,31 @@ class _PilotCordialidadSheetState
                 Card(
                   color: PeraColors.ink,
                   child: Padding(
-                    padding: const EdgeInsets.all(14),
+                    padding: const EdgeInsets.all(16),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          'Total viaje (12,5 km/L · \$ 4.000/L): ${formatCop(p.totalCent)}',
+                          formatCop(p.totalCent),
                           style: const TextStyle(
                             color: Colors.white,
-                            fontSize: 18,
-                            fontWeight: FontWeight.w800,
+                            fontSize: 24,
+                            fontWeight: FontWeight.w900,
                           ),
                         ),
-                        const SizedBox(height: 6),
+                        const SizedBox(height: 4),
                         Text(
-                          'Distancia: ${formatKm(p.distanceM)} · Duración: ${formatDuration(p.durationS)} (${p.modelKmh.toStringAsFixed(1)} km/h)',
+                          '12,5 km/L · \$ 4.000/L · ${formatKm(p.distanceM)} · ${formatDuration(p.durationS)} (${p.modelKmh.toStringAsFixed(1)} km/h)',
                           style: const TextStyle(
                             color: Color(0xffccded4),
-                            fontSize: 13,
+                            fontSize: 12.5,
                           ),
                         ),
                         Text(
                           'Combustible: ${p.litres?.toStringAsFixed(2)} L (${formatCop(p.fuelCent)}) · Peajes: ${formatCop(p.tollTotalCent)}',
                           style: const TextStyle(
                             color: Color(0xffccded4),
-                            fontSize: 13,
+                            fontSize: 12.5,
                           ),
                         ),
                       ],
@@ -1219,7 +1645,13 @@ class _PilotCordialidadSheetState
                     leading: CircleAvatar(
                       radius: 13,
                       backgroundColor: PeraColors.goldSoft,
-                      child: Text('${entry.$1 + 1}'),
+                      child: Text(
+                        '${entry.$1 + 1}',
+                        style: const TextStyle(
+                          color: PeraColors.gold,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
                     ),
                     title: Text('${entry.$2['name']}'),
                     trailing: Text(

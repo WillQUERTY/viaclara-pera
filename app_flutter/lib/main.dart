@@ -46,40 +46,102 @@ class _HomeShellState extends ConsumerState<HomeShell> {
 
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: PeraColors.paper,
-        surfaceTintColor: Colors.transparent,
+        toolbarHeight: 54,
+        titleSpacing: 16,
         title: Row(
           children: [
-            const Icon(Icons.route_rounded, color: PeraColors.teal),
-            const SizedBox(width: 8),
-            const Text(
-              'PERA',
-              style: TextStyle(
-                letterSpacing: 3,
-                fontWeight: FontWeight.w800,
-                color: PeraColors.ink,
+            Container(
+              width: 32,
+              height: 32,
+              decoration: BoxDecoration(
+                color: PeraColors.teal,
+                borderRadius: BorderRadius.circular(10),
+              ),
+              child: const Icon(
+                Icons.route_rounded,
+                color: Colors.white,
+                size: 18,
               ),
             ),
-            const Spacer(),
+            const SizedBox(width: 10),
+            const Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    'PERA',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      letterSpacing: 2.2,
+                      fontSize: 16,
+                      fontWeight: FontWeight.w900,
+                      color: PeraColors.ink,
+                      height: 1.0,
+                    ),
+                  ),
+                  Text(
+                    'Rutas de Colombia · C++20',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      fontSize: 10,
+                      fontWeight: FontWeight.w500,
+                      color: PeraColors.inkMuted,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(width: 8),
             if (h != null)
-              Container(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                decoration: BoxDecoration(
-                  color: h.activeNodes == 0
-                      ? PeraColors.goldSoft
-                      : PeraColors.tealSoft,
-                  borderRadius: BorderRadius.circular(20),
-                ),
-                child: Text(
-                  h.activeNodes == 0
-                      ? 'Sesión vacía · r${h.revisionNumber}'
-                      : '${h.roadConnectedCapitals}/${h.activeCapitals} cap. · r${h.revisionNumber}',
-                  style: TextStyle(
-                    fontSize: 11,
-                    fontWeight: FontWeight.w700,
+              InkWell(
+                onTap: () => setState(() => index = 3),
+                borderRadius: BorderRadius.circular(20),
+                child: Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 10,
+                    vertical: 5,
+                  ),
+                  decoration: BoxDecoration(
                     color: h.activeNodes == 0
-                        ? PeraColors.gold
-                        : PeraColors.teal,
+                        ? PeraColors.goldSoft
+                        : PeraColors.tealSoft,
+                    borderRadius: BorderRadius.circular(20),
+                    border: Border.all(
+                      color: h.activeNodes == 0
+                          ? PeraColors.gold.withValues(alpha: 0.3)
+                          : PeraColors.teal.withValues(alpha: 0.25),
+                    ),
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Container(
+                        width: 7,
+                        height: 7,
+                        decoration: BoxDecoration(
+                          color: h.activeNodes == 0
+                              ? PeraColors.gold
+                              : PeraColors.teal,
+                          shape: BoxShape.circle,
+                        ),
+                      ),
+                      const SizedBox(width: 6),
+                      Text(
+                        h.activeNodes == 0
+                            ? 'Vacía · r${h.revisionNumber}'
+                            : '${h.roadConnectedCapitals}/${h.activeCapitals} cap. · r${h.revisionNumber}',
+                        style: TextStyle(
+                          fontSize: 11,
+                          fontWeight: FontWeight.w700,
+                          color: h.activeNodes == 0
+                              ? PeraColors.gold
+                              : PeraColors.ink,
+                        ),
+                      ),
+                    ],
                   ),
                 ),
               ),
@@ -87,33 +149,43 @@ class _HomeShellState extends ConsumerState<HomeShell> {
         ),
       ),
       body: IndexedStack(index: index, children: _pages),
-      bottomNavigationBar: NavigationBar(
-        selectedIndex: index,
-        backgroundColor: PeraColors.surface,
-        indicatorColor: PeraColors.tealSoft,
-        onDestinationSelected: (i) => setState(() => index = i),
-        destinations: const [
-          NavigationDestination(
-            icon: Icon(Icons.map_outlined),
-            selectedIcon: Icon(Icons.map, color: PeraColors.teal),
-            label: 'Rutas',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.hub_outlined),
-            selectedIcon: Icon(Icons.hub, color: PeraColors.teal),
-            label: 'Grafo',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.bar_chart_outlined),
-            selectedIcon: Icon(Icons.bar_chart, color: PeraColors.teal),
-            label: 'Dashboard',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.tune_outlined),
-            selectedIcon: Icon(Icons.tune, color: PeraColors.teal),
-            label: 'Gestión',
-          ),
-        ],
+      bottomNavigationBar: DecoratedBox(
+        decoration: const BoxDecoration(
+          border: Border(top: BorderSide(color: PeraColors.border)),
+        ),
+        child: NavigationBar(
+          height: 66,
+          selectedIndex: index,
+          backgroundColor: PeraColors.surface,
+          indicatorColor: PeraColors.tealSoft,
+          labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
+          onDestinationSelected: (i) => setState(() => index = i),
+          destinations: const [
+            NavigationDestination(
+              icon: Icon(Icons.map_outlined),
+              selectedIcon: Icon(Icons.map_rounded, color: PeraColors.teal),
+              label: 'Rutas',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.hub_outlined),
+              selectedIcon: Icon(Icons.hub_rounded, color: PeraColors.teal),
+              label: 'Grafo',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.bar_chart_outlined),
+              selectedIcon: Icon(
+                Icons.bar_chart_rounded,
+                color: PeraColors.teal,
+              ),
+              label: 'Dashboard',
+            ),
+            NavigationDestination(
+              icon: Icon(Icons.tune_outlined),
+              selectedIcon: Icon(Icons.tune_rounded, color: PeraColors.teal),
+              label: 'Gestión',
+            ),
+          ],
+        ),
       ),
     );
   }
