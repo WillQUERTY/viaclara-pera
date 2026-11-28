@@ -40,7 +40,7 @@ class Pilot:
                 and coverage["category"] == "ordinary category I" and self.day == "2026-11-27"
                 and coverage["revision_id"] == report["revision_id"] == self.revision
                 and hashlib.sha256(raw).hexdigest() == coverage["snapshot_sha256"] == report["snapshot_sha256"],
-                "La revisiÃ³n y la cobertura no coinciden")
+                "La revisión y la cobertura no coinciden")
         self.engine = native.Graph([n["id"] for n in graph["nodes"]],
                     [native.Edge(e["id"], e["from"], e["to"], e["distance_m"]) for e in graph["edges"]],
                     [],graph["forbidden_paths"])
@@ -82,18 +82,18 @@ class Pilot:
         path=self.engine.shortest_distance(audited["node_ids"][0],audited["node_ids"][-1])
         edges=path.edge_ids
         require(path.found and edges==audited["edge_ids"] and path.distance_m==audited["distance_m"],
-                "El recorrido calculado ha cambiado desde la auditorÃ­a")
+                "El recorrido calculado ha cambiado desde la auditoría")
         coordinates=[]
         for edge in edges:
             line=self.lines[edge]
-            require(not coordinates or coordinates[-1]==line[0],"GeometrÃ­a discontinua")
+            require(not coordinates or coordinates[-1]==line[0],"Geometría discontinua")
             coordinates.extend(line[1:] if coordinates else line)
         require(hashlib.sha256(json.dumps(coordinates).encode()).hexdigest()==coverage["geometry_sha256"],
-                "La geometrÃ­a difiere de la auditada")
+                "La geometría difiere de la auditada")
         charged,total=self.sum_crossings(edges,self.prices)
         tolls=[self.booths[edge] for edge in charged]
         require([t["name"].upper() for t in tolls]==coverage["charges_in_order"] and total==coverage["ordinary_tolls_cop_cent"],
-                "Los pasos o tarifas difieren de la revisiÃ³n")
+                "Los pasos o tarifas difieren de la revisión")
         reference = "cordialidad_forward" if direction == "ida" else "cordialidad_reverse"
         metrics = self.estimate([self.lengths[e] for e in edges], total,
                                 *self.speeds[reference], efficiency, price)
