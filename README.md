@@ -16,6 +16,7 @@
 
 - **Salud del servidor VPS:** http://155.133.22.12:8765/api/v1/health
 - **Documentación interactiva Swagger:** http://155.133.22.12:8765/docs
+- **Video de sustentación (YouTube):** https://www.youtube.com/watch?v=AK8-U6qYZ1M
 - **Descarga directa APK Android (`ViaClara-v2.0.apk`):** https://github.com/WillQUERTY/viaclara-pera/releases/tag/v2.0-viaclara-produccion
 
 ```powershell

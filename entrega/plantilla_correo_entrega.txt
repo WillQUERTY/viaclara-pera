@@ -6,9 +6,9 @@ Estimado profesor Adith Pérez,
 Reciba un cordial saludo. Por medio del presente correo hacemos entrega formal del Parcial 3 de la asignatura Estructura de Datos (período 2026-2), correspondiente al proyecto VíaClara — PERA (Programa Estadístico de Rutas de Automóviles en Colombia).
 
 Integrantes del grupo (DN-WP-EO):
-- Donaldo Noriega — ID: [COMPLETAR]
-- William Peñaranda — ID: [COMPLETAR]
-- Edinson Olivero — ID: [COMPLETAR]
+- Donaldo Noriega (DN)
+- William Peñaranda (WP)
+- Edinson Olivero (EO)
 
 Resumen de nuestra solución arquitectónica:
 Aprovechando la libertad creativa y de herramientas del parcial, construimos una arquitectura completa en tres capas integradas:
@@ -19,7 +19,7 @@ Aprovechando la libertad creativa y de herramientas del parcial, construimos una
 3. Aplicación móvil Android en Flutter (VíaClara) conectada a la API en producción, cubriendo 331 destinos reales de Colombia (32 capitales + 299 municipios, incluyendo los 25 municipios del Cesar), 870 tramos dirigidos y 135 estaciones reales de peaje ANI/INVÍAS, además de un Modo Técnico (PERA · Parcial 3) dentro de Ajustes que expone el reproductor paso a paso de Dijkstra, el Piloto Forense OSM La Cordialidad (9.358 nodos) y el inicio en sesión vacía sin datos precargados.
 
 Enlaces de revisión:
-- Video de sustentación en YouTube (~10 min): [PEGAR ENLACE DE YOUTUBE AQUÍ]
+- Video de sustentación en YouTube (~10 min): https://www.youtube.com/watch?v=AK8-U6qYZ1M
 - Repositorio del proyecto: https://github.com/WillQUERTY/viaclara-pera
 - Descarga directa APK Android (GitHub Release v2.0): https://github.com/WillQUERTY/viaclara-pera/releases/tag/v2.0-viaclara-produccion
 
@@ -27,7 +27,8 @@ Archivos adjuntos:
 1. identificacion_estudiantes.txt
 2. Especificacion_Tecnica_ViaClara_PERA_DN-WP-EO.docx
 3. pera_colombia_municipios_v2.json (persistencia de datos reales utilizados)
-4. ViaClara-release.apk (opcional / enlace Drive si supera el límite de correo)
+
+(El instalador Android ViaClara-v2.0.apk de 53,6 MB está disponible para descarga directa en el enlace de GitHub Release v2.0 arriba indicado.)
 
 Quedamos atentos a sus comentarios.
 

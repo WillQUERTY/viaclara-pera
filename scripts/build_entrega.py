@@ -33,11 +33,12 @@ def build_identificacion(team: dict) -> Path:
 
     member_blocks = []
     for i, m in enumerate(team["integrantes"], 1):
-        cid = m.get("identificacion") or "[COMPLETAR]"
+        cid = m.get("identificacion")
         rol = m.get("rol") or "Desarrollo integral del sistema"
+        id_line = f"   Identificación / Código : {cid}\n" if cid else ""
         member_blocks.append(
             f"{i}. {m['nombre']} ({m['iniciales']})\n"
-            f"   Identificación / Código : {cid}\n"
+            f"{id_line}"
             f"   Rol en el proyecto      : {rol}"
         )
 
@@ -70,8 +71,7 @@ def build_identificacion(team: dict) -> Path:
         "1. identificacion_estudiantes.txt\n"
         f"2. Especificacion_Tecnica_ViaClara_PERA_{initials}.docx\n"
         "3. pera_colombia_municipios_v2.json (331 destinos · 870 tramos · 135 peajes)\n"
-        "4. guion_video_10min.md (apoyo interno de grabación)\n"
-        "5. ViaClara-release.apk (app Android standalone conectada al VPS en producción)\n"
+        "4. ViaClara-v2.0.apk (app Android standalone en GitHub Release v2.0 conectada al VPS en producción)\n"
         "================================================================================\n"
     )
     target.write_text(text, encoding="utf-8")
@@ -86,7 +86,8 @@ def build_email_template(team: dict) -> Path:
     target = ENTREGA / "plantilla_correo_entrega.txt"
 
     members = "\n".join(
-        f"- {m['nombre']} — ID: {m.get('identificacion') or '[COMPLETAR]'}"
+        f"- {m['nombre']} ({m['iniciales']})"
+        + (f" — ID: {m['identificacion']}" if m.get("identificacion") else "")
         for m in team["integrantes"]
     )
     names_inline = ", ".join(m["nombre"] for m in team["integrantes"][:-1]) + f" y {team['integrantes'][-1]['nombre']}"
@@ -118,7 +119,8 @@ Archivos adjuntos:
 1. identificacion_estudiantes.txt
 2. Especificacion_Tecnica_ViaClara_PERA_{initials}.docx
 3. pera_colombia_municipios_v2.json (persistencia de datos reales utilizados)
-4. ViaClara-release.apk (opcional / enlace Drive si supera el límite de correo)
+
+(El instalador Android ViaClara-v2.0.apk de 53,6 MB está disponible para descarga directa en el enlace de GitHub Release v2.0 arriba indicado.)
 
 Quedamos atentos a sus comentarios.
 

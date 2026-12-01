@@ -14,15 +14,12 @@ FECHA LÍMITE: Martes 1 de diciembre de 2026 · 11:59 a. m.
 INTEGRANTES DEL EQUIPO (Iniciales: DN-WP-EO)
 --------------------------------------------------------------------------------
 1. Donaldo Noriega (DN)
-   Identificación / Código : [COMPLETAR]
    Rol en el proyecto      : Arquitectura general, motor nativo C++20 (grafos, MinHeap, Dijkstra, Aho-Corasick) y despliegue Docker en VPS
 
 2. William Peñaranda (WP)
-   Identificación / Código : [COMPLETAR]
    Rol en el proyecto      : App móvil Android VíaClara (Flutter Feature-First, mapas Esri/Offline, comparación multi-criterio, cierres viales y Modo Técnico)
 
 3. Edinson Olivero (EO)
-   Identificación / Código : [COMPLETAR]
    Rol en el proyecto      : Backend FastAPI modular, persistencia SQLite (7 migraciones STRICT), datos reales ANI/INVÍAS/DANE, Dashboard estadístico y CRUD
 
 --------------------------------------------------------------------------------
@@ -31,7 +28,7 @@ ACCESO EN PRODUCCIÓN Y RECURSOS DEL PROYECTO
 • API REST en producción (Docker VPS) : http://155.133.22.12:8765/api/v1/health
 • Documentación interactiva Swagger   : http://155.133.22.12:8765/docs
 • Repositorio de código fuente        : https://github.com/WillQUERTY/viaclara-pera
-• Video de sustentación YouTube (~10m): [COMPLETAR ENLACE YOUTUBE]
+• Video de sustentación YouTube (~10m): https://www.youtube.com/watch?v=AK8-U6qYZ1M
 
 --------------------------------------------------------------------------------
 ARCHIVOS INCLUIDOS EN LA ENTREGA
@@ -39,6 +36,5 @@ ARCHIVOS INCLUIDOS EN LA ENTREGA
 1. identificacion_estudiantes.txt
 2. Especificacion_Tecnica_ViaClara_PERA_DN-WP-EO.docx
 3. pera_colombia_municipios_v2.json (331 destinos · 870 tramos · 135 peajes)
-4. guion_video_10min.md (apoyo interno de grabación)
-5. ViaClara-release.apk (app Android standalone conectada al VPS en producción)
+4. ViaClara-v2.0.apk (app Android standalone en GitHub Release v2.0 conectada al VPS en producción)
 ================================================================================

@@ -458,7 +458,8 @@ def build_word_specification(team: dict | None = None) -> Path:
 
     # Institutional metadata card table
     members_lines = "\n".join(
-        f"• {m['nombre']} ({m['iniciales']}) — ID: {m.get('identificacion') or '[COMPLETAR]'}"
+        f"• {m['nombre']} ({m['iniciales']})"
+        + (f" — ID: {m['identificacion']}" if m.get("identificacion") else "")
         for m in team["integrantes"]
     )
     _add_styled_table(
@@ -471,6 +472,7 @@ def build_word_specification(team: dict | None = None) -> Path:
             ("Docente", team["docente_correo"]),
             ("Cobertura Vial Real", "331 destinos en 33 departamentos (32 capitales + 299 municipios, 25/25 Cesar) · 870 aristas dirigidas · 135 estaciones reales de peaje ANI/INVÍAS + Piloto OSM La Cordialidad (9.358 nodos)"),
             ("API en Producción (VPS)", f"{team['api_produccion']}  |  Swagger UI: {team['swagger_docs']}"),
+            ("Repositorio y Video", f"GitHub: {team.get('repositorio_url') or '[COMPLETAR]'}\nYouTube: {team.get('youtube_url') or '[COMPLETAR]'}"),
             ("Versión y Fecha", f"v2.0 (Producción VíaClara + Docker VPS) · {datetime.now().strftime('%d/%m/%Y')}"),
         ],
         [2.05, 4.45],
@@ -921,7 +923,7 @@ fuel_cost_cent = (distance_m * price_cent_per_l + efficiency_m_per_l / 2) / effi
     # SECCIÓN 8: GUÍA RÁPIDA DE ACCESO Y EVALUACIÓN
     # =========================================================================
     _add_h1(doc, "8. Guía Rápida de Instalación, Acceso y Evaluación Docente")
-    _add_bullet(doc, "1. Probar la app móvil Android (sin PC ni USB): ", "instalar el archivo ViaClara-release.apk (53,6 MB) en cualquier teléfono Android. Al abrirse, la app se conecta automáticamente a http://155.133.22.12:8765 sobre Wi-Fi o datos móviles. Para inspeccionar las herramientas académicas del Parcial 3, entrar a Ajustes → Modo Técnico · PERA (Parcial 3).")
+    _add_bullet(doc, "1. Probar la app móvil Android (sin PC ni USB): ", "instalar el archivo ViaClara-v2.0.apk (53,6 MB, disponible en el Release v2.0 de GitHub) en cualquier teléfono Android. Al abrirse, la app se conecta automáticamente a http://155.133.22.12:8765 sobre Wi-Fi o datos móviles. Para inspeccionar las herramientas académicas del Parcial 3, entrar a Ajustes → Modo Técnico · PERA (Parcial 3).")
     _add_bullet(doc, "2. Inspeccionar y probar la API REST en vivo: ", "abrir http://155.133.22.12:8765/docs (Swagger UI interactivo) o verificar el estado sincronizado en http://155.133.22.12:8765/api/v1/health.")
     _add_bullet(doc, "3. Verificar el archivo de persistencia real: ", "inspeccionar entrega/pera_colombia_municipios_v2.json (331 destinos, 870 aristas, 135 peajes) o importarlo desde Ajustes → Importar archivo tras iniciar una sesión vacía.")
     _add_bullet(doc, "4. Despliegue reproducible propio mediante Docker: ", "desde la raíz del repositorio ejecutar el siguiente comando para compilar C++20, pasar CTest y levantar la API en el puerto 8765:")
